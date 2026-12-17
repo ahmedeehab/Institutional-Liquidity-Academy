@@ -1,0 +1,18 @@
+title: The lunch range low is run at the afternoon open and the morning trend continues
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: am, direction: up, strength: 2.4, session: ny-am+30, break: internal, label: the morning trend }
+  - build: { id: lunch, pattern: consolidation, side: sell-side, touches: 2, bars: 24, label: the lunch range }
+  - take:
+      {
+        id: take,
+        target: lunch.low,
+        resolution: sweep,
+        session: ny-pm+10,
+        penetration: [0.2, 0.5],
+        label: the afternoon run of the lunch low,
+      }
+  - displace: { id: shift, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,4 @@
+- ['CE entry?', "A limit at the exact midpoint of the displacement's gap."]
+- ['Valid while…', '…bodies stay on the near side of the midpoint.']
+- ['Stop?', "Below the gap's far edge, or below the sweep."]
+- ['Strongest return?', 'The first one.']

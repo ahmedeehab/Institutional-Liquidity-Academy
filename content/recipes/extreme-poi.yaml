@@ -1,0 +1,23 @@
+title: The decisional order block fails; the extreme order block at the origin holds
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: leg1, direction: up, strength: 2.0, break: external, label: the leg's origin }
+  - displace: { id: leg2, direction: up, strength: 1.8, wait: 6, break: none, label: the second push }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 14,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take: { id: take, target: idm, resolution: sweep, label: the IDM sweep }
+  - retrace: { id: decoy, into: order-block, decoy: true, depth: 0.5, label: the decisional order block }
+  - retrace: { id: entry, into: order-block, depth: 0.5, label: the extreme order block }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,4 @@
+- ['Liquidity delivery?', 'Price travelling from one pool to the next until it reaches the draw.']
+- ['What starts a delivery leg?', 'A level broken and accepted.']
+- ['Delivery or rotation: the test?', 'Efficiency: net move over path length, above about 0.5 for delivery.']
+- ['Intermediate pools in delivery are...', '...waypoints and partial targets.']

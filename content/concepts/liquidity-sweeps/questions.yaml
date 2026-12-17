@@ -1,0 +1,36 @@
+- type: multi-select
+  stem: Which conditions must all hold for a sweep under rulebook v1?
+  options:
+    - [a, Penetration between 0.05 and 1.0 ATR]
+    - [b, Zero closes beyond the level on the event timeframe]
+    - [c, A close back inside within three bars]
+    - [d, At least two closes beyond the level, 'That describes a reclaim or a breakout.']
+  answer: [a, b, c]
+  explanation: Depth, zero closes beyond and quick rejection define the sweep; displacement then confirms the reversal.
+  level: remember
+- type: single-choice
+  stem: Price wicks 0.2 ATR into an internal low during an uptrend and continues higher. What is it?
+  options:
+    - [a, A grab]
+    - [b, A sweep, 'Sweeps take external pools and reverse.']
+    - [c, A reclaim, 'There was no close below.']
+    - [d, A breakout, 'Nothing was accepted.']
+  answer: a
+  explanation: Shallow, internal and continuing in the trend's direction is the grab profile.
+  level: apply
+  classification: grab
+- type: true-false
+  stem: A sweep can include one close beyond the level if price returns inside on the next bar.
+  answer: false
+  explanation: Any close beyond disqualifies a sweep; one close and a return is a reclaim.
+  level: understand
+- type: single-choice
+  stem: What is the first target after a sweep and shift?
+  options:
+    - [a, Internal liquidity inside the range]
+    - [b, The swept level, 'That is behind the trade.']
+    - [c, A random round number, 'Use structural targets first.']
+    - [d, The next pool beyond the swept one, 'That is the wrong direction.']
+  answer: a
+  explanation: External to internal is the usual first leg after a sweep.
+  level: apply

@@ -1,0 +1,49 @@
+title: SMT Reversal Model
+noun: SMT reversal
+aliases: [SMT divergence entry, correlated sweep model, smart money technique reversal]
+domains: [ict-concepts, market-manipulation, trade-execution]
+summary: >-
+  Two correlated markets reach an external low; one sweeps it, the other holds a higher low. The divergence confirms the
+  sweep, and the entry is the gap of the shift that follows. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.smt]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    A real sell program would take both markets lower. When only one sweeps the low, the run is a liquidity operation
+    in that market, and the twin's higher low shows where the buying already is.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.8] }
+  failures:
+    - [Both markets sweep, 'Without a divergence the model is a plain sweep.']
+    - [Uncorrelated pair, 'SMT needs markets that normally move together.']
+    - [No shift, 'Divergence without displacement gives no entry.']
+candle: >-
+  The sweeping market wicks below the low and closes back above it; the twin's candle at the same time stays above its
+  own low.
+structure: >-
+  Lower low in one market, higher low in the twin: the divergence marks the low; the shift up confirms it.
+mtf:
+  band: intraday
+  notes:
+    H4: Choose the pair and the shared external low.
+    M5: Compare the two markets candle by candle at the sweep; trade the gap of the shift.
+model:
+  window: The London or New York AM killzone.
+  timeframes: { bias: H4, setup: M15, entry: M5 }
+  entry: confirmation
+  checklist:
+    - Mark an external low both markets share.
+    - One market sweeps it, the twin holds a higher low.
+    - The sweeping market shifts up and leaves a gap.
+    - A limit at the gap's midpoint, the stop below the sweep.
+    - The target is the swing high the shift points to.
+  stop: Below the sweep's low.
+  target: The swing high the shift points to, then the twin's high.
+  rr: [2, 5]
+prerequisites: [smt-inducement, liquidity-sweeps]
+related: [smt-inducement, ict-2022-model, turtle-soup, market-maker-buy-model]
+difficulty: 3
+minutes: 12

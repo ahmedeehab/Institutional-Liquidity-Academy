@@ -1,0 +1,6 @@
+id: session-behavior
+title: Session behavior
+order: 8
+icon: replay
+description: >-
+  Time as a filter. The Asian range, the London and New York killzones, the opens and the transitions between sessions, all in New York time.

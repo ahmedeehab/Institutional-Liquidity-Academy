@@ -1,0 +1,12 @@
+title: A close above the external high of the leg, retested and held
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build:
+      { id: high, pattern: swing-high, side: buy-side, tier: external, touches: 1, bars: 40, label: the external high }
+  - take:
+      { id: ebos, target: high, resolution: breakout, penetration: [0.5, 1.2], label: the external break of structure }
+  - displace: { id: expansion, direction: up, strength: 2.4, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

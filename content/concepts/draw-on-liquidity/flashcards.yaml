@@ -1,0 +1,7 @@
+- ['Draw on liquidity?', The pool price is moving toward.]
+- [
+    'How to find the draw?',
+    'The nearest untaken pool in the direction of the last displacement, on the higher timeframe.',
+  ]
+- ['Entry relative to the draw?', After a run against the draw and a shift toward it.]
+- ['After the draw is taken?', 'Reassess: a taken pool is no longer a draw.']

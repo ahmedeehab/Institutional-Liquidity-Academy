@@ -1,0 +1,40 @@
+title: The IDM in front of an H1 order block is run into it in the London killzone, M5 shifts, and the trade goes with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      {
+        id: pullback,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 30,
+        label: the pullback into discount,
+      }
+  - displace:
+      { id: htf, direction: up, strength: 2.2, tf: H1, break: internal, label: the H1 leg that leaves the order block }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 14,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take:
+      {
+        id: take,
+        target: idm,
+        resolution: sweep,
+        session: london+30,
+        poi: order-block,
+        label: the IDM run into the H1 order block,
+      }
+  - displace: { id: ltf, direction: up, strength: 2.0, tf: M5, break: internal, label: the M5 shift }
+  - retrace: { id: entry, into: fvg, tf: M5, depth: 0.85, entry: deep, pick: first, label: the M5 gap entry }
+  - deliver: { id: target, target: swing-high }

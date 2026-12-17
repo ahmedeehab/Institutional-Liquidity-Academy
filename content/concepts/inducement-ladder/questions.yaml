@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What ends an inducement ladder?
+  options:
+    - [a, A run of the last step into the point of interest]
+    - [b, The third step, 'The count does not end it; the zone does.']
+    - [c, A session close, 'Time does not end it.']
+    - [d, A grab of any step, 'Every step is grabbed.']
+  answer: a
+  explanation: The ladder leads to the zone; the last run reaches it.
+  level: understand
+- type: true-false
+  stem: The intermediate steps of a ladder are good long entries because each one holds briefly.
+  answer: false
+  explanation: Each step is a grab of internal liquidity; buying one is joining the ladder.
+  level: apply
+- type: single-choice
+  stem: The last step is run 0.8 ATR into the order block and closes back above the step. Classify that run.
+  options:
+    - [a, A sweep]
+    - [b, A grab, 'A grab is shallow; this one reached the zone.']
+    - [c, A breakout, 'No close below.']
+    - [d, A reclaim, 'Nothing closed below first.']
+  answer: a
+  explanation: The final run is a sweep; the steps before it were grabs.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: Each new step is larger than the last and closes below it. What is happening?
+  options:
+    - [a, The pullback is turning into a trend down]
+    - [b, The ladder is nearly finished, 'Accelerating steps are not a ladder.']
+    - [c, The zone is getting stronger, 'Nothing has tested it yet.']
+    - [d, Inducement is complete, 'No zone was reached.']
+  answer: a
+  explanation: Ladders have even, overlapping steps; acceleration is acceptance.
+  level: evaluate

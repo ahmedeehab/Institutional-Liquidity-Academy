@@ -1,0 +1,38 @@
+title: Liquidity Reclaims
+noun: reclaim
+aliases: [reclaim, level reclaim]
+domains: [market-manipulation, smart-money-concepts, trade-execution]
+summary: >-
+  The reference reclaim: one or more closes beyond a level, then a close back inside and a retest from the inside that
+  holds. Breakout traders are trapped outside, and their exits fuel the move back.
+rulebookRefs: [classification.reclaim]
+classification:
+  primary: reclaim
+  intent: defend
+  intentNote: >-
+    A participant defending a level lets price close beyond it just long enough to fill the breakout traders, then
+    takes it back. The trapped positions become the fuel for the move in the defender's direction.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.9], resolution: [2, 6], expansion: [1.5, 3] }
+  failures:
+    - [
+        Second acceptance,
+        'A new close beyond after the reclaim means the defence failed; the level becomes a breakout.',
+      ]
+    - [Slow return, 'A reclaim that takes most of the window and overlaps heavily rarely produces displacement.']
+    - [Retest fails, 'If the inside retest closes beyond again, the reclaim is void.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the level and the higher-timeframe draw; reclaims that return toward the draw are the ones to trade.
+    M15: >-
+      Count the closes beyond (one to three), the bars until the close back inside, and whether the retest holds.
+relationships:
+  chaining: >-
+    An M15 reclaim often forms the H1 wick that becomes an H1 sweep; on H1 there is no close beyond at all.
+prerequisites: [liquidity-sweeps]
+related: [liquidity-sweeps, false-breakouts, failure-auctions, liquidity-breakouts]
+difficulty: 3
+minutes: 14

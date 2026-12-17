@@ -1,0 +1,11 @@
+title: A decline leaves gaps, its low is run, and price reprices up through them
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace:
+      { id: decline, direction: down, strength: 2.6, break: internal, label: the decline that leaves the inefficiency }
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, bars: 16, label: the low of the decline }
+  - take: { id: take, target: low, resolution: sweep, penetration: [0.2, 0.6], label: the run before the repricing }
+  - displace: { id: reprice, direction: up, strength: 2.6, break: internal, label: the repricing }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

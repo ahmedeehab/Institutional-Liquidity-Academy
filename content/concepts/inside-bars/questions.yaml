@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What defines an inside bar?
+  options:
+    - [a, "Its high and low stay within the previous candle's range"]
+    - [b, Its body is small, 'A doji has a small body; an inside bar is about range.']
+    - [c, It opens inside the previous body, 'The whole range must be inside.']
+    - [d, It closes inside the previous range, 'Its high and low must stay inside.']
+  answer: a
+  explanation: The whole range of the inside bar sits within the mother bar.
+  level: remember
+- type: single-choice
+  stem: What resolves an inside-bar setup?
+  options:
+    - [a, "A close beyond the mother bar's high or low"]
+    - [b, A wick beyond the mother bar, 'A wick that closes back inside is a sweep.']
+    - [c, The third inside bar, 'Counting bars does not resolve it.']
+    - [d, "A close beyond the inside bar's own range", 'The mother bar is the reference.']
+  answer: a
+  explanation: The mother bar's range holds the orders; the close beyond it decides.
+  level: understand
+- type: true-false
+  stem: A wick above the mother bar that closes back inside often comes before the break the other way.
+  answer: true
+  explanation: The wick sweeps the orders at one edge; the real break frequently goes the other way.
+  level: apply
+- type: single-choice
+  stem: A candle closes 0.4 ATR above the mother bar's high and the retest holds. How is it classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It stayed beyond.']
+  answer: a
+  explanation: A close beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

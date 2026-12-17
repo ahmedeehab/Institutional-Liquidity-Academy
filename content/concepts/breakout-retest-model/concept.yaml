@@ -1,0 +1,49 @@
+title: Breakout and Retest Model
+noun: breakout retest
+aliases: [break and retest, range breakout entry, acceptance retest]
+domains: [market-structure, trade-execution, institutional-order-flow]
+summary: >-
+  A range high breaks with displacement and bodies close beyond it. The retest of the breakout's gap, above the old
+  high, is bought with the stop back inside the range. Classified as a breakout.
+rulebookRefs: [classification.breakout, detection.fvg]
+classification:
+  primary: breakout
+  hybridSequence: null
+  intent: expand
+  intentNote: >-
+    The stops and breakout orders above the range are joined, not faded. The participant uses them to expand, and the
+    retest is where late buyers add before the next leg.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Close back inside, 'A close back inside the range within a few bars makes it a false breakout or a reclaim.']
+    - [No displacement, 'Overlapping candles through the high usually come back.']
+    - [Into an opposing array, 'A breakout into a higher-timeframe array often stalls.']
+candle: >-
+  The breakout candle has a large body that closes well beyond the high; the retest candles are small and hold above
+  the old high.
+structure: >-
+  Range, closes beyond its high with displacement, a retest from above that holds: the old high becomes support.
+mtf:
+  band: intraday
+  notes:
+    H4: Confirm the draw lies beyond the range.
+    M15: Read the closes beyond the high and the retest of the gap.
+model:
+  window: Any killzone, with the higher-timeframe draw beyond the range.
+  timeframes: { bias: H4, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - The higher-timeframe draw lies beyond the range.
+    - Bodies close beyond the range high with displacement.
+    - No close back inside within the window.
+    - A limit at the breakout gap's midpoint, the stop back inside the range.
+    - The target is the next buy-side pool.
+  stop: Back inside the range, below the old high.
+  target: The next buy-side pool, then the measured move of the range.
+  rr: [1.5, 3]
+prerequisites: [liquidity-breakouts, engineered-range-liquidity]
+related: [liquidity-breakouts, false-breakouts, turtle-soup, fvg-ce-entry]
+difficulty: 2
+minutes: 10

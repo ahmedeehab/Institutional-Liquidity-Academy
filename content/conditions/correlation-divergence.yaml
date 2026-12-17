@@ -1,0 +1,21 @@
+id: correlation-divergence
+title: Correlation divergence (SMT)
+summary: Two normally correlated markets disagree at an extreme — one makes a new high or low, the other fails — exposing a liquidity take.
+description: |
+  Smart money technique (SMT) divergence compares two instruments that normally move together, such as EURUSD and GBPUSD or the Nasdaq and S&P 500 futures. When one makes a higher high and the other fails to, the new high is suspect: it is more likely a take of buy-side liquidity than genuine demand.
+
+  Divergence is a confirmation tool, not a signal on its own. It is strongest at external liquidity, inside a killzone, and when it is followed by displacement and a market structure shift in the instrument that made the new extreme.
+teachingNotes: |
+  - Compare the same swing on both instruments on the same timeframe; a divergence on 1M means little against a 4H trend.
+  - The instrument that fails to confirm often shows the true direction first.
+  - Treat divergence without displacement as a warning, not an entry.
+overlay:
+  condition: correlation-divergence
+  regimeWeights: { trend-up: 1, trend-down: 1 }
+  volatility: { multiplier: 1, clustering: 0.5, atrPercentile: null }
+  trendEfficiency: [0.25, 0.5]
+  news: []
+  sessionEmphasis: []
+  correlation: { correlation: 0.85, injectDivergence: true }
+  gapsPerDay: 0
+  spreadMultiplier: 1

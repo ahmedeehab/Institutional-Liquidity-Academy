@@ -1,0 +1,37 @@
+title: Trend Structure (HH, HL, LH, LL)
+noun: trend
+aliases: [market structure, higher highs and higher lows, lower lows and lower highs, swing structure]
+domains: [market-structure, smart-money-concepts, institutional-order-flow]
+summary: >-
+  An uptrend is a series of higher highs and higher lows; a downtrend is lower lows and lower highs. Each new high is a
+  close through the last one that holds on the retest, so the trend is classified as a breakout process.
+rulebookRefs: [detection.zigzagAtr, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    A participant adding to a position in stages pushes price through each prior high and lets it rest on the way. The
+    breaks recruit breakout traders and stop out late sellers; the pullbacks refill the participant, and each higher low
+    marks where that buying was defended.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 4], expansion: [2, 4] }
+  failures:
+    - [New high fails to hold, 'A high that closes back below the prior high is a reclaim; the trend is stalling.']
+    - [Higher low broken, 'A close below the last higher low prints the first lower low: the character has changed.']
+    - [Shrinking legs, 'Each push gaining less than the last, with deeper pullbacks, warns that the trend is ending.']
+candle: >-
+  Impulse legs are runs of full-bodied candles closing near their highs; pullbacks are smaller candles with overlapping
+  bodies and wicks on both sides.
+structure: >-
+  Higher highs and higher lows (or lower lows and lower highs). Each high breaks the last one with a close, and each low
+  holds above the last one.
+mtf:
+  band: swing
+  notes:
+    H4: Read the trend here. The sequence of H4 highs and lows is the structure that lower timeframes trade within.
+    H1: Each H1 pullback into a higher low is where the trend refuels. Mark the internal low it grabs.
+prerequisites: [swing-points]
+related: [break-of-structure, change-of-character, retracements-ote, liquidity-generation]
+difficulty: 2
+minutes: 12

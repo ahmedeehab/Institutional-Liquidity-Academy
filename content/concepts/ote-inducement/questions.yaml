@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where does the inducement usually form in an OTE inducement?
+  options:
+    - [a, At the first pullback near the midpoint of the leg]
+    - [b, Inside the OTE band, 'Then it would be the entry.']
+    - [c, At the leg's high, 'That is the target.']
+    - [d, Below the origin, 'That would end the leg.']
+  answer: a
+  explanation: The first pullback stops short of the OTE; its low is the bait.
+  level: remember
+- type: true-false
+  stem: The OTE band is the 62 to 79 percent retracement of the impulse.
+  answer: true
+  explanation: That is the house definition of the optimal trade entry.
+  level: remember
+- type: single-choice
+  stem: Price wicks from the inducement low into the 70 percent level and closes back above the low. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The run reached the band.']
+  answer: a
+  explanation: Through the low and closed back above it is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: The first pullback already reached 65 percent of the leg. What is it?
+  options:
+    - [a, The entry; there is no separate inducement in front of the OTE]
+    - [b, The inducement, 'It is already inside the OTE.']
+    - [c, A failed leg, 'It is within the band.']
+    - [d, Irrelevant, 'It is the zone the setup wants.']
+  answer: a
+  explanation: When the first pullback is already in the band, the OTE is reached without an inducement.
+  level: analyze

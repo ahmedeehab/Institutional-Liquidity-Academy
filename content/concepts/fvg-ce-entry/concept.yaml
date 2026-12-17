@@ -1,0 +1,48 @@
+title: FVG Consequent Encroachment Entry
+noun: CE entry
+aliases: [CE entry, gap midpoint entry, consequent encroachment entry]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  After a sweep and displacement, the entry is a limit at the consequent encroachment of the gap, its exact midpoint.
+  Bodies may wick through the midpoint but should not close beyond it. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: rebalance
+  intentNote: >-
+    A gap is one-sided delivery. Price returns to rebalance it, and the midpoint is where the rebalancing is complete
+    enough for the participant to continue the move.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.6], resolution: [1, 3], expansion: [1.8, 3.2] }
+  failures:
+    - [Close beyond the midpoint, 'A body closing below the CE means the gap is being filled for real.']
+    - [Gap too small, 'A gap narrower than a tenth of an ATR leaves no room between entry and stop.']
+    - [Second return, 'Gaps are strongest on the first return.']
+candle: >-
+  The return candle wicks to the midpoint, often to the pip, and closes back above it.
+structure: >-
+  The gap sits inside the displacement leg after a sweep; the return to its midpoint makes the higher low.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the displacement's gap and its midpoint.
+    M5: Rest the limit at the midpoint; read the closes around it.
+model:
+  window: The killzone of the displacement.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - A sweep, then displacement that leaves a gap.
+    - Mark the gap's midpoint, its consequent encroachment.
+    - A limit at the midpoint.
+    - The stop below the gap, or below the sweep when the gap is small.
+    - The target is the pool the displacement points to.
+  stop: Below the gap's far edge, or below the sweep.
+  target: The pool the displacement points to.
+  rr: [2, 4]
+prerequisites: [consequent-encroachment, engineered-fair-value-gaps]
+related: [consequent-encroachment, ict-2022-model, silver-bullet, unicorn-model]
+difficulty: 2
+minutes: 10

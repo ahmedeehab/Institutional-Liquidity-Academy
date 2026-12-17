@@ -1,0 +1,32 @@
+title: SMT Continuation
+noun: SMT continuation
+aliases: [continuation SMT, trend SMT, pullback SMT]
+domains: [ict-concepts, smart-money-concepts, trade-execution]
+summary: 'SMT inside a trend: at a pullback, one correlated market takes the last low while its twin holds a higher low. The market that holds shows the pullback is over and the trend continues. Classified as a sweep.'
+rulebookRefs: [detection.smt, classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: In a trend, the positioned participant adds on pullbacks. Running the pullback low in one market while defending the other is how the add is filled; the divergence marks the end of the pullback.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Trend already broken, 'If the strong low has broken, there is no trend to continue.']
+    - [Both markets take the low, 'Without divergence, the pullback may be deeper.']
+    - [No shift, SMT without a shift is not yet an entry.]
+candle: One market wicks below the pullback low; the twin holds and closes strong.
+structure: 'In an uptrend: one market makes a lower low in the pullback, the twin a higher low; the trend resumes.'
+mtf:
+  band: intraday
+  notes:
+    H1: Confirm the trend in both markets.
+    M15: In the pullback, compare the lows; trade the shift after the divergence.
+prerequisites: [smt-divergence, strong-highs-lows]
+related: [smt-divergence, smt-inducement, a-plus-ote-continuation, valid-pullback]
+difficulty: 3
+minutes: 12

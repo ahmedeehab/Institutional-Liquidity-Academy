@@ -1,0 +1,33 @@
+title: Liquidity Nesting
+noun: liquidity nesting
+aliases: [nested liquidity, nested pools, pool inside an array]
+domains: [multi-timeframe-analysis, liquidity-engineering, institutional-delivery-models]
+summary: 'A lower-timeframe pool sitting inside a higher-timeframe array: an M15 low inside an H1 discount order block or gap. Running the nested pool delivers price into the array, where the higher timeframe takes over. Classified as a sweep.'
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.fvg]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: The higher-timeframe participant fills inside his array; the lower-timeframe stops nested in it are the counterparty. Running them is how the array is reached and the size filled.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [No higher-timeframe array, 'Without the array around it, the pool is not nested.']
+    - [The array fails, 'If price closes through the higher-timeframe array, the nesting failed.']
+    - [Wrong side, A pool above a discount array is not nested in it.]
+candle: The run of the nested low wicks into the higher-timeframe zone, then strong closes away.
+structure: Lower-timeframe structure inside a higher-timeframe zone; the run shifts lower-timeframe structure in the higher timeframe's direction.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the H1 discount arrays: order blocks and gaps.'
+    M15: 'Find the M15 lows sitting inside them: the nested pools.'
+    M5: Enter after the run of the nested pool and the shift.
+prerequisites: [draw-on-liquidity, engineered-order-blocks]
+related: [liquidity-stacking, liquidity-alignment, extreme-poi, decisional-poi]
+difficulty: 3
+minutes: 12

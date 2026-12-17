@@ -1,0 +1,38 @@
+title: Liquidity Harvesting
+noun: harvest
+aliases: [stacked pool run, multi-pool harvest]
+domains: [liquidity-engineering, market-manipulation, institutional-order-flow]
+summary: >-
+  Several pools stacked on one side are taken in a single run: equal lows, an old low and a session low, harvested one
+  after another. The reversal comes only after the last, largest pool is swept.
+rulebookRefs: [liquidityScore, classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    One pool may not hold enough orders for a large position. Running through several stacked pools in one move
+    harvests them all; the reversal starts once the deepest pool has filled the rest.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.3, 1.0], resolution: [1, 4], expansion: [2, 4] }
+  failures:
+    - [
+        Reversing at the first pool,
+        'Fading the first pool of a stack is the usual mistake; the run continues to the next.',
+      ]
+    - [Acceptance after the last pool, 'Closes beyond the deepest pool mean the harvest fuelled a breakout.']
+    - [Unclear stack, 'If the pools are far apart, they are separate events, not one harvest.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      List every pool on the side being run, with its distance in ATR: equal levels, old swings, session and daily extremes.
+    M15: >-
+      Read the run through each pool and wait for the deepest one before looking for the shift.
+relationships:
+  stacking: >-
+    Harvesting is stacking in action: pools from several timeframes within a couple of ATR are run as one.
+prerequisites: [liquidity-sweeps, engineered-equal-lows]
+related: [liquidity-cascades, liquidity-transfer, stop-hunts, liquidity-accumulation]
+difficulty: 4
+minutes: 14

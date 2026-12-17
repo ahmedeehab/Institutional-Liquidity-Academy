@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What distinguishes a manufactured pool from an old one?
+  options:
+    - [a, It is built within one session and used soon after]
+    - [b, It always sits at a round number, 'Not required.']
+    - [c, It is always external, 'Manufactured pools are usually internal and young.']
+    - [d, It has no stops behind it, 'It has stops; that is the point.']
+  answer: a
+  explanation: Speed of construction and use is the defining feature.
+  level: understand
+- type: true-false
+  stem: Manufactured pools are best traded with multi-day targets.
+  answer: false
+  explanation: They are intraday tools; close by the end of the session.
+  level: apply
+- type: single-choice
+  stem: In which condition are manufactured pools most common?
+  options:
+    - [a, Low volatility]
+    - [b, High volatility, 'Price moves too much to hold a level.']
+    - [c, Liquidity crisis, 'No tidy levels form.']
+    - [d, Expansion, 'No time to build them.']
+  answer: a
+  explanation: Quiet price action allows several tidy touches in a short time.
+  level: remember
+- type: single-choice
+  stem: Price builds three touches at one high within an hour, then closes above it with large bodies. What was it?
+  options:
+    - [a, 'A launch pad for a breakout, not a pool to sweep']
+    - [b, A manufactured sweep, 'There were closes above.']
+    - [c, A grab, 'Closes above rule out a grab.']
+    - [d, A reclaim, 'Price did not return inside.']
+  answer: a
+  explanation: Closes beyond with displacement mean the level was accepted.
+  level: analyze
+  classification: breakout

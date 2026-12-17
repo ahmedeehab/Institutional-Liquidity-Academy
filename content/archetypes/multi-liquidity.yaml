@@ -1,0 +1,16 @@
+id: multi-liquidity
+title: Multi-liquidity
+summary: Several pools sit between entry and target; the delivery takes them one by one and pauses at each.
+description: |
+  Multi-liquidity examples place internal pools between the setup and its external target. The delivery takes them in order — sweeping each, pausing, then continuing — which is how real moves travel: from one pool to the next, not in a straight line.
+
+  The skill is target selection and management: which pool is a partial-profit level, where price is likely to pause, and when the final external pool is likely to be reached.
+modifier:
+  archetype: multi-liquidity
+  noise: { wickMultiplier: 1.1, bodyJitterAtr: 0.04 }
+  extraInducements: 0
+  extraLiquidityTargets: 2
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: false
+  timeframeDepth: 1

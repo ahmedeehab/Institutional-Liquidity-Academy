@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which orders make up sell-side liquidity?
+  options:
+    - [a, Sell stops of buyers and sell-stop entries of breakdown traders]
+    - [b, Limit sell orders above the high, 'Offers above price are on the other side of the market.']
+    - [c, Buy stops above the swing high, 'That is buy-side liquidity.']
+    - [d, Take-profit orders of short sellers above price, 'Those are buy orders, and they sit above.']
+  answer: a
+  explanation: Sell-side liquidity is every sell order waiting below a low, whether it protects a long or enters a breakdown.
+  level: remember
+- type: true-false
+  stem: A large buyer benefits when price runs below an obvious low, because stops below it become market sell orders.
+  answer: true
+  explanation: The triggered stops are sellers on demand, so the buyer can fill size at a discount.
+  level: understand
+- type: single-choice
+  stem: Price runs 0.4 ATR below a swing low, closes back above in the same bar and then displaces higher through the last internal high. What is it?
+  options:
+    - [a, A sweep of sell-side liquidity]
+    - [b, A breakdown, 'There was no close below, so nothing was accepted.']
+    - [c, A reclaim, 'A reclaim needs at least one close below first.']
+    - [d, A grab, 'The swing low is external and the move reverses: that is a sweep, not a grab.']
+  answer: a
+  explanation: Wick only, quick rejection and a shift in the opposite direction match the sweep definition.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: When is a sell-side run **least** likely to reverse?
+  options:
+    - [a, In a bear market with the daily draw lower]
+    - [b, In a range with the run at the range low, 'This is the classic reversal case.']
+    - [c, During compression before an expansion, 'Compression runs often reverse sharply.']
+    - [d, When a correlated market fails to make a new low, 'That divergence supports the reversal.']
+  answer: a
+  explanation: When the higher timeframe is delivering lower, lows tend to break and hold.
+  level: evaluate

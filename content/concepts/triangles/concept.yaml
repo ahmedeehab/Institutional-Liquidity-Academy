@@ -1,0 +1,37 @@
+title: Triangles
+noun: triangle
+aliases: [ascending triangle, descending triangle, flat-top triangle, flat-bottom triangle]
+domains: [pattern-recognition, liquidity-engineering, institutional-delivery-models]
+summary: >-
+  A flat side of equal highs or lows and a sloped side closing in on it. Stops pile up beyond the flat side with each
+  test, and the close through it releases them. Classified as the breakout of the flat side.
+rulebookRefs: [detection.equalLevels, detection.trendline, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    Each test of the flat side adds stops beyond it while the rising lows show the participant buying higher each time.
+    The close through the flat side turns those stops into fuel for the expansion.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.3, 1.2], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Break that closes back,
+        'A close through the flat side that falls back within two candles is a false breakout; the stops were the target.',
+      ]
+    - [Break at the apex, 'A triangle that runs into its apex before breaking has lost its energy.']
+    - [Flat side not flat, 'Highs more than about 0.2 ATR apart are not a flat side.']
+candle: >-
+  Candles shrink as the sides close in; the break is a displacement candle that closes through the flat side.
+structure: >-
+  Equal highs on the flat side and higher lows on the sloped side: the range compresses until the flat side breaks.
+mtf:
+  band: intraday
+  notes:
+    H1: Draw the flat side and the sloped line on H1.
+    M15: Trade the M15 close through the flat side and the return into its gap.
+prerequisites: [engineered-equal-highs, engineered-trendline-liquidity]
+related: [wedges, flags-pennants, engineered-consolidation-liquidity, liquidity-breakouts]
+difficulty: 2
+minutes: 11

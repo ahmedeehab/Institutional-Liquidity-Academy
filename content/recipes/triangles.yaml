@@ -1,0 +1,10 @@
+title: An ascending triangle and the break of its flat top
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: tri, pattern: triangle, side: buy-side, bars: 48, label: the triangle }
+  - take: { id: break, target: tri.high, resolution: breakout, label: the break of the flat side }
+  - displace: { id: leg, direction: up, strength: 2.0, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

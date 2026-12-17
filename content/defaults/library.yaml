@@ -1,0 +1,81 @@
+# Authoring defaults for concept files (content/README.md, "Concept shorthand").
+# A concept states its timeframe band and the few notes that are specific to it; everything else
+# comes from here. "{noun}" is replaced with the concept's noun (concept.yaml `noun`).
+
+mtfBands:
+  position:
+    {
+      MN1: context,
+      W1: setup,
+      D1: setup,
+      H4: trigger,
+      H1: execution,
+      M15: execution,
+      M5: not-applicable,
+      M1: not-applicable,
+    }
+  swing:
+    { MN1: context, W1: context, D1: setup, H4: setup, H1: trigger, M15: execution, M5: execution, M1: not-applicable }
+  intraday: { MN1: context, W1: context, D1: context, H4: setup, H1: setup, M15: trigger, M5: execution, M1: execution }
+  scalp:
+    { MN1: not-applicable, W1: context, D1: context, H4: context, H1: setup, M15: setup, M5: trigger, M1: execution }
+
+roleBars:
+  context: null
+  setup: [20, 120]
+  trigger: [3, 24]
+  execution: [1, 12]
+  not-applicable: null
+
+roleNotes:
+  context: >-
+    Read the draw on liquidity here: which external pool lies beyond the {noun}, and whether price is trading in
+    premium or discount of the dealing range.
+  setup: >-
+    The {noun} can be marked on this timeframe. Note the pool, count the touches and see which side of the
+    dealing range the pool protects.
+  trigger: >-
+    Watch the take on this timeframe: how far price penetrates, whether candles close beyond, and whether the
+    reaction displaces and leaves a fair value gap.
+  execution: >-
+    Refine the entry here, into the displacement's gap or order block. The stop belongs beyond the extreme of
+    the take, not at the pool.
+  not-applicable: >-
+    Too far from the scale of the {noun} to add information; leave this chart closed.
+
+relationships:
+  nesting: >-
+    When a lower-timeframe version of the {noun} forms inside a higher-timeframe one, the larger pool becomes its
+    objective. Trade the inner setup only in the direction that leads to the outer pool.
+  alignment: >-
+    The read is strongest when the higher-timeframe draw on liquidity points the same way as the reaction that
+    follows the take. Against the draw, treat the reaction as a short-lived move.
+  stacking: >-
+    Pools from several timeframes at almost the same price as the {noun} make one larger pool. Expect a deeper run
+    through the stack before any reaction, and size the stop for it.
+  chaining: >-
+    One timeframe's event becomes the next timeframe's trigger: the higher-timeframe take creates the
+    lower-timeframe structure break, and that break is what you execute.
+  conflict: >-
+    When the higher timeframe is delivering through the level, a lower-timeframe reversal signal at the {noun} is
+    usually a grab on the way, not a turn. Stand aside or trade with the higher timeframe.
+  confluence: >-
+    Confluence adds weight to the {noun}: a killzone, an unmitigated PD array or the edge of the dealing range at the
+    same place. Without it, the level is only a level.
+
+# Risk notes per condition, used when a concept gives no condition-specific risk.
+conditionRisks:
+  bull: In a bull market, sell-side takes resolve upward more often; short setups need a higher-timeframe reason.
+  bear: In a bear market, buy-side takes resolve downward more often; long setups need a higher-timeframe reason.
+  sideways: Ranges pay both edges but punish breakout chasing; expect the middle of the range to chop.
+  trending: Pullbacks are shallow and the take is often a grab; fading the trend is the costly mistake.
+  volatile: Wicks run further than usual; widen the stop by the larger ATR rather than tightening the entry.
+  low-volatility: Penetrations are small and follow-through is slow; targets must shrink with the range.
+  high-volatility: Wider penetration and faster delivery; reduce size so the wider stop costs the same.
+  news: The release can take both sides within minutes; do not hold a fresh entry through the print.
+  session-open: Opens produce the first run of the day; the first take is often the false one.
+  session-transition: Liquidity thins between sessions; a take here may wait for the next session to resolve.
+  liquidity-crisis: Gaps and slippage replace clean wicks; stops may fill far beyond the level. Trade small or not at all.
+  expansion: Takes resolve fast and run far; late entries chase and get the worst price.
+  compression: Pools stack up in a narrowing range; the eventual take is sharp and often runs both sides.
+  correlation-divergence: Confirm with the correlated market; a take that its twin does not make is the signal.

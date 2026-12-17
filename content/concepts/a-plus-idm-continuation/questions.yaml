@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where is the IDM in this model?
+  options:
+    - [a, The minor low in front of the break's gap]
+    - [b, The external low, 'That is far below.']
+    - [c, The break's high, 'That is a partial target.']
+    - [d, The midnight open, 'A reference, not the IDM.']
+  answer: a
+  explanation: The IDM is the minor low early buyers trust, just above the gap.
+  level: remember
+- type: single-choice
+  stem: The IDM is wicked into the gap and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'It ran into a point of interest.']
+  answer: a
+  explanation: Through the IDM and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: Inducement is an extra point in this model, not a gate.
+  answer: false
+  explanation: The model adds inducement as its own gate.
+  level: understand
+- type: single-choice
+  stem: Every gate is met and the extras are inducement and 3 R only. What is the grade?
+  options:
+    - [a, 'A: every gate, two extras']
+    - [b, A+, 'A+ needs three extras.']
+    - [c, B, 'B is for a missed gate or no extras.']
+    - [d, C, 'Every gate is met.']
+  answer: a
+  explanation: Eight gate points plus two extras is 10 of 13, an A.
+  level: analyze

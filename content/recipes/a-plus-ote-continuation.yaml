@@ -1,0 +1,23 @@
+title: An impulse breaks structure, the pullback runs the IDM, and the shift's OTE is bought in the London killzone with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+structure: true
+events:
+  - displace:
+      { id: bos, direction: up, strength: 2.8, candles: 4, break: external, label: the impulse that breaks structure }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: fvg,
+        bars: 14,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take: { id: take, target: idm, resolution: sweep, session: london+30, poi: fvg, label: the IDM run into the gap }
+  - displace: { id: shift, direction: up, strength: 2.6, candles: 4, break: internal }
+  - retrace: { id: entry, into: ote, depth: 0.7, label: the optimal trade entry }
+  - deliver: { id: target, target: swing-high }

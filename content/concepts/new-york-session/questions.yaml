@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: When is the New York AM killzone?
+  options:
+    - [a, '07:00 to 10:00 New York time']
+    - [b, '02:00 to 05:00', London.]
+    - [c, '13:30 to 16:00', New York PM.]
+    - [d, '20:00 to 00:00', Asia.]
+  answer: a
+  explanation: 'New York AM: 07:00 to 10:00.'
+  level: remember
+- type: single-choice
+  stem: London rallied but the daily draw above is not yet reached. What does New York usually do?
+  options:
+    - [a, "Run London's pullback low, then continue higher"]
+    - [b, Reverse London, Reversal is likelier when the draw is reached.]
+    - [c, Stay flat, New York is the most active session.]
+    - [d, Run London's high and reverse, Only at the draw.]
+  answer: a
+  explanation: 'Draw ahead: continuation.'
+  level: apply
+- type: true-false
+  stem: The 08:30 release spike is the best entry of the New York session.
+  answer: false
+  explanation: Trade the reaction after the bar closes, not the spike.
+  level: apply
+- type: single-choice
+  stem: When does New York tend to reverse London?
+  options:
+    - [a, When London has already reached the daily draw]
+    - [b, Every Friday, Day alone does not decide.]
+    - [c, When Asia was quiet, Not related.]
+    - [d, Never, 'It does, at the draw.']
+  answer: a
+  explanation: 'Draw reached: reversal.'
+  level: understand

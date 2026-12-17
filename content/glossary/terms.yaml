@@ -1,0 +1,1171 @@
+# Glossary. Omitted fields default to: aliases [], abbreviation null, relatedConceptIds [],
+# relatedTermIds [], disambiguation null. Definitions use the academy's house definitions (rulebook v1).
+terms:
+  # ---- Liquidity -----------------------------------------------------------------------------------------
+  - id: liquidity
+    term: Liquidity
+    definition: >-
+      Resting orders that another participant can trade against: stop losses, pending entries and limit orders.
+      In this academy the word means orders at a price, not trading volume in general.
+    relatedTermIds: [liquidity-pool, buy-side-liquidity, sell-side-liquidity]
+  - id: liquidity-pool
+    term: Liquidity pool
+    aliases: [pool]
+    definition: >-
+      A cluster of resting orders at a level many traders can see: above an obvious high, below an obvious low,
+      along a trendline or at the edge of a range. Pools are scored by touches, equality, age, higher-timeframe and
+      session significance, round numbers and stacking.
+    relatedConceptIds: [liquidity-chains]
+    relatedTermIds: [engineered-liquidity-term, draw-on-liquidity]
+  - id: buy-side-liquidity
+    term: Buy-side liquidity
+    abbreviation: BSL
+    aliases: [buy stops]
+    definition: >-
+      Orders resting **above** highs: the buy stops of short sellers and the buy-stop entries of breakout traders.
+      Taking it fills sell orders for a participant who wants to sell high.
+    relatedConceptIds: [engineered-buy-side-liquidity, buy-side-liquidity]
+    relatedTermIds: [sell-side-liquidity]
+  - id: sell-side-liquidity
+    term: Sell-side liquidity
+    abbreviation: SSL
+    aliases: [sell stops]
+    definition: >-
+      Orders resting **below** lows: the sell stops of buyers and the sell-stop entries of breakdown traders. Taking
+      it fills buy orders for a participant who wants to buy low.
+    relatedConceptIds: [engineered-sell-side-liquidity, sell-side-liquidity]
+    relatedTermIds: [buy-side-liquidity]
+  - id: external-liquidity
+    term: External liquidity
+    aliases: [external range liquidity, ERL]
+    definition: >-
+      Pools beyond the swing high and swing low that bound the current dealing range. Price runs from internal to
+      external liquidity and back.
+    relatedConceptIds: [engineered-external-liquidity, internal-to-external-transfers, external-range-liquidity]
+    relatedTermIds: [internal-liquidity, dealing-range]
+  - id: internal-liquidity
+    term: Internal liquidity
+    aliases: [internal range liquidity, IRL]
+    definition: >-
+      Pools and imbalances inside the dealing range: minor swing highs and lows, fair value gaps and equal levels
+      that form within a leg.
+    relatedConceptIds: [engineered-internal-liquidity, external-to-internal-transfers, internal-range-liquidity]
+    relatedTermIds: [external-liquidity]
+  - id: engineered-liquidity-term
+    term: Engineered liquidity
+    definition: >-
+      A pool that price action has made unusually obvious, through repeated tests, equal levels or a tidy range,
+      so that many traders place orders at the same place. The framework names fifteen kinds.
+    relatedConceptIds: [engineered-equal-highs, engineered-range-liquidity, engineered-liquidity]
+    relatedTermIds: [liquidity-pool, inducement]
+  - id: draw-on-liquidity
+    term: Draw on liquidity
+    abbreviation: DOL
+    aliases: [draw]
+    definition: >-
+      The pool price is most likely to reach next, read from the higher timeframe. Every setup is judged against it:
+      a reaction toward the draw is a trade, a reaction away from it is usually a pullback.
+    relatedConceptIds: [liquidity-attraction, draw-on-liquidity, liquidity-reallocation]
+  - id: resting-orders
+    term: Resting orders
+    definition: >-
+      Orders that wait at a price until it trades: stops, limits and pending entries.
+    relatedTermIds: [liquidity]
+  - id: stop-cluster
+    term: Stop cluster
+    definition: >-
+      A concentration of stop-loss orders just beyond an obvious level. When it triggers, it adds market orders in
+      one direction, which a larger participant can trade against.
+    relatedConceptIds: [stop-hunts]
+  - id: equal-highs
+    term: Equal highs
+    abbreviation: EQH
+    aliases: [relative equal highs]
+    definition: >-
+      Two or more highs within 0.1 ATR of each other and at least five bars apart. Equal highs advertise buy-side
+      liquidity above them.
+    relatedConceptIds: [engineered-equal-highs]
+    relatedTermIds: [equal-lows]
+  - id: equal-lows
+    term: Equal lows
+    abbreviation: EQL
+    aliases: [relative equal lows]
+    definition: >-
+      Two or more lows within 0.1 ATR of each other and at least five bars apart. Equal lows advertise sell-side
+      liquidity below them.
+    relatedConceptIds: [engineered-equal-lows]
+    relatedTermIds: [equal-highs]
+  - id: double-top
+    term: Double top
+    definition: >-
+      Two peaks at about the same price with a clear trough between them. Classic charting reads it as reversal; in
+      this framework it is first a buy-side pool.
+    relatedConceptIds: [engineered-double-tops, triple-tops-bottoms]
+  - id: double-bottom
+    term: Double bottom
+    definition: >-
+      Two troughs at about the same price with a clear peak between them: a sell-side pool before it is a pattern.
+    relatedConceptIds: [engineered-double-bottoms, triple-tops-bottoms]
+  - id: round-number
+    term: Round number
+    aliases: [psychological level, big figure]
+    definition: >-
+      A price ending in zeros, such as 1.1000 or 21,000, where orders gather out of habit. The rulebook steps are
+      0.005 for FX majors, 100 for index futures and 10 for metals.
+  # ---- Classification ----------------------------------------------------------------------------------
+  - id: sweep
+    term: Sweep
+    aliases: [liquidity sweep, raid, liquidity raid]
+    definition: >-
+      A wick through an **external** pool, 0.05 to 1.0 ATR deep, with no candle closing beyond the level on the event
+      timeframe and a rejection within three bars. Intent: reversal.
+    relatedConceptIds: [liquidity-sweeps]
+    relatedTermIds: [grab, reclaim, breakout]
+    disambiguation:
+      note: >-
+        Many sources use sweep, grab, raid and run as synonyms. The academy separates them, because the separate
+        cases need different entries, stops and targets.
+      houseDefinition: Wick only, external pool, zero closes beyond, rejection within three bars, reversal intent.
+  - id: grab
+    term: Grab
+    aliases: [liquidity grab]
+    definition: >-
+      A shallow wick, at most about 0.3 ATR, into an **internal** pool with no close beyond, after which price
+      continues in the prevailing direction.
+    relatedConceptIds: [liquidity-grabs]
+    relatedTermIds: [sweep]
+    disambiguation:
+      note: Elsewhere "grab" often means any stop run. Here it is the shallow, internal, continuation case only.
+      houseDefinition: Shallow wick into internal liquidity, no close beyond, continuation of the prevailing flow.
+  - id: reclaim
+    term: Reclaim
+    aliases: [liquidity reclaim]
+    definition: >-
+      One or more closes beyond a level, then a close back inside and a retest from the inside that holds. It traps
+      the traders who entered on the break.
+    relatedConceptIds: [liquidity-reclaims, false-breakouts]
+    relatedTermIds: [false-breakout, breakout]
+  - id: breakout
+    term: Breakout
+    aliases: [liquidity breakout]
+    definition: >-
+      Closes beyond a level with displacement and no return inside within the rulebook window; the retest from the
+      far side holds.
+    relatedConceptIds: [liquidity-breakouts]
+    relatedTermIds: [acceptance, reclaim]
+  - id: hybrid
+    term: Hybrid
+    definition: >-
+      A sequence of base classes within 24 bars that together make one event: breakout then reclaim (a false
+      breakout), grab then sweep, or sweep then breakout (power of three).
+    relatedTermIds: [false-breakout, power-of-three]
+  - id: false-breakout
+    term: False breakout
+    aliases: [failed breakout, fakeout]
+    definition: >-
+      A breakout that is reclaimed: closes beyond, then back inside within the window. Classified as the hybrid
+      breakout → reclaim.
+    relatedConceptIds: [false-breakouts]
+    relatedTermIds: [reclaim, hybrid]
+  - id: stop-hunt
+    term: Stop hunt
+    aliases: [stop run, liquidity run]
+    definition: >-
+      A fast move whose purpose is to trigger the stops beyond a level. It is a description of order flow, not proof
+      of anyone's intent; the trade is in what follows.
+    relatedConceptIds: [stop-hunts]
+  - id: penetration
+    term: Penetration
+    definition: >-
+      How far price trades beyond a level, measured in ATR of the event timeframe. Sweeps penetrate 0.05 to 1.0 ATR,
+      grabs about 0.3 ATR or less.
+  - id: close-beyond
+    term: Close beyond
+    definition: >-
+      A candle body closing on the far side of a level on the event timeframe. The count of closes beyond is the
+      main test that separates a sweep from a reclaim or a breakout.
+    relatedTermIds: [sweep, reclaim, breakout]
+  - id: rejection
+    term: Rejection
+    relatedConceptIds: [rejection-wicks]
+    definition: Price returning back inside a level quickly, leaving a wick; for a sweep, within three bars.
+  - id: acceptance
+    term: Acceptance
+    definition: >-
+      Price trading and closing beyond a level and staying there for the rulebook window. Acceptance is what turns a
+      take into a breakout.
+    relatedTermIds: [breakout]
+  - id: displacement
+    term: Displacement
+    relatedConceptIds: [displacement, price-expansion, cisd]
+    definition: >-
+      A strong move with large bodies, at least 1.2 ATR each, closing in the outer quarter of their range. It shows
+      committed order flow and usually leaves a fair value gap.
+    relatedTermIds: [fair-value-gap, market-structure-shift]
+  - id: inducement
+    term: Inducement
+    abbreviation: IDM
+    definition: >-
+      A minor pool placed close to a real level so that early traders enter or set stops there. It is taken first,
+      and its orders become fuel for the real move. Under the structural definition, the IDM is the low of the first
+      pullback after a break of structure.
+    relatedConceptIds:
+      [
+        engineered-inducement,
+        inducement-idm,
+        inducement-shift,
+        equal-level-inducement,
+        structural-inducement,
+        candle-inducement,
+        algorithmic-inducement,
+      ]
+    relatedTermIds: [point-of-interest, inducement-shift-term, valid-pullback-term]
+  - id: trap
+    term: Trap
+    definition: >-
+      A move that invites an entry and then reverses through it, so the trapped positions' stops add to the reverse
+      move.
+    relatedConceptIds: [false-breakouts, engineered-inducement]
+  # ---- Structure --------------------------------------------------------------------------------------------
+  - id: swing-high
+    term: Swing high
+    relatedConceptIds: [swing-points]
+    definition: A high with lower highs on both sides; the rulebook confirms it with a fractal on each side.
+    relatedTermIds: [swing-low, market-structure]
+  - id: swing-low
+    term: Swing low
+    relatedConceptIds: [swing-points]
+    definition: A low with higher lows on both sides.
+    relatedTermIds: [swing-high]
+  - id: market-structure
+    term: Market structure
+    relatedConceptIds: [trend-structure, swing-points]
+    definition: >-
+      The sequence of swing highs and lows. Higher highs and higher lows make bullish structure; lower lows and lower
+      highs make bearish structure.
+  - id: break-of-structure
+    term: Break of structure
+    relatedConceptIds: [break-of-structure, internal-bos, external-bos]
+    abbreviation: BOS
+    definition: A close beyond the last swing in the direction of the trend; it confirms continuation.
+    relatedTermIds: [change-of-character, market-structure-shift]
+  - id: change-of-character
+    term: Change of character
+    relatedConceptIds: [change-of-character]
+    abbreviation: CHoCH
+    definition: The first close beyond a swing against the trend; an early warning that the trend may be turning.
+    relatedTermIds: [break-of-structure]
+  - id: market-structure-shift
+    term: Market structure shift
+    relatedConceptIds: [market-structure-shift, cisd]
+    abbreviation: MSS
+    definition: >-
+      A break of the last internal swing against the prior move, made with displacement, right after a pool is
+      taken. It is the confirmation step of a sweep.
+    relatedTermIds: [displacement, sweep]
+  - id: internal-structure
+    term: Internal structure
+    relatedConceptIds: [internal-external-structure, internal-bos, structural-inducement]
+    definition: The minor swings inside a leg. Breaking them changes the short-term picture, not the trend.
+  - id: external-structure
+    term: External structure
+    relatedConceptIds: [internal-external-structure, external-bos]
+    definition: The major swings that bound the dealing range. Breaking them changes the trend.
+  - id: dealing-range
+    term: Dealing range
+    relatedConceptIds: [dealing-ranges]
+    definition: >-
+      The range between the swing high and swing low that price is currently trading within. Its edges hold external
+      liquidity; its middle is equilibrium.
+    relatedTermIds: [premium, discount, equilibrium]
+  - id: premium
+    term: Premium
+    definition: The upper half of the dealing range. Sellers prefer to sell here.
+    relatedConceptIds: [engineered-premium-liquidity, dealing-ranges]
+    relatedTermIds: [discount, equilibrium]
+  - id: discount
+    term: Discount
+    definition: The lower half of the dealing range. Buyers prefer to buy here.
+    relatedConceptIds: [engineered-discount-liquidity, dealing-ranges]
+    relatedTermIds: [premium]
+  - id: equilibrium
+    term: Equilibrium
+    relatedConceptIds: [dealing-ranges]
+    abbreviation: EQ
+    definition: The 50% level of the dealing range; price is neither expensive nor cheap.
+  - id: optimal-trade-entry
+    term: Optimal trade entry
+    relatedConceptIds: [retracements-ote, ote-entry-model, a-plus-ote-continuation]
+    abbreviation: OTE
+    definition: The 62% to 79% retracement of the displacement leg, the preferred entry depth in the house rules.
+  # ---- PD arrays ------------------------------------------------------------------------------------------
+  - id: pd-array
+    term: PD array
+    aliases: [premium and discount array]
+    definition: >-
+      A reference zone where price is expected to react: fair value gaps, order blocks, breakers, mitigation blocks,
+      liquidity voids and old highs and lows.
+  - id: fair-value-gap
+    term: Fair value gap
+    abbreviation: FVG
+    definition: >-
+      A three-candle gap where the first candle's high and the third candle's low (or the reverse) do not overlap,
+      leaving price that traded in only one direction. Minimum size 0.1 ATR.
+    relatedConceptIds: [engineered-fair-value-gaps, consequent-encroachment]
+    relatedTermIds: [imbalance, inverse-fair-value-gap]
+  - id: inverse-fair-value-gap
+    term: Inverse fair value gap
+    abbreviation: IFVG
+    definition: >-
+      A fair value gap that price has closed through. It flips role: a failed bullish gap now acts as resistance.
+    relatedConceptIds: [engineered-inverse-fair-value-gaps, ifvg-entry]
+  - id: imbalance
+    term: Imbalance
+    relatedConceptIds: [volume-imbalances]
+    definition: Price delivered in one direction only, so one side of the market was not offered.
+    relatedTermIds: [fair-value-gap]
+    disambiguation:
+      note: Often used as a synonym for fair value gap. Here it is the wider idea; a fair value gap is one measurable kind.
+      houseDefinition: One-sided delivery; measured as fair value gaps, liquidity voids or volume imbalances.
+  - id: order-block
+    term: Order block
+    abbreviation: OB
+    definition: >-
+      The last opposite-colored candle (its body) before a displacement that breaks structure. Price often returns to
+      it before continuing.
+    relatedConceptIds: [engineered-order-blocks, propulsion-blocks, rejection-blocks, order-block-entry]
+  - id: breaker-block
+    term: Breaker block
+    aliases: [breaker]
+    definition: >-
+      An order block that failed: price broke through it after a liquidity take, and on the return it acts in the
+      opposite role.
+    relatedConceptIds: [engineered-breakers, breaker-entry, unicorn-model]
+  - id: mitigation-block
+    term: Mitigation block
+    definition: >-
+      Like a breaker, but formed after a failure swing that did not take liquidity first. Traders exit losing
+      positions there on the return.
+    relatedConceptIds: [engineered-mitigation-blocks]
+  - id: liquidity-void
+    term: Liquidity void
+    definition: >-
+      Three or more consecutive one-directional candles with almost no overlap (under 15%), leaving a thin area that
+      price tends to revisit.
+    relatedConceptIds: [liquidity-voids]
+  - id: balanced-price-range
+    term: Balanced price range
+    relatedConceptIds: [balanced-price-range, bpr-entry]
+    abbreviation: BPR
+    definition: The overlap of a bullish and a bearish fair value gap; price has been offered both ways there.
+  - id: mitigation
+    term: Mitigation
+    definition: Price returning to a zone where orders were left, letting those positions be closed or added to.
+  - id: rebalance
+    term: Rebalance
+    definition: Price returning into an imbalance to trade the side that was skipped.
+    relatedConceptIds: [repricing]
+  # ---- Time and sessions -----------------------------------------------------------------------------------
+  - id: trading-day
+    term: Trading day
+    definition: >-
+      17:00 to 17:00 New York time. The academy's daily candles, H4 buckets and session windows all start from this
+      clock.
+  - id: killzone
+    term: Killzone
+    definition: >-
+      A session window where institutional activity concentrates: London 02:00 to 05:00, New York AM 07:00 to 10:00
+      and the London close 10:00 to 12:00, all New York time. The New York PM session (13:30 to 16:00) is traded the
+      same way by afternoon models, but it is a session, not a killzone.
+    relatedConceptIds:
+      [engineered-session-liquidity, london-open-model, ny-open-model, killzones, algorithmic-inducement]
+  - id: asian-range
+    term: Asian range
+    definition: The high and low of 20:00 to 00:00 New York time. Its edges are session liquidity for London.
+    relatedConceptIds: [engineered-session-liquidity, asian-session]
+  - id: london-session
+    term: London session
+    definition: 02:00 to 05:00 New York time in the house session profile; it often takes one side of the Asian range.
+    relatedConceptIds: [london-session]
+  - id: new-york-session
+    term: New York session
+    definition: 07:00 to 10:00 New York time for the AM killzone; 13:30 to 16:00 for the PM session.
+    relatedConceptIds: [new-york-session, venom-model]
+  - id: silver-bullet
+    term: Silver bullet
+    definition: >-
+      10:00 to 11:00 New York time (also 03:00 to 04:00 and 14:00 to 15:00), a one-hour window in which a sweep
+      and the first fair value gap after it form the entry.
+    relatedConceptIds: [silver-bullet, a-plus-silver-bullet]
+    relatedTermIds: [killzone, fair-value-gap]
+  - id: midnight-open
+    term: Midnight open
+    definition: The 00:00 New York price; a reference for premium and discount within the day.
+    relatedConceptIds: [midnight-open]
+  - id: opening-range
+    term: Opening range
+    definition: The New York equity open, 09:30 to 10:00, whose high and low become a pool for the rest of the session.
+    relatedConceptIds: [venom-model]
+  - id: session-transition-term
+    term: Session transition
+    definition: The hand-over between sessions (00:00 to 02:00 and 07:00 to 08:30 New York), when liquidity thins.
+  - id: judas-swing
+    term: Judas swing
+    definition: >-
+      The opening move of a session in the wrong direction, which takes one side's liquidity before the real move of
+      the day.
+    relatedConceptIds:
+      [
+        false-breakouts,
+        stop-hunts,
+        session-inducement,
+        london-open-model,
+        a-plus-judas-swing,
+        judas-swing,
+        session-manipulation,
+      ]
+  - id: power-of-three
+    term: Power of three
+    abbreviation: PO3
+    aliases: [AMD, accumulation manipulation distribution]
+    definition: >-
+      Accumulation, manipulation, distribution: a range forms, a sweep takes one side, then price expands to the
+      other. Classified as the hybrid sweep → breakout.
+    relatedConceptIds:
+      [accumulation-campaigns, distribution-campaigns, candle-anatomy, power-of-three-daily, a-plus-power-of-three]
+  - id: accumulation
+    term: Accumulation
+    definition: Building a long position over time inside a range, without moving price much.
+    relatedConceptIds: [liquidity-accumulation, accumulation-campaigns]
+  - id: distribution
+    term: Distribution
+    definition: Selling a position into demand over time, usually near highs and inside a range.
+    relatedConceptIds: [liquidity-distribution, distribution-campaigns]
+  - id: manipulation
+    term: Manipulation
+    definition: >-
+      In this framework, a move that exists to trigger other traders' orders. A description of order flow, not a legal
+      claim.
+  # ---- Delivery and order flow ----------------------------------------------------------------------------
+  - id: order-flow
+    term: Order flow
+    definition: The net direction of executed orders; seen on a chart as displacement, gaps and which pools hold.
+  - id: price-delivery
+    term: Price delivery
+    aliases: [delivery]
+    definition: Price moving from one pool to the next. Efficient delivery moves far with little overlap.
+    relatedConceptIds: [liquidity-delivery, algorithmic-delivery]
+  - id: efficiency
+    term: Efficiency
+    definition: >-
+      Net move divided by the path length over a lookback of 50 bars. Above 0.5 is trending; below 0.25 is sideways in
+      the house thresholds.
+    relatedConceptIds: [repricing]
+  - id: ipda
+    term: Interbank price delivery algorithm
+    abbreviation: IPDA
+    definition: >-
+      A teaching model that describes price as delivered algorithmically between pools on look-back ranges of 20, 40 and
+      60 days. Treat it as a model, not as a known mechanism.
+    relatedConceptIds: [algorithmic-delivery]
+  - id: liquidity-cascade-term
+    term: Liquidity cascade
+    definition: One pool's take triggering the next pool's take in a chain, each run feeding the next.
+    relatedConceptIds: [liquidity-cascades]
+  - id: smt-divergence
+    term: SMT divergence
+    abbreviation: SMT
+    aliases: [smart money technique divergence]
+    definition: >-
+      Two correlated markets disagree at an extreme: one takes the pool, the other does not. The one that fails to
+      make the new extreme shows where strength really is.
+    relatedConceptIds:
+      [stop-hunts, smt-inducement, smt-reversal-model, a-plus-smt-reversal, smt-divergence, smt-continuation]
+  - id: correlation
+    term: Correlation
+    definition: How closely two markets move together; EURUSD and GBPUSD, NAS100 and SPX500, gold and silver.
+    relatedConceptIds: [correlated-pair-analysis]
+  - id: atr
+    term: Average true range
+    abbreviation: ATR
+    definition: The average size of a bar over 14 bars (Wilder). Penetrations, gaps and displacements are measured in ATR.
+  # ---- Timeframes --------------------------------------------------------------------------------------
+  - id: higher-timeframe
+    term: Higher timeframe
+    abbreviation: HTF
+    definition: The timeframe above the one you are trading; it sets the draw on liquidity.
+  - id: lower-timeframe
+    term: Lower timeframe
+    abbreviation: LTF
+    definition: The timeframe below the one you are trading; it refines entries.
+  - id: multi-timeframe-analysis-term
+    term: Multi-timeframe analysis
+    definition: >-
+      Reading one setup through several timeframes, from monthly to one-minute, and checking how they relate: nesting,
+      alignment, stacking, chaining, conflict and confluence.
+  - id: nesting
+    term: Nesting
+    definition: A lower-timeframe pattern inside a higher-timeframe one, inheriting its objective.
+    relatedConceptIds: [liquidity-nesting]
+  - id: alignment
+    term: Alignment
+    definition: Timeframes pointing the same way; the higher-timeframe draw agrees with the lower-timeframe trade.
+    relatedConceptIds: [liquidity-alignment]
+  - id: stacking
+    term: Stacking
+    definition: Pools from several timeframes at nearly the same price, forming one larger pool.
+    relatedConceptIds: [liquidity-stacking]
+  - id: chaining
+    term: Chaining
+    definition: An event on one timeframe causing the trigger on the next lower one.
+    relatedConceptIds: [liquidity-chains]
+  - id: conflict
+    term: Conflict
+    definition: Timeframes disagreeing; the higher timeframe normally wins.
+    relatedConceptIds: [liquidity-conflict]
+  - id: confluence
+    term: Confluence
+    definition: Independent reasons meeting at one price or time, such as a pool, a gap and a killzone.
+    relatedConceptIds: [a-plus-triple-confluence]
+  # ---- Execution and risk ------------------------------------------------------------------------------
+  - id: invalidation
+    term: Invalidation
+    definition: The price or event that proves the read wrong. Every concept page names its invalidation.
+  - id: r-multiple
+    term: R multiple
+    aliases: [risk reward]
+    definition: Profit or loss measured in units of initial risk; a 2R target pays twice the stop distance.
+  - id: position-size
+    term: Position size
+    definition: Units traded so that the stop distance costs a fixed fraction of the account.
+  - id: slippage
+    term: Slippage
+    definition: The difference between the expected and the actual fill price, largest in news and thin liquidity.
+  - id: spread
+    term: Spread
+    definition: The difference between bid and ask; add it to the stop buffer beyond any sweep extreme.
+  - id: price-gap
+    term: Price gap
+    relatedConceptIds: [opening-gaps]
+    definition: A jump between one bar's close and the next bar's open, typical of weekends and liquidity crises.
+  # ---- Price action: structure ----------------------------------------------------------------------------
+  - id: higher-high
+    term: Higher high
+    abbreviation: HH
+    definition: >-
+      A swing high above the previous swing high. With higher lows it defines an uptrend; on its own, above an obvious
+      high, it may only be a sweep.
+    relatedConceptIds: [trend-structure, swing-points]
+    relatedTermIds: [higher-low, swing-high]
+  - id: higher-low
+    term: Higher low
+    abbreviation: HL
+    definition: >-
+      A swing low above the previous swing low. The last higher low is the level an uptrend must hold: a close below
+      it is a change of character.
+    relatedConceptIds: [trend-structure]
+    relatedTermIds: [higher-high, change-of-character]
+  - id: lower-high
+    term: Lower high
+    abbreviation: LH
+    definition: >-
+      A swing high below the previous swing high. With lower lows it defines a downtrend; the last lower high is the
+      level a downtrend must hold.
+    relatedConceptIds: [trend-structure]
+    relatedTermIds: [lower-low, swing-high]
+  - id: lower-low
+    term: Lower low
+    abbreviation: LL
+    definition: >-
+      A swing low below the previous swing low. After a higher high, a lower low that closes beyond the last low
+      completes a market structure shift or a quasimodo.
+    relatedConceptIds: [trend-structure, quasimodo]
+    relatedTermIds: [lower-high, market-structure-shift]
+  - id: trend
+    term: Trend
+    aliases: [uptrend, downtrend]
+    definition: >-
+      In the house definition, a sequence of swings: higher highs and higher lows for an uptrend, lower highs and lower
+      lows for a downtrend. A trend stays in force until its last protected swing is closed through.
+    relatedConceptIds: [trend-structure]
+    relatedTermIds: [market-structure, protected-swing]
+  - id: protected-swing
+    term: Protected swing
+    aliases: [protected low, protected high, strong low, strong high]
+    definition: >-
+      The swing that started the move which broke structure. It must hold for the trend to stay in force, and the stops
+      of traders in the trend sit beyond it.
+    relatedConceptIds: [trend-structure, change-of-character, strong-highs-lows, weak-highs-lows]
+    relatedTermIds: [change-of-character, trend]
+  - id: retracement
+    term: Retracement
+    aliases: [pullback]
+    definition: >-
+      A move against the leg, measured as a share of the leg. The house zones are discount or premium beyond 50% and
+      the optimal trade entry band from 62% to 79%.
+    relatedConceptIds: [retracements-ote, dealing-ranges]
+    relatedTermIds: [optimal-trade-entry, equilibrium]
+  - id: measured-move
+    term: Measured move
+    definition: >-
+      A target found by projecting a pattern's size from its break: the head-to-neckline height of a head and
+      shoulders, the pole of a flag, the height of a triangle.
+    relatedConceptIds: [head-and-shoulders, flags-pennants, triangles]
+    relatedTermIds: [neckline, chart-pattern]
+
+  # ---- Price action: candles --------------------------------------------------------------------------------
+  - id: candle-body
+    term: Candle body
+    aliases: [real body, body]
+    definition: >-
+      The part of a candle between its open and its close. Closes are judged by the body, so a body beyond a level is
+      acceptance and a wick beyond it is not.
+    relatedConceptIds: [candle-anatomy]
+    relatedTermIds: [wick, close-beyond]
+  - id: wick
+    term: Wick
+    aliases: [shadow, tail]
+    definition: >-
+      The part of a candle beyond its body, up to the high or down to the low. A wick through a level that closes back
+      inside is the signature of a sweep or a grab.
+    relatedConceptIds: [candle-anatomy, rejection-wicks]
+    relatedTermIds: [candle-body, sweep, rejection]
+  - id: pin-bar
+    term: Pin bar
+    aliases: [hammer, shooting star, rejection candle]
+    definition: >-
+      A candle whose wick is at least twice its body and half its range, closing in the far part of its range. At a
+      pool, the wick is the sweep.
+    relatedConceptIds: [rejection-wicks]
+    relatedTermIds: [wick, rejection-block]
+  - id: engulfing-pattern
+    term: Engulfing pattern
+    aliases: [bullish engulfing, bearish engulfing]
+    definition: >-
+      Two candles: the second closes beyond the first one's open and takes its extreme. At a pool, the extreme taken
+      is the sweep.
+    relatedConceptIds: [engulfing-candles]
+    relatedTermIds: [outside-bar]
+  - id: inside-bar
+    term: Inside bar
+    aliases: [harami]
+    definition: >-
+      A candle whose high and low are both inside the previous candle, the mother bar. It marks a pause; the close
+      beyond the mother bar decides.
+    relatedConceptIds: [inside-bars]
+    relatedTermIds: [mother-bar, doji]
+  - id: mother-bar
+    term: Mother bar
+    definition: >-
+      The candle whose range contains one or more inside bars. Its high and low hold the stops of both sides.
+    relatedConceptIds: [inside-bars, candle-inducement]
+    relatedTermIds: [inside-bar]
+  - id: outside-bar
+    term: Outside bar
+    aliases: [key reversal bar]
+    definition: >-
+      A candle that trades beyond both extremes of the previous candle and closes beyond one of them: a sweep of the
+      near side and a break of the far side in one bar.
+    relatedConceptIds: [outside-bars]
+    relatedTermIds: [engulfing-pattern, hybrid]
+  - id: doji
+    term: Doji
+    aliases: [spinning top]
+    definition: >-
+      A candle whose body is at most about 12% of its range, with wicks on both sides. It records balance; the next
+      close beyond its range decides.
+    relatedConceptIds: [doji-indecision]
+    relatedTermIds: [inside-bar]
+  - id: marubozu
+    term: Marubozu
+    definition: >-
+      A full-bodied candle with little or no wick. In displacement it shows one side in control for the whole bar.
+    relatedConceptIds: [candle-anatomy, displacement]
+    relatedTermIds: [candle-body, displacement]
+  - id: star-pattern
+    term: Morning and evening star
+    aliases: [morning star, evening star]
+    definition: >-
+      Three candles: a full candle into a level, a small candle that runs it, and a full candle back that closes
+      beyond the first one's midpoint. The middle candle carries the sweep.
+    relatedConceptIds: [star-reversals]
+    relatedTermIds: [sweep]
+  - id: candle-range-theory
+    term: Candle range theory
+    abbreviation: CRT
+    definition: >-
+      Reading a completed higher-timeframe candle as a range: the next candle often runs one extreme, closes back
+      inside and delivers to the other.
+    relatedConceptIds: [candle-range-theory, crt-entry-model]
+    relatedTermIds: [higher-timeframe, power-of-three]
+
+  # ---- Price action: delivery arrays ------------------------------------------------------------------------
+  - id: consequent-encroachment
+    term: Consequent encroachment
+    abbreviation: CE
+    aliases: [gap midpoint]
+    definition: >-
+      The midpoint of a fair value gap. A respected gap holds its midpoint on a closing basis when price returns.
+    relatedConceptIds: [consequent-encroachment, fvg-ce-entry]
+    relatedTermIds: [fair-value-gap]
+  - id: volume-imbalance
+    term: Volume imbalance
+    abbreviation: VI
+    definition: >-
+      A gap between the bodies of two consecutive candles whose wicks still overlap. Common in index futures during
+      displacement.
+    relatedConceptIds: [volume-imbalances]
+    relatedTermIds: [fair-value-gap, imbalance]
+  - id: new-day-opening-gap
+    term: New day opening gap
+    abbreviation: NDOG
+    definition: >-
+      The gap between the last price before the daily reopen and the first price after it: 18:00 New York in index
+      futures.
+    relatedConceptIds: [opening-gaps]
+    relatedTermIds: [new-week-opening-gap, price-gap]
+  - id: new-week-opening-gap
+    term: New week opening gap
+    abbreviation: NWOG
+    definition: >-
+      The gap between Friday's close and Sunday's open. Its midpoint frames the week.
+    relatedConceptIds: [opening-gaps]
+    relatedTermIds: [new-day-opening-gap]
+  - id: rejection-block
+    term: Rejection block
+    abbreviation: RB
+    definition: >-
+      The wick of a candle that swept a swing, from the body's edge to the wick's extreme. Its body edge is the entry
+      on the return.
+    relatedConceptIds: [rejection-blocks]
+    relatedTermIds: [wick, order-block]
+  - id: propulsion-block
+    term: Propulsion block
+    abbreviation: PB
+    definition: >-
+      The candle that traded into an order block and propelled price out of it. On the next return it should hold
+      above its midpoint.
+    relatedConceptIds: [propulsion-blocks]
+    relatedTermIds: [order-block]
+
+  # ---- Price action: patterns -------------------------------------------------------------------------------
+  - id: chart-pattern
+    term: Chart pattern
+    definition: >-
+      A recurring arrangement of swings, such as a head and shoulders, a triangle or a wedge. The academy reads each one
+      by the pool it builds and the event that resolves it.
+    relatedConceptIds: [head-and-shoulders, triangles, wedges]
+    relatedTermIds: [neckline, measured-move]
+  - id: neckline
+    term: Neckline
+    definition: >-
+      The line through the troughs of a head and shoulders, or the low between the tops of a double or triple top. A
+      close through it completes the pattern.
+    relatedConceptIds: [head-and-shoulders, triple-tops-bottoms]
+    relatedTermIds: [measured-move]
+  - id: head-and-shoulders
+    term: Head and shoulders
+    abbreviation: H&S
+    aliases: [inverse head and shoulders]
+    definition: >-
+      A left shoulder, a higher head that sweeps it and a lower right shoulder. The close through the neckline is the
+      breakout.
+    relatedConceptIds: [head-and-shoulders]
+    relatedTermIds: [neckline, quasimodo-level]
+  - id: triple-top
+    term: Triple top
+    aliases: [triple bottom]
+    definition: >-
+      Two level tops and a third that runs above them and fails. The third top sweeps the equal highs the first two
+      built.
+    relatedConceptIds: [triple-tops-bottoms]
+    relatedTermIds: [equal-highs, double-top]
+  - id: triangle
+    term: Triangle
+    aliases: [ascending triangle, descending triangle]
+    definition: >-
+      A flat side of equal highs or lows and a sloped side closing in on it. Stops build beyond the flat side with each
+      test.
+    relatedConceptIds: [triangles]
+    relatedTermIds: [equal-highs, chart-pattern]
+  - id: wedge
+    term: Wedge
+    aliases: [rising wedge, falling wedge]
+    definition: >-
+      Two lines sloping the same way and converging. The run beyond the line in the direction of the slope, the
+      throw-over, is a sweep.
+    relatedConceptIds: [wedges]
+    relatedTermIds: [throw-over, chart-pattern]
+  - id: throw-over
+    term: Throw-over
+    definition: >-
+      A run beyond a wedge's or channel's line that falls back inside: the sweep of the stops along that line.
+    relatedConceptIds: [wedges]
+    relatedTermIds: [wedge, sweep]
+  - id: flag
+    term: Flag
+    aliases: [bull flag, bear flag, pennant]
+    definition: >-
+      A shallow drift against a displacement pole, retracing no more than about 60% of it. The close through it
+      continues the move.
+    relatedConceptIds: [flags-pennants]
+    relatedTermIds: [displacement, measured-move]
+  - id: quasimodo-level
+    term: Quasimodo level
+    abbreviation: QML
+    aliases: [quasimodo, QM]
+    definition: >-
+      The left shoulder's level in a quasimodo: a high, a low, a higher high that runs the high and a lower low that
+      breaks the low. Price is sold at or below it on the return.
+    relatedConceptIds: [quasimodo]
+    relatedTermIds: [market-structure-shift, lower-low]
+  - id: three-drives
+    term: Three drives
+    definition: >-
+      Three pushes in one direction, each beyond the last, with weakening momentum. The third drive is the sweep.
+    relatedConceptIds: [three-drives]
+    relatedTermIds: [sweep, chart-pattern]
+
+  # ---- Academy terms -----------------------------------------------------------------------------------
+  - id: rulebook
+    term: Rulebook
+    definition: >-
+      The versioned set of house definitions: detection thresholds, classification rules and scoring weights. Every
+      chart label and quiz answer follows it.
+  - id: authors-assessment
+    term: Author's assessment
+    aliases: [reliability tier, probability tier]
+    definition: >-
+      The low, moderate or high tier the editors give a concept's probability and reliability. It is a judgement with a
+      stated outcome definition, never a statistic. Your own journal can measure the real rate.
+  - id: archetype
+    term: Archetype
+    definition: >-
+      One of nine example types for every concept: clean, complex, messy, failed, trap, advanced, multi-timeframe,
+      multi-liquidity and multi-inducement.
+  - id: market-condition
+    term: Market condition
+    definition: >-
+      One of fourteen regimes the examples are shown in, from bull and bear to news, compression and correlation
+      divergence.
+  - id: seeded-scenario
+    term: Seeded scenario
+    definition: >-
+      A synthetic chart generated from a recipe, a market condition, an archetype and a seed. The same four inputs always
+      give the same chart, labels and narrative.
+  - id: ground-truth
+    term: Ground truth
+    definition: >-
+      The record of what the generator engineered into a scenario: which pool, how it was taken and why. Quiz answers
+      and chart labels come from it.
+  # ---- Inducement Library (Phase 6) ---------------------------------------------------------------------------
+  - id: point-of-interest
+    term: Point of interest
+    abbreviation: POI
+    definition: >-
+      A zone where a reaction is expected and a trade can be planned: an order block, fair value gap, breaker or OTE
+      zone in the direction of the higher-timeframe draw. Inducement usually rests in front of it.
+    relatedConceptIds: [decisional-poi, extreme-poi, inducement-idm, a-plus-htf-poi-reversal]
+    relatedTermIds: [inducement, order-block, fair-value-gap, decisional-poi-term, extreme-poi-term]
+  - id: decisional-poi-term
+    term: Decisional POI
+    aliases: [decisional zone]
+    definition: >-
+      The zone a leg leaves at its second push, between the inducement and the leg's origin. It holds when the IDM is
+      swept into it and it displaces; when it is closed through, it becomes a decoy for the extreme POI.
+    relatedConceptIds: [decisional-poi]
+    relatedTermIds: [point-of-interest, extreme-poi-term, decoy-poi]
+  - id: extreme-poi-term
+    term: Extreme POI
+    aliases: [origin zone, extreme zone]
+    definition: >-
+      The zone at the origin of a leg, the last one before the move began. It becomes the trade when the decisional
+      zone fails, and it sits just above the leg's protected swing.
+    relatedConceptIds: [extreme-poi]
+    relatedTermIds: [point-of-interest, decisional-poi-term, protected-swing]
+  - id: decoy-poi
+    term: Decoy POI
+    aliases: [decoy zone, decoy order block]
+    definition: >-
+      An obvious point of interest that is tapped, reacts, and is then closed through. Its early entries and their stops
+      supply the liquidity for a deeper zone or a pool behind it.
+    relatedConceptIds: [extreme-poi, order-block-inducement, fvg-inducement]
+    relatedTermIds: [point-of-interest, liquidity-behind-poi]
+  - id: liquidity-behind-poi
+    term: Liquidity behind a POI
+    definition: >-
+      Stops or equal levels resting just beyond a point of interest. They make the zone a likely decoy: price trades
+      through it to take them.
+    relatedConceptIds: [order-block-inducement]
+    relatedTermIds: [decoy-poi, equal-lows]
+  - id: valid-pullback-term
+    term: Valid pullback
+    definition: >-
+      A retracement that takes the liquidity of the candle before it, its low in an uptrend. Only a high followed by a
+      valid pullback is a confirmed swing high.
+    relatedConceptIds: [valid-pullback]
+    relatedTermIds: [inducement, swing-high]
+  - id: inducement-shift-term
+    term: Inducement shift
+    aliases: [IDM shift]
+    definition: >-
+      When price closes beyond the high before the inducement is swept, the inducement moves to the first pullback of
+      the new leg. The older one stays as resting liquidity but is no longer the trigger.
+    relatedConceptIds: [inducement-shift]
+    relatedTermIds: [inducement, break-of-structure]
+  - id: false-break-of-structure
+    term: False break of structure
+    aliases: [fake BOS, BOS trap]
+    definition: >-
+      A close beyond a swing that does not hold: price closes back inside and the retest fails. The break took liquidity
+      from breakout traders; it was not continuation.
+    relatedConceptIds: [fake-bos]
+    relatedTermIds: [break-of-structure, reclaim, false-breakout]
+  - id: false-change-of-character
+    term: False change of character
+    aliases: [fake CHoCH]
+    definition: >-
+      A close through the last lower high (higher low) against the trend that fails, inducing early reversal traders
+      before the trend resumes. Real changes of character displace.
+    relatedConceptIds: [fake-choch, confirmation-trap]
+    relatedTermIds: [change-of-character, reclaim]
+  - id: inducement-ladder-term
+    term: Inducement ladder
+    aliases: [stair-step inducement]
+    definition: >-
+      A staircase of minor lows (highs) into a point of interest. Each step is grabbed in turn; the reversal comes after
+      the last run into the zone, not from the steps.
+    relatedConceptIds: [inducement-ladder]
+    relatedTermIds: [inducement, grab]
+  - id: compression
+    term: Compression
+    abbreviation: CP
+    definition: >-
+      Price stepping into a level in shrinking, overlapping swings. Each swing leaves stops on both sides; the run of the
+      last low into the zone is the inducement, and the compression highs are the first target.
+    relatedConceptIds: [compression-inducement, price-compression]
+    relatedTermIds: [wedge, inducement]
+  - id: confirmation-entry
+    term: Confirmation entry
+    definition: >-
+      An entry taken only after a lower-timeframe shift at a point of interest. The confirmation trap is the first shift
+      that fails before the real one.
+    relatedConceptIds: [confirmation-trap, refined-entry-model, crt-entry-model]
+    relatedTermIds: [change-of-character, point-of-interest, limit-entry]
+  - id: counter-trend-entry
+    term: Counter-trend entry
+    definition: >-
+      A trade against the higher-timeframe trend, usually at an obvious base such as a double bottom. Its stops sit just
+      beyond the base and fuel the next with-trend leg.
+    relatedConceptIds: [counter-trend-inducement]
+    relatedTermIds: [double-bottom, trend]
+  - id: release-spike
+    term: Release spike
+    definition: >-
+      The first move on a scheduled news release. It often runs a pool built by the drift before the number, then
+      reverses; it is classified only after the first candle closes.
+    relatedConceptIds: [news-inducement]
+    relatedTermIds: [sweep, slippage, spread]
+  - id: two-sided-liquidity-run
+    term: Two-sided liquidity run
+    definition: >-
+      Taking one side's liquidity and then the other's: breakout traders are trapped first, then the opposite edge is
+      swept and the real move goes through both.
+    relatedConceptIds: [two-sided-inducement]
+    relatedTermIds: [false-breakout, sweep, trap]
+
+  # ---- Entry models -------------------------------------------------------------------------------------------
+  - id: entry-model
+    term: Entry model
+    definition: >-
+      A complete, repeatable trade plan: the setup that must appear, where the entry, stop and target go, and when the
+      model is valid. Each model in the academy names its take class, its three timeframes and a checklist.
+    relatedConceptIds: [ict-2022-model]
+    relatedTermIds: [limit-entry, confirmation-entry, market-entry]
+  - id: limit-entry
+    term: Limit entry
+    definition: >-
+      A resting order at a level decided in advance, such as a gap's midpoint, filled only if price returns to it.
+    relatedConceptIds: [fvg-ce-entry, order-block-entry]
+    relatedTermIds: [confirmation-entry, market-entry, consequent-encroachment]
+  - id: market-entry
+    term: Market entry
+    definition: >-
+      An order filled at the current price, usually on the close of the signal candle; it accepts a worse price for
+      certainty of the fill.
+    relatedConceptIds: [turtle-soup]
+    relatedTermIds: [limit-entry, slippage]
+  - id: unicorn
+    term: Unicorn
+    definition: >-
+      A breaker block overlapped by a fair value gap in the same direction. Only the overlap is traded, which gives a
+      smaller zone and a tighter stop than either array alone.
+    relatedConceptIds: [unicorn-model, a-plus-unicorn-smt]
+    relatedTermIds: [breaker-block, fair-value-gap]
+  - id: turtle-soup
+    term: Turtle soup
+    definition: >-
+      A one-candle run of an old, obvious high or low that closes back inside, faded on the close with the stop beyond
+      the wick.
+    relatedConceptIds: [turtle-soup, a-plus-turtle-soup]
+    relatedTermIds: [false-breakout, sweep, pin-bar]
+  - id: mean-threshold
+    term: Mean threshold
+    definition: >-
+      The 50% level of an order block's body. A respected block holds it on a closing basis; a body beyond it means the
+      block's orders are gone.
+    relatedConceptIds: [order-block-entry]
+    relatedTermIds: [order-block, consequent-encroachment]
+  - id: market-maker-model
+    term: Market maker model
+    abbreviation: MMBM
+    aliases: [market maker buy model, market maker sell model, MMSM]
+    definition: >-
+      A program away from an original consolidation in steps, a smart money reversal at its end, and the opposite
+      program back to the consolidation. The buy model sells first and buys back; the sell model is its mirror.
+    relatedConceptIds: [market-maker-buy-model, a-plus-market-maker-reversal]
+    relatedTermIds: [smart-money-reversal, original-consolidation]
+  - id: smart-money-reversal
+    term: Smart money reversal
+    definition: >-
+      The final sweep of a market maker model's first program, ideally at a higher-timeframe array, that starts the
+      opposite program.
+    relatedConceptIds: [market-maker-buy-model]
+    relatedTermIds: [market-maker-model, sweep]
+  - id: original-consolidation
+    term: Original consolidation
+    definition: >-
+      The range a market maker model leaves from and returns to; its far edge is the model's final target.
+    relatedConceptIds: [market-maker-buy-model]
+    relatedTermIds: [market-maker-model, accumulation]
+  - id: lunch-range
+    term: Lunch range
+    definition: >-
+      The quiet New York range between about 12:00 and 13:30 New York time. Its extremes are the PM session's first
+      pools.
+    relatedConceptIds: [ny-pm-continuation]
+    relatedTermIds: [new-york-session, killzone]
+  - id: london-close
+    term: London close
+    definition: >-
+      10:00 to 12:00 New York time, when London desks close their positions. Morning moves often run their high or low
+      once more and retrace toward the day's open.
+    relatedConceptIds: [london-close-reversal]
+    relatedTermIds: [killzone, london-session]
+  - id: refined-entry
+    term: Refined entry
+    aliases: [lower-timeframe refinement]
+    definition: >-
+      An entry taken on a lower timeframe inside a higher-timeframe point of interest, after a lower-timeframe shift.
+      It trades a tighter stop for more frequent stop-outs.
+    relatedConceptIds: [refined-entry-model]
+    relatedTermIds: [point-of-interest, confirmation-entry, lower-timeframe]
+  - id: retest
+    term: Retest
+    definition: >-
+      A return to a broken level from the far side. A retest that holds confirms acceptance; a close back through it
+      makes the break false.
+    relatedConceptIds: [breakout-retest-model]
+    relatedTermIds: [breakout, acceptance, false-breakout]
+
+  # ---- A+ trade models ----------------------------------------------------------------------------------------
+  - id: a-plus-setup
+    term: A+ setup
+    aliases: [A plus setup]
+    definition: >-
+      A setup that meets every gate of the house rubric and scores at least 11 of its 13 points: the daily bias, the
+      draw, the killzone, meaningful liquidity, the shift, a discount (premium) entry and 2 R, plus at least three
+      extras. It still loses sometimes: the grade is about the setup, not the outcome.
+    relatedConceptIds: [a-plus-smt-reversal, a-plus-triple-confluence]
+    relatedTermIds: [setup-grade, grading-gate, confluence]
+  - id: setup-grade
+    term: Setup grade
+    definition: >-
+      The house rubric's verdict on a setup at the entry: A+ (every gate, 11 points or more), A (every gate, 9 or
+      more), B (one gate missing, or no extras) or C (no trade).
+    relatedConceptIds: [a-plus-htf-poi-reversal]
+    relatedTermIds: [a-plus-setup, grading-gate, pre-trade-checklist]
+  - id: grading-gate
+    term: Gate
+    aliases: [must-have, grading gate]
+    definition: >-
+      A rubric factor that must be met for an A or A+ grade. The house rubric has seven; an A+ model can add its own,
+      such as SMT or inducement. One missed gate caps a setup at B.
+    relatedConceptIds: [a-plus-unicorn-smt]
+    relatedTermIds: [setup-grade, a-plus-setup]
+  - id: daily-bias
+    term: Daily bias
+    definition: >-
+      The direction the completed daily closes have moved over the last ten days, in daily ATR: one ATR or more up is
+      a bullish bias, one or more down a bearish one, anything less no bias.
+    relatedConceptIds: [a-plus-judas-swing, a-plus-power-of-three]
+    relatedTermIds: [higher-timeframe, draw-on-liquidity, trend]
+  - id: trade-location
+    term: Trade location
+    definition: >-
+      How far back into the leg the entry sits, from the take's extreme to the displacement's: at least 50% is discount
+      for a long and premium for a short. Deep entries improve location and reward together.
+    relatedConceptIds: [a-plus-silver-bullet, a-plus-ote-continuation]
+    relatedTermIds: [premium, discount, equilibrium, optimal-trade-entry]
+  - id: first-presented-gap
+    term: First presented gap
+    aliases: [first presented FVG, first gap]
+    definition: >-
+      The first fair value gap a shift leaves, nearest the swept extreme. Entered deep, it keeps the stop short and the
+      entry in discount; later gaps of the same move sit higher in the leg.
+    relatedConceptIds: [a-plus-silver-bullet, a-plus-judas-swing]
+    relatedTermIds: [fair-value-gap, trade-location]
+  - id: pre-trade-checklist
+    term: Pre-trade checklist
+    definition: >-
+      The rubric as a list to tick before entering a setup of your own. It grades the process the same way the
+      examples are graded; it is not a signal to trade.
+    relatedConceptIds: [a-plus-triple-confluence]
+    relatedTermIds: [setup-grade, grading-gate]
+  # ---- v1.0 additions ----------------------------------------------------------------------------------------
+  - id: weak-high
+    term: Weak high
+    aliases: [weak low, unprotected swing]
+    definition: >-
+      The swing a trend is expected to take next: in an uptrend the latest high, in a downtrend the latest low. It did
+      not produce a break of structure and nobody defends it; its stops are the next target.
+    relatedConceptIds: [weak-highs-lows]
+    relatedTermIds: [protected-swing]
+  - id: repricing-term
+    term: Repricing
+    definition: >-
+      A fast move from one price delivery array to the next that rebalances an earlier leg's inefficiency, usually
+      after a pool at the end of that leg is run.
+    relatedConceptIds: [repricing]
+    relatedTermIds: [rebalance, fair-value-gap]
+  - id: expansion
+    term: Expansion
+    definition: >-
+      The phase in which price leaves a consolidation with displacement and travels far in one direction, after one
+      side of the consolidation has been run. The opposite of compression.
+    relatedConceptIds: [price-expansion]
+    relatedTermIds: [compression, displacement, power-of-three]
+  - id: cisd-term
+    term: Change in state of delivery
+    abbreviation: CISD
+    definition: >-
+      After a pool is run, the first candle body that closes beyond the opening price of the series of candles that
+      delivered the last leg. It confirms the delivery has flipped, before a market structure shift.
+    relatedConceptIds: [cisd]
+    relatedTermIds: [market-structure-shift, displacement]
+  - id: venom-box
+    term: Venom box
+    aliases: [initial balance range]
+    definition: >-
+      The 08:00 to 09:30 New York time range used by the Venom model. After the 09:30 open, one side is run and the
+      reversal targets the other.
+    relatedConceptIds: [venom-model]
+    relatedTermIds: [opening-range, new-york-session]
+  - id: macro-window
+    term: Macro window
+    aliases: [algorithm macro]
+    definition: >-
+      A short window around the hour (for example 09:50 to 10:10 New York time) when the delivery algorithm tends to
+      run a small pool before delivering. Used to read algorithmic inducement.
+    relatedConceptIds: [algorithmic-inducement]
+    relatedTermIds: [killzone, inducement]

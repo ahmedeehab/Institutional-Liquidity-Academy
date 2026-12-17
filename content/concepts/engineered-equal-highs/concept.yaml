@@ -1,0 +1,47 @@
+title: Engineered Equal Highs
+noun: equal highs
+aliases: [EQH, relative equal highs]
+domains: [engineered-liquidity, liquidity-engineering, pattern-recognition]
+summary: >-
+  Two or more highs within 0.1 ATR of each other. They look like resistance, so stops and breakout orders gather
+  just above them; price often builds them on purpose and later sweeps them to sell at a premium.
+rulebookRefs: [detection.equalLevels, classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    A seller who wants to fill size needs buyers. The buy stops above equal highs are buyers on demand: when price
+    trades through the level they become market buy orders that the seller can sell into.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.1, 0.5], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [
+        Closes above the highs,
+        'The level was accepted. With two or more closes above, it is a breakout and not a sweep.',
+      ]
+    - [
+        No displacement after the wick,
+        'A weak, overlapping reaction means the sell side never committed; expect a second run.',
+      ]
+    - [
+        Higher-timeframe draw is higher,
+        'When the daily target is above, the equal highs are a stop on the way and not the top.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Equal highs on H4 are a stronger pool than on M15: more traders see them and more stops sit above. Note whether
+      they sit in premium of the H4 dealing range.
+    M15: >-
+      The usual chart for the take. Count the touches, measure the spread between the highs in ATR and wait for the
+      run above them inside a killzone.
+relationships:
+  stacking: >-
+    H1 equal highs at the same price as an H4 swing high make one stacked pool. The run above them is deeper, so the
+    sweep stop needs the larger ATR.
+prerequisites: [engineered-buy-side-liquidity]
+related: [engineered-equal-lows, engineered-double-tops, liquidity-sweeps, engineered-inducement]
+difficulty: 2
+minutes: 12

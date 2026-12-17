@@ -1,0 +1,51 @@
+title: Market Maker Buy Model
+noun: market maker buy model
+aliases: [MMBM, market maker model, sell program and buy program]
+domains: [ict-concepts, market-manipulation, institutional-delivery-models]
+summary: >-
+  Price leaves an original consolidation in a sell program of lower lows, runs a final low (the smart money reversal)
+  and returns in a buy program toward the consolidation. The entry is the gap of the first buy-side leg. Classified as
+  a sweep.
+rulebookRefs: [classification.sweep, detection.displacement, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The sell program engineers sell-side liquidity in steps; each lower low draws sellers and their stops. The
+    participant accumulates against the final run and delivers price back to where the program began.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2.5, 4.5] }
+  failures:
+    - [No original consolidation, 'Without a clear start there is no target for the buy program.']
+    - [Reversal without displacement, 'A slow turn at the low is often another step of the sell program.']
+    - [Run into no array, 'A reversal that is not at a higher-timeframe array often fails.']
+candle: >-
+  The sell program steps down in legs; the reversal candle wicks below the last low and closes back above it; the buy
+  program starts with large bodies.
+structure: >-
+  Original consolidation, lower highs and lower lows, a final sweep, then higher lows and higher highs that retrace the
+  sell program's steps.
+mtf:
+  band: swing
+  notes:
+    D1: Mark the original consolidation and the array where the reversal is expected.
+    H1: Trade the gap of the first buy-side leg after the reversal.
+model:
+  window: Any killzone; the reversal usually comes after several sessions of selling.
+  timeframes: { bias: D1, setup: H1, entry: M15 }
+  entry: limit
+  checklist:
+    - Mark the original consolidation the sell program left from.
+    - Count two or more lower lows in the sell program.
+    - A final run of the lowest low closes back above it, ideally at a higher-timeframe array.
+    - Displacement up leaves a gap; a limit at its midpoint, the stop below the reversal.
+    - Targets are the sell program's lower highs, then the original consolidation.
+  stop: Below the smart money reversal's low.
+  target: The sell program's lower highs in turn, then the original consolidation.
+  rr: [3, 8]
+prerequisites: [accumulation-campaigns, liquidity-sweeps]
+related: [power-of-three-daily, accumulation-campaigns, ict-2022-model, smt-reversal-model]
+difficulty: 4
+minutes: 14

@@ -1,0 +1,4 @@
+- ['Liquidity cascade?', "A chain where each pool's stops push price into the next pool."]
+- ['How does a cascade start?', 'With a breakout of the first pool of a stack.']
+- ['What ends it?', 'The end of the stack or an opposing PD array.']
+- ['Best conditions for cascades?', 'High volatility, news and crises.']

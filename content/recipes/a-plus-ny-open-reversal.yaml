@@ -1,0 +1,30 @@
+title: New York runs London's equal lows into the open with SMT, then reverses with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+correlated: true
+events:
+  - build:
+      {
+        id: london,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 16,
+        session: london+30,
+        label: London's lows,
+      }
+  - take:
+      {
+        id: take,
+        target: london,
+        resolution: sweep,
+        session: ny-am+90,
+        penetration: [0.2, 0.6],
+        label: the New York run of London's lows,
+      }
+  - smt: { id: smt, extreme: low, leader: primary, label: the SMT divergence }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

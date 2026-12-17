@@ -1,0 +1,9 @@
+title: Sweep, order block and the return
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: pool, pattern: swing-low, side: sell-side, tier: external, touches: 1, bars: 36, label: the low }
+  - take: { id: take, target: pool, resolution: sweep, session: london+25, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: order-block, depth: 0.6, label: the order block }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: How is delivery measured in the house rules?
+  options:
+    - [a, 'Efficiency, the net move divided by the path length']
+    - [b, Volume, 'Not part of the definition.']
+    - [c, The number of candles, 'Duration is not efficiency.']
+    - [d, The size of the largest candle, 'One candle does not make a leg.']
+  answer: a
+  explanation: Efficiency above about 0.5 over the lookback marks a trending, delivered leg.
+  level: remember
+- type: single-choice
+  stem: What usually starts a delivery leg?
+  options:
+    - [a, A level broken and accepted]
+    - [b, A sweep and reversal at the draw, 'That ends a leg.']
+    - [c, A grab against the trend, 'Grabs continue legs; they do not start them.']
+    - [d, A session closing, 'Time alone does not start delivery.']
+  answer: a
+  explanation: The breakout supplies the first orders and confirms commitment.
+  level: understand
+  classification: breakout
+- type: true-false
+  stem: Intermediate pools taken during a delivery leg are usually reversal points.
+  answer: false
+  explanation: They are waypoints; a reversal needs a sweep with displacement against the leg.
+  level: analyze
+- type: single-choice
+  stem: How should a delivery trade be managed?
+  options:
+    - [a, Scale out at intermediate pools and keep a runner for the draw]
+    - [b, Exit at the first pool, 'Leaves most of the leg.']
+    - [c, Add at every pool, 'Adds risk at waypoints that may stall.']
+    - [d, Hold without targets, 'Every leg has a draw.']
+  answer: a
+  explanation: Waypoints are natural partial targets; the draw is the final one.
+  level: apply

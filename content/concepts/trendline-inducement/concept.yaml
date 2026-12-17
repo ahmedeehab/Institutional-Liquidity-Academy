@@ -1,0 +1,39 @@
+title: Trendline Inducement
+noun: trendline inducement
+aliases: [trendline liquidity trap, trendline IDM, third-touch trap]
+domains: [engineered-liquidity, market-manipulation, pattern-recognition]
+summary: >-
+  A rising trendline with three touches invites trend-line buyers, each with a stop just under the line. The run of
+  the line takes them all before the rally resumes. The line is the bait; the swing it protects is the real level.
+  Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.trendline]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Every touch of a visible trendline adds buyers with stops just under it, so the line accumulates sell-side
+    liquidity along its length. Running the line converts those stops into the sell orders a larger buyer needs, without
+    breaking the trend that made the line.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.9], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [Closes below the line that hold, 'Acceptance below the trendline turns the run into a trend break.']
+    - [The protected low breaks, 'A close below the swing low under the line ends the uptrend.']
+    - [Too few touches, 'Two touches make a line no one trades; the liquidity is thin.']
+candle: >-
+  The run candle drops through the line with a long lower wick and closes back above it, often after a slow drift down
+  that looks like another touch.
+structure: >-
+  Higher lows along a rising line. The run of the line is a sweep inside the uptrend; the swing low below the line is
+  the protected low and must hold.
+mtf:
+  band: intraday
+  notes:
+    H1: Confirm the H1 trend and the protected low below the line.
+    M15: Draw the M15 line through three touches; expect the run on the fourth approach.
+prerequisites: [engineered-trendline-liquidity, inducement-idm]
+related: [engineered-trendline-liquidity, compression-inducement, equal-level-inducement]
+difficulty: 3
+minutes: 11

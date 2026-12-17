@@ -1,0 +1,522 @@
+# Lookalike comparisons: pairs of concepts that are easy to confuse. Each pair names the decisive difference in a
+# short verdict; the compiler builds the ten-dimension comparison from both concepts' own content (intent, candle and
+# structure profiles, mechanics and failures), using the class matrix where a concept says nothing of its own.
+# Every price action concept appears in at least one pair.
+version: 1
+
+pairs:
+  # ---- Market structure ----------------------------------------------------------------------------------------
+  - - break-of-structure
+    - change-of-character
+    - >-
+      Both are closes beyond a swing. A **break of structure** closes beyond a swing **in the trend's direction** and
+      confirms the trend; a **change of character** closes through the last protected swing **against** it, the first
+      sign the trend may be ending. Same kind of candle, opposite meaning: read which swing broke, and which way.
+  - - change-of-character
+    - market-structure-shift
+    - >-
+      A **change of character** is the first close against the trend through the last protected swing. A **market
+      structure shift** is that break **after a sweep** of the opposite side and **with displacement**, inside a short
+      window. Every shift contains a change of character; a change of character without the sweep and the displacement
+      is a warning, not a reversal.
+  - - swing-points
+    - internal-external-structure
+    - >-
+      **Swing points** are the raw highs and lows: a high with lower highs on both sides that price then leaves. **Internal
+      and external structure** ranks them: external swings bound the dealing range, internal swings sit inside a leg.
+      The rank decides the event: a run of an external swing is a sweep, a run of an internal one a grab.
+  - - trend-structure
+    - dealing-ranges
+    - >-
+      Both are read from the same swings. **Trend structure** is their sequence, higher highs and higher lows or the
+      reverse, and gives the **direction**. A **dealing range** is the box between the last external high and low, and
+      gives the **location**: premium above its 50%, discount below. Take direction from structure and location from
+      the range.
+  - - displacement
+    - liquidity-voids
+    - >-
+      **Displacement** is the move: large-bodied candles that close beyond structure and leave gaps. A **liquidity
+      void** is what a violent move leaves behind: prices traded one way only, which price tends to return through.
+      Displacement is judged as it prints; a void is traded when price comes back to it.
+  - - retracements-ote
+    - consequent-encroachment
+    - >-
+      Both are entry levels inside a pullback. The **optimal trade entry** is measured on the **whole leg**: the 62% to
+      79% band of the swing. **Consequent encroachment** is measured on **one gap**: its midpoint. When the gap's
+      midpoint sits inside the OTE band, the two agree and the level is stronger.
+
+  # ---- Candle behavior -----------------------------------------------------------------------------------------
+  - - candle-anatomy
+    - candle-range-theory
+    - >-
+      **Candle anatomy** reads one candle's own story: the open, the run against the close, the body and the close,
+      the power of three inside a single bar. **Candle range theory** treats a completed higher-timeframe candle as a
+      range for the **next** candle to run and cross. Anatomy explains a candle after it closes; CRT trades the candle
+      that follows.
+  - - rejection-wicks
+    - star-reversals
+    - >-
+      Both reject a level after running it. A **rejection wick** does it in **one candle**: the wick is the sweep. A
+      **star** spreads it over **three**: the small middle candle runs the level and the third closes beyond the first
+      one's midpoint. On the next timeframe up, a star is often a single pin bar.
+  - - engulfing-candles
+    - outside-bars
+    - >-
+      Both are larger than the candle before. An **engulfing** pair is judged by **bodies**: the second closes beyond
+      the first one's open and takes its extreme. An **outside bar** is judged by **range**: it trades beyond both of
+      the previous candle's extremes and closes beyond one, a sweep and a break in one bar. Many candles are both; the
+      close decides either way.
+  - - inside-bars
+    - doji-indecision
+    - >-
+      Both record balance. An **inside bar** is defined by its **range**: it stays inside the mother bar. A **doji** is
+      defined by its **body**: open and close almost equal, with wicks on both sides. Each is resolved by the first
+      close beyond: the mother bar's range for the inside bar, the doji's own range for the doji.
+
+  # ---- Price delivery arrays -----------------------------------------------------------------------------------
+  - - rejection-wicks
+    - rejection-blocks
+    - >-
+      The same wick at two moments. A **rejection wick** is read **when it prints**: a sweep of a pool that closes back.
+      A **rejection block** is that wick used **later**, as a zone from the body's edge to the wick's extreme, when
+      price returns to it.
+  - - rejection-blocks
+    - engineered-order-blocks
+    - >-
+      Both are zones price returns to after a sweep. The **order block** is the last opposing candle's **body** before
+      the displacement; the **rejection block** is the sweep candle's **wick**. When one candle gives both, the wick
+      sits beyond the body: the order block is the entry and the rejection block's extreme the stop.
+  - - propulsion-blocks
+    - engineered-order-blocks
+    - >-
+      The **order block** is the candle before the displacement; the **propulsion block** is the candle that later
+      **tapped** the order block and started the next leg. On the next return price should hold the propulsion block
+      above its midpoint; if it fails, the order block behind it is the last line.
+  - - balanced-price-range
+    - engineered-inverse-fair-value-gaps
+    - >-
+      Both come from a level broken and taken back. An **inverse fair value gap** is **one** gap closed through and now
+      acting the other way. A **balanced price range** is **two** opposite gaps overlapping: the bearish one from the
+      break and the bullish one from the reclaim. The balanced range is the narrower, stronger zone.
+  - - volume-imbalances
+    - engineered-fair-value-gaps
+    - >-
+      Both are prices traded one way only. In a **fair value gap** the **wicks** of the first and third candles do not
+      overlap. In a **volume imbalance** only the **bodies** of two candles gap, and the wicks overlap. The volume
+      imbalance is the thinner array and is filled more often.
+  - - opening-gaps
+    - volume-imbalances
+    - >-
+      Both are gaps between consecutive candles. A **volume imbalance** forms **while the market trades**, when orders
+      arrive faster than the book absorbs them. An **opening gap** forms **across a closed market**, at the daily reopen
+      or over the weekend, and frames the session or week that follows.
+
+  # ---- Price patterns ------------------------------------------------------------------------------------------
+  - - head-and-shoulders
+    - quasimodo
+    - >-
+      Both have a head that sweeps the left shoulder. The **head and shoulders** waits for a **lower right shoulder**
+      and trades the close through the **neckline**. The **quasimodo** breaks the low **straight after** the head and
+      trades the return to the **left shoulder's level**. The quasimodo enters earlier; the head and shoulders waits for
+      more confirmation.
+  - - triple-tops-bottoms
+    - engineered-double-tops
+    - >-
+      Two readings of the same pool. The **engineered double top** is the pool itself: two level peaks that chartists
+      sell, with their stops above. The **triple top** is the pool **resolved**: a third top runs those stops and fails
+      back inside. Chart books call the triple top stronger resistance; the academy reads it as the double top's sweep,
+      and sells only after the third top closes back inside.
+  - - triangles
+    - wedges
+    - >-
+      In a **triangle** one side is **flat**: stops build beyond it, and the close through it is a breakout. In a
+      **wedge** both sides **slope the same way**: the run beyond the line in the direction of the slope, the
+      throw-over, is a sweep, and the move goes the other way. A flat side breaks; a sloped pair sweeps.
+  - - flags-pennants
+    - triangles
+    - >-
+      Both are pauses that end in a breakout. A **flag** needs a displacement **pole** before it and a drift no deeper
+      than about 60% of the pole, and it resolves in the pole's direction. A **triangle** needs no pole: it is read by
+      its **flat side**, where the stops build. A pennant is a small triangle after a pole, so read it as a flag.
+  - - three-drives
+    - wedges
+    - >-
+      Both are weakening pushes that end in a sweep. A **wedge** is read by its **lines**: the throw-over runs the upper
+      line. **Three drives** are read by **swings**: the third drive runs the second drive's high. Many rising wedges
+      hold three drives; when the throw-over and the third drive are the same run, the sweep is stronger.
+  # ---- Inducement Library (Phase 6) ----------------------------------------------------------------------------------
+  - - inducement-idm
+    - engineered-inducement
+    - >-
+      Both put a minor pool in front of a real one. **Engineered inducement** is the framework view: a minor pool is
+      grabbed, then the real level is swept, a hybrid grab → sweep. The **IDM** is the structural definition: the first
+      pullback after a break of structure, swept into the point of interest. Look for the break first; without one,
+      read it as engineered inducement.
+  - - inducement-idm
+    - valid-pullback
+    - >-
+      The same idea at two scales. A **valid pullback** takes the low of the candle that made the high and confirms the
+      swing. The **IDM** is the first pullback low of a whole leg, swept into the zone. One candle low, one swing low:
+      use the valid pullback to confirm highs, the IDM to time entries at zones.
+  - - inducement-idm
+    - inducement-shift
+    - >-
+      An **IDM** is the trigger while it stands. An **inducement shift** replaces it: a close beyond the high before the
+      IDM is swept creates a new leg and a new IDM. If the high has been closed beyond since the IDM formed, the old one
+      is no longer the trigger.
+  - - fake-bos
+    - break-of-structure
+    - >-
+      Both start with a close beyond the swing high. A **break of structure** holds the retest from above and continues.
+      A **false break** closes back inside within a few bars and the retest from below fails. Count the closes and watch
+      the retest: acceptance or a reclaim.
+  - - fake-choch
+    - change-of-character
+    - >-
+      Both close above the last lower high. A real **change of character** does it with displacement and a gap and then
+      holds a higher low. A **false CHoCH** grinds above it without displacement and closes back below. Displacement and
+      the higher-timeframe draw decide.
+  - - fake-choch
+    - confirmation-trap
+    - >-
+      Both are failed shifts. A **false CHoCH** fails against the trend, and the trend resumes. A **confirmation trap**
+      fails at a point of interest, and the reversal still happens after a deeper run into the zone. Ask where the shift
+      printed: away from any zone, or inside one.
+  - - equal-level-inducement
+    - engineered-equal-lows
+    - >-
+      Both are equal lows with stops under them. **Engineered equal lows** are the target: price is drawn to them and
+      reverses from the sweep. **Equal-level inducement** puts them in front of a zone: the run goes through them and
+      the reversal comes from the zone. Look behind the lows.
+  - - trendline-inducement
+    - engineered-trendline-liquidity
+    - >-
+      Both run a touched trendline. **Engineered trendline liquidity** studies the line as a pool and its sweep. **Trendline
+      inducement** asks who is trapped: the touch buyers whose stops fund the continuation. The chart is often the same;
+      the inducement view adds the protected low as the real invalidation.
+  - - inducement-ladder
+    - compression-inducement
+    - >-
+      Both approach a zone in small steps. A **ladder** has even, separate steps, each grabbed by a wick. **Compression**
+      has overlapping swings that shrink, like a wedge. In both, the reversal comes after the last run into the zone; in
+      compression the first target is the top of the compression.
+  - - session-inducement
+    - engineered-session-liquidity
+    - >-
+      Both run the Asian range at the London open. **Engineered session liquidity** reads the run as a sweep of a
+      session pool. **Session inducement** adds the zone the prior day left: the run is bait aimed at it. If no zone is
+      in reach, read it as plain session liquidity.
+  - - decisional-poi
+    - extreme-poi
+    - >-
+      Two zones of one leg. The **decisional POI** sits at the second push and holds when the IDM is swept into it and
+      it displaces. The **extreme POI** sits at the origin and becomes the trade when the decisional zone is closed
+      through. Displacement from the first zone decides which one you trade.
+  - - order-block-inducement
+    - engineered-order-blocks
+    - >-
+      Both start with an order block. An **engineered order block** holds and launches the move. An **order block
+      inducement** has liquidity resting just behind it, so it is tapped, closed through, and the pool behind it is
+      swept. Check what rests behind a block before trusting it.
+  - - order-block-inducement
+    - extreme-poi
+    - >-
+      Both let a zone fail first. In an **extreme POI** setup the failed zone is the decisional block of the same leg
+      and the reversal comes from the origin block. In an **order block inducement** the reversal comes from a sweep of
+      a pool behind the block, not from another zone.
+  - - fvg-inducement
+    - engineered-fair-value-gaps
+    - >-
+      Both start with a fresh gap. An **engineered fair value gap** is respected and price displaces from it. **FVG
+      inducement** is the first, crowded gap that is filled, closed through, and run into the order block below. A weak,
+      overlapping reaction in the gap is the warning.
+  - - ote-inducement
+    - retracements-ote
+    - >-
+      Both use the 62 to 79 percent zone. **Retracements and OTE** is the zone itself. **OTE inducement** adds the
+      liquidity in front of it: a mid-leg first pullback whose low is run into the band. If the first pullback already
+      reached the band, there is no inducement to wait for.
+  - - counter-trend-inducement
+    - engineered-double-bottoms
+    - >-
+      Both show a double bottom. **Engineered double bottoms** are swept and price reverses from them. In a
+      **counter-trend inducement** the base sits in a falling market with no demand under it, and it breaks: the
+      bottom pickers' stops carry the next leg. Trend and what lies below decide.
+  - - news-inducement
+    - stop-hunts
+    - >-
+      Both run stops and reverse. A **stop hunt** can happen at any time. **News inducement** is built for the release:
+      a drift into equal highs before the number, swept by the spike. Classify it only after the first candle after the
+      release closes.
+  - - smt-inducement
+    - liquidity-sweeps
+    - >-
+      Both are sweeps. A **liquidity sweep** is read in one market. **SMT inducement** compares two correlated markets:
+      only one makes the low, which shows the sweep was engineered. Without a correlated twin, read it as a plain sweep.
+  - - two-sided-inducement
+    - false-breakouts
+    - >-
+      Both include a false break. A **false breakout** is the whole trade: the break fails and price runs the other
+      way. **Two-sided inducement** continues: after the false break up, the range low is swept and the real move goes
+      up through both. Watch the second side before shorting the first.
+
+  # ---- Entry models --------------------------------------------------------------------------------------------
+  - - ict-2022-model
+    - silver-bullet
+    - >-
+      Both are a sweep, a shift with displacement and an entry in the gap. The **ICT 2022 model** can form in any
+      killzone and enters at the gap's midpoint. The **silver bullet** is bound to its hour, 10:00 to 11:00 New York
+      time: only the first gap of that hour counts, and the entry rests at the gap's near edge. Check the clock first.
+  - - unicorn-model
+    - breaker-entry
+    - >-
+      Both sell a breaker after a swept high. The **breaker entry** trades the whole breaker from its near edge. The
+      **unicorn** needs a fair value gap overlapping the breaker and trades only the overlap, so its zone is smaller
+      and its stop tighter. No overlap, no unicorn.
+  - - fvg-ce-entry
+    - ifvg-entry
+    - >-
+      Both trade a fair value gap. The **CE entry** trades a gap the way it was made, at its midpoint, while bodies stay
+      on the near side. The **inverse FVG entry** trades a gap a body has already closed through, from the other side,
+      at its near edge. Same gap shape: read whether a body has closed through it.
+  - - turtle-soup
+    - crt-entry-model
+    - >-
+      Both fade a run of a level that closes back inside. **Turtle soup** needs an old level, 20 bars or more, and sells
+      the close of the run candle. The **CRT entry** uses the previous higher-timeframe candle's range, waits for a
+      lower-timeframe shift, and targets the other end of that range.
+  - - ote-entry-model
+    - order-block-entry
+    - >-
+      Both buy the retracement after a sweep and an impulse. The **OTE entry** is measured: a limit at 70.5% of the
+      impulse. The **order block entry** is anchored on a candle: the mean threshold of the last down-candle before the
+      displacement. When the block sits inside the OTE band, they agree and the entry is stronger.
+  - - bpr-entry
+    - ifvg-entry
+    - >-
+      Both trade a gap that price has crossed back through. The **inverse FVG entry** trades the old gap whole, flipped,
+      after a sweep. The **BPR entry** trades only the overlap of the breakdown's gap and the reclaim's gap, at its
+      midpoint, and its take is a reclaim. Without two overlapping gaps there is no balanced range.
+  - - london-open-model
+    - ny-open-model
+    - >-
+      Both run a session's range against the day's draw and enter the gap of the shift. The **London open model** runs
+      the Asian range between 02:00 and 05:00 New York time. The **New York open model** runs London's range, most often
+      around 08:30 to 09:30. Each session takes the pools the one before it left.
+  - - london-close-reversal
+    - ny-pm-continuation
+    - >-
+      Both trade the second half of the New York day. The **London close reversal** runs the morning high between 10:00
+      and 12:00 and retraces the morning toward the open. **PM continuation** runs the lunch low after 13:30 and resumes
+      the morning trend. One fades the morning, the other joins it: the clock and the pool decide which.
+  - - power-of-three-daily
+    - market-maker-buy-model
+    - >-
+      Both accumulate, manipulate and distribute. The **daily power of three** is one day, measured from the midnight
+      open, with one run below it. The **market maker buy model** spans sessions or days: a sell program of lower lows,
+      a final sweep, and a buy program that retraces each step back to the original consolidation.
+  - - smt-reversal-model
+    - smt-inducement
+    - >-
+      Both compare two correlated markets at a shared low. **SMT inducement** is the reading: the divergence shows the
+      sweep was engineered. The **SMT reversal model** is the trade plan built on it: wait for the shift in the market
+      that swept, enter its gap, and exit if the twin sweeps its low too.
+  - - breakout-retest-model
+    - false-breakouts
+    - >-
+      Both start with a break of the range high. In a **breakout and retest**, bodies close beyond and stay beyond, and
+      the retest holds above the old high: the trade joins the break. In a **false breakout**, price closes back inside
+      and the trade goes the other way. The close back inside decides.
+  - - refined-entry-model
+    - order-block-entry
+    - >-
+      Both buy an order block. The **order block entry** rests a limit at the block's mean threshold. The **refined
+      entry** waits for the last low above a higher-timeframe block to be run into it and for a lower-timeframe shift
+      inside it, then enters that gap: a much tighter stop, paid for with more stop-outs.
+
+  # ---- A+ trade models: each against the entry model it upgrades ----------------------------------------------
+  - - a-plus-htf-poi-reversal
+    - refined-entry-model
+    - >-
+      Both buy an M5 shift inside an H1 order block. The **refined entry** is the mechanism. The **A+ HTF POI
+      reversal** adds what the rubric asks: the daily trend up, the IDM run into the block (a gate for this model),
+      the London killzone, a deep first-gap entry and room to the external high. A refined entry against the daily
+      trend is a B at best.
+  - - a-plus-smt-reversal
+    - smt-reversal-model
+    - >-
+      Both trade a sweep one market makes and its twin refuses. The **SMT reversal model** is the plan. The **A+ SMT
+      reversal** makes SMT a gate and adds the daily trend, a minor low taken first, an external low, the New York AM
+      killzone and a deep first-gap entry. The same divergence against the daily trend, or entered at a shallow gap,
+      grades B.
+  - - a-plus-turtle-soup
+    - turtle-soup
+    - >-
+      Both fade a one-candle run of an old level. **Turtle soup** sells or buys the close of the run candle. The **A+
+      turtle soup** waits for the shift and enters deep in its first gap, in the London killzone, with the daily
+      trend: a fresh low, a run against the daily trend or a shallow entry drops it below A+.
+  - - a-plus-market-maker-reversal
+    - market-maker-buy-model
+    - >-
+      Both follow a sell program into a reversal and a buy program back to the original consolidation. The **market
+      maker buy model** reverses at a fresh low. The **A+ market maker reversal** reverses at the external low, in New
+      York, with SMT as a gate and the daily trend up; its steps are the inducement the rubric counts.
+  - - a-plus-ifvg-reversal
+    - ifvg-entry
+    - >-
+      Both sell the retest of a gap a body closed through. The **inverse FVG entry** rests at the gap's near edge. The
+      **A+ IFVG reversal** sweeps the external high in the New York AM killzone, goes with the falling daily trend and
+      enters deep in the inverted gap: the near edge is often too shallow for the location gate.
+  - - a-plus-ote-continuation
+    - ote-entry-model
+    - >-
+      Both buy 62 to 79% of an impulse. The **OTE entry model** measures the leg a sweep starts. The **A+ OTE
+      continuation** is with the daily trend after a break of structure: the pullback's IDM is run first, the shift's
+      band is the entry, and the band is a gate. A first pullback that goes straight to the band clears no inducement.
+  - - a-plus-idm-continuation
+    - fvg-ce-entry
+    - >-
+      Both buy a gap after displacement. The **CE entry** rests at the gap's midpoint after any sweep. The **A+ IDM
+      continuation** follows a break of structure with the daily trend, runs the IDM into the break's gap in New York
+      AM (inducement is a gate), and buys deep in the first gap of the shift.
+  - - a-plus-breakout-retest
+    - breakout-retest-model
+    - >-
+      Both join a breakout and buy its retest. The **breakout and retest model** takes the retest at the gap's
+      midpoint. The **A+ breakout and retest** needs a tight compression, the daily trend, the London killzone and a
+      deep retest of the first breakout gap; most retests are shallow, so most breakouts grade B.
+  - - a-plus-reclaim-continuation
+    - bpr-entry
+    - >-
+      Both buy the overlap of a breakdown's gap and a reclaim's gap. The **BPR entry** works at any low. The **A+
+      reclaim continuation** reclaims equal lows in New York AM with the daily trend, makes the overlap a confluence
+      gate and enters deep in it.
+  - - a-plus-ny-continuation
+    - ny-pm-continuation
+    - >-
+      Both continue an earlier move after a run of an intraday low. **PM continuation** runs the lunch low after
+      13:30. The **A+ New York continuation** runs London's last low in the New York AM killzone, with the daily
+      trend, and treats that low as the IDM: inducement and the New York AM window are its own gates.
+  - - a-plus-judas-swing
+    - london-open-model
+    - >-
+      Both run the Asian range in London and enter the shift's gap. The **London open model** works against the draw.
+      The **A+ Judas swing** names the London killzone as its window, needs the daily trend behind the turn and a deep
+      first-gap entry, and aims past the Asian high at the external high.
+  - - a-plus-silver-bullet
+    - silver-bullet
+    - >-
+      Both sweep a pool between 10:00 and 11:00 and enter the first gap. The **silver bullet** enters at the gap's
+      near edge. The **A+ silver bullet** comes after a morning sell-off into discount, sweeps equal lows with the
+      daily trend and enters deep in the gap; the hour is its window, so 11:15 is a B at best.
+  - - a-plus-ny-open-reversal
+    - ny-open-model
+    - >-
+      Both reverse New York's run of London's extreme. The **New York open model** runs any London low against the
+      draw. The **A+ New York open reversal** runs London's equal lows, with SMT as a gate, the daily trend up and the
+      New York AM killzone as its window.
+  - - a-plus-power-of-three
+    - power-of-three-daily
+    - >-
+      Both read the day as accumulation, manipulation and distribution. The **daily power of three** buys the gap
+      after the run below the open. The **A+ power of three** runs equal lows in the London killzone with the daily
+      trend, enters deep, and needs the external high still ahead: an expansion that runs through it leaves no draw.
+  - - a-plus-london-close-reversal
+    - london-close-reversal
+    - >-
+      Both run a morning extreme between 10:00 and 12:00. The **London close reversal** retraces the morning toward
+      the open. The **A+ London close reversal** only trades a morning that moved against the daily trend: the sweep
+      of its equal extremes turns price back to the trend, so the target is the external extreme, not the open.
+  - - a-plus-unicorn-smt
+    - unicorn-model
+    - >-
+      Both trade the overlap of a breaker and a gap after a swept high. The **unicorn model** needs only the overlap.
+      The **A+ unicorn with SMT** makes SMT and the overlap gates, sweeps the external high in New York AM with the
+      daily trend and enters deep in the overlap.
+  - - a-plus-triple-confluence
+    - order-block-entry
+    - >-
+      Both buy the order block an impulse leaves. The **order block entry** rests at the block's mean threshold. The
+      **A+ triple confluence** sweeps the external low in London with the daily trend and enters at 70.5% of the
+      impulse, inside the OTE band over the block: the band is a gate, so a block entry outside it is not this model.
+  - - a-plus-extreme-poi
+    - refined-entry-model
+    - >-
+      Both wait for an M5 shift inside a higher-timeframe block. The **refined entry** uses the block the IDM runs
+      into. The **A+ extreme POI** lets the decisional block fail as the decoy and refines at the extreme block, with
+      the IDM as a gate, the daily trend and the London killzone.
+  - - a-plus-news-sweep
+    - ict-2022-model
+    - >-
+      Both are a sweep, a shift and an entry in the gap. The **ICT 2022 model** works in any killzone. The **A+ news
+      sweep** builds equal highs in premium before CPI, lets the release sweep them, grades only after the candle
+      closes, and sells deep in the first gap with the daily trend.
+  - - a-plus-crt-reversal
+    - crt-entry-model
+    - >-
+      Both run a higher-timeframe range candle's extreme and enter on the lower timeframe. The **CRT entry** targets
+      the range's other end. The **A+ CRT reversal** runs the low in New York AM with the daily trend, enters deep in
+      the first M15 gap and aims past the range at the external high.
+
+  # ---- v1.0: new structure, inducement and model concepts ----------------------------------------------------------
+  - - internal-bos
+    - external-bos
+    - >-
+      Both are closes beyond a swing. An **internal break** closes beyond a minor swing inside the leg and reads the
+      short-term flow; an **external break** closes beyond the swing that defines the leg and confirms the trend. Only
+      the external break moves the protected swing.
+  - - internal-bos
+    - change-of-character
+    - >-
+      A **change of character** is the first close against the prevailing structure. An **internal break** can go
+      either way inside the leg; with the trend it ends a pullback, against it it is usually inducement.
+  - - external-bos
+    - break-of-structure
+    - >-
+      Every **external break** is a **break of structure**, but a BOS can also be internal. Call it external only when
+      the broken swing is the one that defines the leg on the timeframe you read.
+  - - weak-highs-lows
+    - strong-highs-lows
+    - >-
+      A **weak** swing did not produce a break and is the next target; a **strong** swing produced the last break and
+      is the invalidation. Trade toward the weak swing with the stop beyond the strong one.
+  - - repricing
+    - price-expansion
+    - >-
+      **Expansion** leaves a consolidation and creates new inefficiency; **repricing** moves back through an earlier
+      leg's inefficiency to fair value. Expansion starts a delivery; repricing rebalances one.
+  - - price-expansion
+    - displacement
+    - >-
+      **Displacement** is a strong move of a few candles; **expansion** is a phase that follows a consolidation and a
+      run, made of displacement and shallow pullbacks. A single displacement can occur anywhere.
+  - - price-compression
+    - compression-inducement
+    - >-
+      **Compression** is the market state: shrinking swings and liquidity on both sides. **Compression inducement** is
+      the trap built inside it, a compression running into a point of interest so its last swing is run there.
+  - - structural-inducement
+    - inducement-idm
+    - >-
+      The **IDM** is one case of **structural inducement**: the first pullback low after a break. Structural
+      inducement covers every minor swing, fake break and early shift that sits in front of the real point of interest.
+  - - candle-inducement
+    - candle-range-theory
+    - >-
+      **Candle range theory** reads a higher-timeframe candle's range as a dealing range and targets its other end.
+      **Candle inducement** uses one obvious candle's extreme as a stop pool, run quickly before the move.
+  - - algorithmic-inducement
+    - news-inducement
+    - >-
+      Both are timed runs against the draw. **News inducement** is set by a scheduled release; **algorithmic
+      inducement** by the macro windows of the delivery algorithm, with or without news.
+  - - venom-model
+    - ny-open-model
+    - >-
+      The **Venom model** marks the 08:00 to 09:30 range and trades its false break after the 09:30 open, targeting the
+      other side of the range. The **New York open model** runs London's pool in the killzone and joins the day's trend.
+  - - cisd
+    - market-structure-shift
+    - >-
+      Both confirm a reversal after a run. A **CISD** needs only a close beyond the opening price of the delivery
+      series; a **market structure shift** needs a swing to break. The CISD comes first; the MSS confirms it.

@@ -1,0 +1,46 @@
+title: 'Candle Anatomy: Open, Wick, Body, Close'
+noun: candle
+aliases: [OHLC, candle power of three, open high low close, candle auction]
+domains: [pattern-recognition, ict-concepts, institutional-delivery-models]
+summary: >-
+  Every candle is an auction: an open, a run away from it, an expansion and a close. A bullish candle that first trades
+  below its open and closes near its high has run sell stops before delivering. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    A participant buying through a higher-timeframe candle prefers to fill below its open. Running the stops under the
+    open or under the previous candle's low supplies the sellers it needs; the body is the expansion, and the close is
+    the price the market accepted for the candle.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.1, 0.8], resolution: [1, 4], expansion: [1, 2.5] }
+  failures:
+    - [
+        Close back through the open,
+        'A candle that runs below its open and also closes below it was not manipulated; the sellers won the candle.',
+      ]
+    - [
+        Manipulation too deep,
+        "A run below the open deeper than about a third of the candle's eventual range usually means a bearish candle, not a manipulated bullish one.",
+      ]
+    - [
+        Reading an unfinished candle,
+        "The candle's direction is known only at its close; reading the wick before then is a guess.",
+      ]
+candle: >-
+  Open, then a wick against the candle's eventual direction, then a body in that direction that closes near the far
+  extreme: open, low, high, close for a bullish candle.
+structure: >-
+  On the lower timeframe the higher-timeframe candle is a sweep below its open, a shift and an expansion; its high and
+  low become the reference pools for the next candle.
+mtf:
+  band: intraday
+  notes:
+    H1: Read the H1 candle as it forms. Note where it opened, whether it has run below the open, and where it closes.
+    M15: The M15 bars inside the hour show the manipulation and the expansion; the sweep below the open happens here.
+prerequisites: []
+related: [candle-range-theory, rejection-wicks, liquidity-sweeps, engulfing-candles]
+difficulty: 1
+minutes: 10

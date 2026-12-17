@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What usually comes before price reaches the extreme POI?
+  options:
+    - [a, The decisional zone is tapped and closed through]
+    - [b, A new high, 'The extreme zone is reached on a pullback.']
+    - [c, A breakout of the leg's high, 'That is the target.']
+    - [d, Nothing; it is tapped first, 'The decisional zone sits above it.']
+  answer: a
+  explanation: The decoy's failure supplies the liquidity the extreme zone needs.
+  level: understand
+- type: true-false
+  stem: A close below the extreme POI puts the protected low of the leg in question.
+  answer: true
+  explanation: The origin zone sits just above the protected low; closing through it ends the leg.
+  level: understand
+- type: single-choice
+  stem: Which take defines the class of the extreme POI setup?
+  options:
+    - [a, The sweep of the IDM]
+    - [b, The close through the decoy, 'That is the decoy, not a take of a pool.']
+    - [c, The leg's break, 'That comes before the setup.']
+    - [d, The delivery to the high, 'That is the target.']
+  answer: a
+  explanation: The IDM is the pool taken; it is swept before the decoy fails.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: Where is the first target after the extreme zone holds?
+  options:
+    - [a, The top of the decoy zone]
+    - [b, The extreme zone itself, 'That is the entry.']
+    - [c, The protected low, 'That is the stop.']
+    - [d, The IDM low, 'It was already swept.']
+  answer: a
+  explanation: Trapped decoy buyers exit at break even, which slows price there.
+  level: apply

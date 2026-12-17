@@ -1,0 +1,42 @@
+title: Engineered Sell-Side Liquidity
+noun: sell-side pool
+aliases: [SSL pool, liquidity below lows]
+domains: [engineered-liquidity, liquidity-engineering, institutional-order-flow]
+summary: >-
+  Resting sell orders below lows: the stops of buyers and the entries of breakdown sellers. Price makes the lows
+  obvious, then runs them so a buyer can fill against that supply.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    Buying size needs sellers. Below an obvious low the sellers are already waiting as stops and breakdown entries,
+    and a run through the level turns them into market sell orders at once.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [Acceptance below the low, 'Two or more closes below with displacement mean the sell side fuelled a breakdown.']
+    - [
+        No higher-timeframe reason,
+        'A run against a bearish daily draw usually gives only a bounce before the low goes again.',
+      ]
+    - [
+        The shift never comes,
+        'If no internal high breaks after the wick, the sellers who were stopped in still control price.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    D1: >-
+      Mark the previous day's low and the swing lows of the daily range: they hold the largest sell-side pools.
+    M15: >-
+      Read the take here: the wick below the low, the close back above and the displacement higher that follows.
+relationships:
+  alignment: >-
+    A sell-side run works best when the daily draw is higher: the run below the low is the discount buy that the
+    higher timeframe needs before it delivers upward.
+prerequisites: []
+related: [engineered-buy-side-liquidity, engineered-equal-lows, stop-hunts, liquidity-sweeps]
+difficulty: 1
+minutes: 10

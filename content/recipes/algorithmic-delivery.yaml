@@ -1,0 +1,17 @@
+title: London sweep, displacement, OTE and delivery
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: asia, pattern: session-extreme, side: buy-side, touches: 1, bars: 16, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.high,
+        resolution: sweep,
+        session: london+15,
+        penetration: [0.2, 0.6],
+        label: the killzone sweep,
+      }
+  - displace: { id: shift, direction: down, strength: 2.6 }
+  - retrace: { id: entry, into: ote, depth: 0.7, label: the OTE retrace }
+  - deliver: { id: target, target: swing-low, efficiency: 0.8 }

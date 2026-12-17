@@ -1,0 +1,10 @@
+title: A gapped displacement and the return to its volume imbalance
+orientation: follow-condition
+instrument: index-future
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: internal, label: the swing high }
+  - take: { id: break, target: high, resolution: breakout, label: the breakout }
+  - displace:
+      { id: leg, direction: up, strength: 2.6, candles: 3, vi: true, break: none, label: the gapped displacement }
+  - retrace: { id: entry, into: volume-imbalance, depth: 0.5, label: the return to the volume imbalance }
+  - deliver: { id: target, target: swing-high }

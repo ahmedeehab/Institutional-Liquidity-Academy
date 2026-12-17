@@ -1,0 +1,17 @@
+title: Price runs the low of a consolidation, then expands away from it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: base, pattern: consolidation, side: sell-side, touches: 2, bars: 32, label: the consolidation }
+  - take:
+      {
+        id: take,
+        target: base.low,
+        resolution: sweep,
+        session: london+20,
+        penetration: [0.2, 0.6],
+        label: the run before the expansion,
+      }
+  - displace: { id: expansion, direction: up, strength: 3.0, candles: 3, break: internal, label: the expansion }
+  - retrace: { id: entry, into: fvg, depth: 0.4, entry: edge }
+  - deliver: { id: target, target: swing-high }

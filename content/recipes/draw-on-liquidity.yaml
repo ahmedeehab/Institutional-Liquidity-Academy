@@ -1,0 +1,36 @@
+title: A low in discount is run against the draw, then price is delivered to the equal highs above
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: draw,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: external,
+        touches: 2,
+        bars: 40,
+        label: the draw on liquidity,
+      }
+  - build:
+      {
+        id: source,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        label: the low against the draw,
+      }
+  - take:
+      {
+        id: take,
+        target: source,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the run against the draw,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: draw, bars: 30, label: the draw reached }

@@ -1,0 +1,50 @@
+title: Order Block Entry
+noun: order block entry
+aliases: [OB entry, mean threshold entry, order block mitigation entry]
+domains: [smart-money-concepts, trade-execution, institutional-order-flow]
+summary: >-
+  The last opposite candle before a displacement is the order block. The entry is a limit at its mean threshold, the
+  50% of its body, with the stop beyond the block, after a sweep and the displacement away from it. Classified as a
+  sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.displacement]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The order block is where the participant's orders were filled before the displacement. On the return, unfilled
+    orders rest there, and the participant defends the block's mean threshold.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [1.8, 3.2] }
+  failures:
+    - [Close below the mean threshold, "A body below the block's 50% shows the orders are gone."]
+    - [No displacement from the block, 'A block that did not launch a displacement is just a candle.']
+    - [Liquidity behind the block, 'Equal lows just below the block make it a decoy.']
+candle: >-
+  The block is the last down-candle before the displacement; the return wicks into its body and closes back above its
+  mean threshold.
+structure: >-
+  Sweep, displacement from the block that breaks structure, return to the block: the block is the higher low's origin.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 block that launched the leg.
+    M15: Place the limit at the block's mean threshold on M15.
+model:
+  window: The killzone in which the block formed, or the next one.
+  timeframes: { bias: H4, setup: M15, entry: M15 }
+  entry: limit
+  checklist:
+    - A sweep, then displacement that breaks structure.
+    - The block is the last down-candle before the displacement.
+    - No pool rests just behind the block.
+    - A limit at the block's mean threshold, the stop below the block.
+    - The target is the pool the displacement points to.
+  stop: Below the order block, or below the sweep when it is close.
+  target: The pool the displacement points to.
+  rr: [2, 4]
+prerequisites: [engineered-order-blocks, liquidity-sweeps]
+related: [engineered-order-blocks, order-block-inducement, breaker-entry, ote-entry-model]
+difficulty: 2
+minutes: 11

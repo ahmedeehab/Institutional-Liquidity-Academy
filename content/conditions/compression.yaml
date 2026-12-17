@@ -1,0 +1,21 @@
+id: compression
+title: Compression
+summary: Short-term ATR contracts below 70% of its long-term average and ranges narrow; resting orders pile up on both sides before the release.
+description: |
+  Compression is the opposite of expansion: short ATR falls below 70% of long ATR for a dozen bars or more and each swing is smaller than the last. Stops and breakout orders accumulate tightly above and below the shrinking range, which makes compression a liquidity-building phase.
+
+  Compressions resolve with a take of one side and displacement. Because orders are concentrated, the first take is often fast and shallow, and the displacement afterwards is out of proportion to the range that preceded it.
+teachingNotes: |
+  - Draw the narrowing range and note which side holds the cleaner, more obvious stops.
+  - Expect a fast take of one side, then expansion — sometimes in the opposite direction.
+  - Avoid trading inside the compression; the edge is in the release.
+overlay:
+  condition: compression
+  regimeWeights: { compression: 1 }
+  volatility: { multiplier: 0.9, clustering: 0.4, atrPercentile: [5, 35] }
+  trendEfficiency: [0.1, 0.3]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

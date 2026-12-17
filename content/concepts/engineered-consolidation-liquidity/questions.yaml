@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does a tight consolidation tend to resolve by breakout rather than rotation?
+  options:
+    - [a, "Orders on both sides sit close to price, so one side's take quickly fuels displacement away from the box"]
+    - [b, Tight boxes have no stops, 'They have many, close to price.']
+    - [c, Brokers widen spreads, 'Spreads are not the mechanism.']
+    - [d, The edges are always round numbers, 'They rarely are.']
+  answer: a
+  explanation: With both pools close to price, the first committed take releases orders in one direction and the move expands.
+  level: understand
+- type: true-false
+  stem: A consolidation break without displacement that closes back inside within the window is a false breakout.
+  answer: true
+  explanation: Breakout then reclaim within the window is the hybrid false breakout.
+  level: understand
+  classification: hybrid
+- type: single-choice
+  stem: Where is the entry on a consolidation breakout?
+  options:
+    - [a, On the far-side retest of the broken edge or in the breakout's fair value gap]
+    - [b, On the first candle beyond the edge, 'That is chasing before acceptance is proven.']
+    - [c, Back in the middle of the box, 'That is against the breakout.']
+    - [d, At the opposite edge, 'That edge is behind the move.']
+  answer: a
+  explanation: The retest confirms acceptance and gives a defined stop back inside the box.
+  level: apply
+- type: single-choice
+  stem: Which market condition makes consolidation breakouts least reliable?
+  options:
+    - [a, A wider sideways range]
+    - [b, Expansion, 'Expansion is where they work best.']
+    - [c, A clean trend, 'With-trend breaks hold.']
+    - [d, Compression, 'Compression builds the box that breaks.']
+  answer: a
+  explanation: Inside a larger range the box break tends to fail at the range edge and rotate back.
+  level: evaluate

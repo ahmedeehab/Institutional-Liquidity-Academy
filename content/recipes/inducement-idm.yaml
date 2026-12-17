@@ -1,0 +1,29 @@
+title: The first pullback after a break of structure is swept into the order block
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the break of structure }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 16,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take:
+      {
+        id: take,
+        target: idm,
+        resolution: sweep,
+        penetration: [0.2, 0.6],
+        poi: order-block,
+        label: the IDM sweep into the order block,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

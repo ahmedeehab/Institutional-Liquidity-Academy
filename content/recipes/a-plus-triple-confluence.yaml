@@ -1,0 +1,11 @@
+title: The external low is swept in the London killzone, and the entry is the OTE band of the impulse, over its order block, with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      { id: low, pattern: swing-low, side: sell-side, tier: external, touches: 1, bars: 36, label: the external low }
+  - take: { id: take, target: low, resolution: sweep, session: london+30, penetration: [0.2, 0.5], label: the sweep }
+  - displace: { id: leg, direction: up, strength: 3.0, candles: 4, break: internal, label: the impulse }
+  - retrace: { id: entry, into: ote, depth: 0.72, label: the OTE band over the order block }
+  - deliver: { id: target, target: swing-high }

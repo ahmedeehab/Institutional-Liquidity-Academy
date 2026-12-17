@@ -1,0 +1,4 @@
+- ['What pools does a range build?', 'Buy-side above the range high and sell-side below the range low.']
+- ['First target after a range-edge sweep?', 'Equilibrium, then the opposite edge.']
+- ['Where should you not enter in a range?', 'Near equilibrium; the edge is only at the extremes.']
+- ['Rule-book limits for a range?', 'At least 20 bars, height up to about 5 ATR.']

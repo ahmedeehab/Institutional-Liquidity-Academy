@@ -1,0 +1,10 @@
+title: An old high is run by a pin bar that closes back under it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: old, pattern: swing-high, side: buy-side, tier: external, touches: 1, bars: 48, label: the old high }
+  - take:
+      { id: take, target: old, resolution: sweep, penetration: [0.15, 0.5], candle: pin-bar, label: the turtle soup }
+  - displace: { id: shift, direction: down, strength: 2.2 }
+  - retrace: { id: entry, into: fvg, depth: 0.4, entry: edge }
+  - deliver: { id: target, target: swing-low }

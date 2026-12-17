@@ -1,0 +1,53 @@
+title: A+ IDM Continuation
+noun: A+ IDM continuation
+aliases: [inducement continuation, IDM into gap continuation, A+ inducement entry]
+domains: [smart-money-concepts, trade-execution, market-structure]
+summary: >-
+  A with-trend continuation with every A+ gate: after a break of structure, the IDM in front of the gap is run into it
+  in the New York AM killzone, the shift that follows is bought deep in its first gap. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The first pullback after a break of structure leaves a minor low that early buyers trust. Running it into the gap
+    fills the participant's buying against their stops, with the daily trend behind the next leg.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [The gap is closed through, 'A body below the gap means the pullback is turning into a reversal.']
+    - [No IDM taken, "Without the IDM sweep the model's own gate is missed."]
+    - [Daily trend against it, 'Against the daily bias the break of structure is often a trap.']
+candle: >-
+  The IDM is wicked into the gap; displacement candles leave a new gap; the retracement's wick reaches deep into it.
+structure: >-
+  A break of structure up, a pullback whose minor low is swept into the gap, a shift up.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    M15: Mark the break of structure, its gap and the minor low in front of it.
+    M5: Rest the limit deep in the first gap of the shift.
+model:
+  window: The New York AM killzone, 07:00 to 10:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - A break of structure leaves a gap.
+    - The minor low in front of the gap (IDM) is run into it in the New York AM killzone.
+    - A shift leaves a new gap; rest the limit deep in its first gap.
+    - The target is the external high, at least 2 R away.
+  stop: Below the IDM sweep.
+  target: The external high.
+  rr: [2, 4]
+grading:
+  upgrades: fvg-ce-entry
+  requires: [inducement]
+  windows: []
+prerequisites: [fvg-ce-entry, inducement-idm]
+related: [fvg-ce-entry, inducement-idm, a-plus-ote-continuation, a-plus-ny-continuation]
+difficulty: 3
+minutes: 12

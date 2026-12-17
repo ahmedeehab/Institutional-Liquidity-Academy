@@ -1,0 +1,40 @@
+title: Each new break of structure moves the inducement to the newest first pullback
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: bos1, direction: up, strength: 2.0, break: external, label: the first break }
+  - build:
+      {
+        id: idm1,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [0.6, 0.9],
+        bars: 12,
+        idm: true,
+        label: the first inducement,
+      }
+  - displace:
+      {
+        id: bos2,
+        direction: up,
+        strength: 2.0,
+        break: internal,
+        label: 'the second break, where the inducement shifts',
+      }
+  - build:
+      {
+        id: idm2,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 12,
+        idm: true,
+        label: the new inducement,
+      }
+  - take: { id: take, target: idm2, resolution: sweep, poi: order-block, label: the sweep of the new inducement }
+  - displace: { id: shift, direction: up, strength: 2.2, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

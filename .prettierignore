@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+coverage
+playwright-report
+test-results
+public/generated
+public/sw.js
+src/generated
+package-lock.json
+docs/**/*.md
+content/**/*.md

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which pool does the PM continuation model run?
+  options:
+    - [a, The low of the lunch range]
+    - [b, The Asian low, 'That is the London model.']
+    - [c, The morning high, 'That is the target.']
+    - [d, The weekly low, 'Too far for the model.']
+  answer: a
+  explanation: Lunch builds the pool the PM session takes.
+  level: remember
+- type: single-choice
+  stem: At 13:40 the lunch low is wicked and the candle closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "The lunch low is the session's main pool."]
+  answer: a
+  explanation: Through the low and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The PM continuation model needs a morning trend.
+  answer: true
+  explanation: Without a morning trend there is nothing to continue.
+  level: understand
+- type: single-choice
+  stem: The run comes at 15:30. What do you do?
+  options:
+    - [a, Reduce size or skip; follow-through fades into the close]
+    - [b, Take full size, 'Late runs rarely follow through.']
+    - [c, Reverse, 'A late run is not a reversal signal.']
+    - [d, Hold overnight, 'The model closes before 16:00.']
+  answer: a
+  explanation: Time is a filter; after 15:00 the model weakens.
+  level: evaluate

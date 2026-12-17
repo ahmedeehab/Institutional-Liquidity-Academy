@@ -1,0 +1,32 @@
+title: Liquidity Reallocation
+noun: liquidity reallocation
+aliases: [draw reallocation, redirected delivery, change of draw]
+domains: [liquidity-engineering, institutional-order-flow, market-manipulation]
+summary: 'The draw changes sides: a run toward one pool fails and closes back, and the delivery is reallocated toward the opposite pool, where the stops of the trapped traders now rest. Classified as a reclaim.'
+rulebookRefs: [classification.reclaim, detection.equalLevels]
+classification:
+  primary: reclaim
+  intent: transfer
+  intentNote: A breakdown that attracts sellers and then fails puts their stops above price. The algorithm reallocates the delivery from the pool it was heading to toward the side where the trapped positions now sit.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.3, 0.9]
+    resolution: [2, 6]
+    expansion: [1.5, 3]
+  failures:
+    - [The break holds, 'If the retest from the far side holds, the original draw stands.']
+    - [No opposite pool, Without a pool on the other side there is nothing to reallocate to.]
+    - [Reclaim without displacement, A slow drift back inside is not a reallocation.]
+candle: One to three closes beyond the level, then a strong body back inside that leaves a gap or an order block.
+structure: A failed break of structure; the shift back inside points the delivery at the opposite pool.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark both pools: the one being broken and the one on the other side.'
+    M15: When the break closes back inside, retarget the trade at the opposite pool.
+prerequisites: [liquidity-reclaims, draw-on-liquidity]
+related: [liquidity-reclaims, false-breakouts, liquidity-transfer, liquidity-conversion]
+difficulty: 3
+minutes: 14

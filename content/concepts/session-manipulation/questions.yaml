@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What does session manipulation run?
+  options:
+    - [a, The previous session's high or low]
+    - [b, The weekly high, A higher-timeframe pool.]
+    - [c, The midpoint of the session, Not a pool.]
+    - [d, A fair value gap, 'Gaps are rebalanced, not run.']
+  answer: a
+  explanation: Each session uses the previous one's extremes.
+  level: remember
+- type: single-choice
+  stem: New York runs London's high, closes back inside and shifts down. What is the trade?
+  options:
+    - [a, "Short from the gap of the shift, target London's low"]
+    - [b, Long the breakout, The run was the manipulation.]
+    - [c, Wait for Asia, The setup is now.]
+    - [d, Nothing, This is the setup.]
+  answer: a
+  explanation: Run, shift, opposite extreme.
+  level: apply
+- type: true-false
+  stem: The Judas swing is a form of session manipulation.
+  answer: true
+  explanation: It is the session manipulation at the open.
+  level: understand
+- type: single-choice
+  stem: The run holds beyond London's high for the whole morning. What does it mean?
+  options:
+    - [a, The session continued; no manipulation trade]
+    - [b, Sell more, The invalidation printed.]
+    - [c, The run will reverse at the close, Not given.]
+    - [d, Nothing, It invalidates the read.]
+  answer: a
+  explanation: Acceptance beyond means continuation.
+  level: apply

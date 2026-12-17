@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Whose orders make up buy-side liquidity?
+  options:
+    - [a, The stops of short sellers and the buy stops of breakout traders above a high]
+    - [b, Limit buy orders resting below a low, Those are bids below price; the pool below a low is sell-side.]
+    - [c, Market orders from retail buyers at the open, Liquidity here means resting orders at a price.]
+    - [d, The orders of the participant who is buying, The large participant uses the pool; it does not form it.]
+  answer: a
+  explanation: Above every obvious high sit the stops of shorts and the buy stops of breakout traders.
+  level: remember
+- type: single-choice
+  stem: Price runs equal highs, closes back below them and shifts lower. What happened to the buy-side liquidity?
+  options:
+    - [a, It was used to fill sell orders]
+    - [b, It was rejected and is still resting there, 'The run triggered the stops: the pool was taken.']
+    - [c, It turned into sell-side liquidity, The pool above was consumed; sell-side sits below lows.]
+    - [d, It confirmed a breakout, A close back below and a shift is the opposite of a breakout.]
+  answer: a
+  explanation: The triggered buy stops became the buyers that a seller filled against.
+  level: understand
+- type: true-false
+  stem: Buy-side liquidity above a high means price must reverse after it is taken.
+  answer: false
+  explanation: In a trend toward a higher draw, buy-side pools are stepping stones that are taken and exceeded.
+  level: understand
+- type: multi-select
+  stem: Which of these hold buy-side liquidity?
+  options:
+    - [a, Equal highs]
+    - [b, The previous day's high]
+    - [c, A swing low, A low holds sell-side liquidity.]
+    - [d, The Asian session high]
+  answer: [a, b, d]
+  explanation: Every obvious high holds buy stops; lows hold sell-side liquidity.
+  level: apply

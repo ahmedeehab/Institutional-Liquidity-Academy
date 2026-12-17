@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Where is premium?
+  options:
+    - [a, Above the 50% level of the dealing range]
+    - [b, Above the previous day's high, 'That is a pool, not a zone.']
+    - [c, Anywhere above the current price, 'Premium is measured from the range, not from price.']
+    - [d, Inside any fair value gap, 'Gaps can sit in either half.']
+  answer: a
+  explanation: Premium is the upper half of the dealing range; discount is the lower half.
+  level: remember
+- type: true-false
+  stem: A buy-side sweep in premium followed by displacement lower is a stronger sell than the same sweep in discount.
+  answer: true
+  explanation: The location adds reward and agrees with the seller's preference to sell high.
+  level: understand
+- type: single-choice
+  stem: What redraws the dealing range and cancels the premium read?
+  options:
+    - [a, A close above the dealing range high]
+    - [b, A wick above the range high, 'A wick can be a sweep.']
+    - [c, A retrace to equilibrium, 'That stays inside the range.']
+    - [d, A new Asian session, 'Sessions do not redraw the range.']
+  answer: a
+  explanation: Acceptance above the range high creates a new swing high and a new range.
+  level: apply
+- type: single-choice
+  stem: A pool is in premium on H1 but in discount on D1. How should you treat a sell?
+  options:
+    - [a, As a short-term trade only; the daily location disagrees]
+    - [b, As a full swing short, 'The higher timeframe argues against it.']
+    - [c, As a buy instead, 'Only if a sell-side event appears.']
+    - [d, Ignore timeframes and sell at market, 'Location must be read top down.']
+  answer: a
+  explanation: When ranges disagree, the higher timeframe's location limits the trade's scope.
+  level: evaluate

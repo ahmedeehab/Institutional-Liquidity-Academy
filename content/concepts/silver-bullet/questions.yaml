@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the AM silver bullet window?
+  options:
+    - [a, '10:00 to 11:00 New York time']
+    - [b, '08:30 to 09:30 New York time', 'That is the open and the release hour.']
+    - [c, '02:00 to 05:00 New York time', 'That is the London killzone.']
+    - [d, 'Any hour with a gap', 'Time is the filter.']
+  answer: a
+  explanation: The AM window runs from 10:00 to 11:00 New York time.
+  level: remember
+- type: true-false
+  stem: A gap formed at 11:20 after a sweep is a silver bullet setup.
+  answer: false
+  explanation: Outside the window it may still be a trade, but not this model.
+  level: understand
+- type: single-choice
+  stem: At 10:23 a swing low is wicked 0.2 ATR and the candle closes back above. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'Nothing closed below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A hybrid, 'One resolution.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: What is the usual target of a silver bullet trade?
+  options:
+    - [a, The next pool in the direction of the gap]
+    - [b, The daily high, 'Too far for this model.']
+    - [c, A fixed 5 R, 'Targets are pools, not fixed multiples.']
+    - [d, The 11:00 close, 'Time ends the window; the pool is the target.']
+  answer: a
+  explanation: The model targets one delivery, to the next pool.
+  level: apply

@@ -1,0 +1,4 @@
+- ['ERL?', 'External range liquidity: the stops beyond the dealing range high and low.']
+- ['From IRL, where to?', 'To ERL: the external edge in the direction of the shift.']
+- ['Entries vs targets?', Internal runs are entries; external runs are targets.]
+- ['At the ERL edge?', The reaction decides reversal or continuation; take profit into the run.]

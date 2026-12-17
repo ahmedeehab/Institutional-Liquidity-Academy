@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In this model, what is the IDM?
+  options:
+    - [a, "London's last low"]
+    - [b, 'The Asian low', 'That belongs to the London open.']
+    - [c, 'The external high', 'That is the target.']
+    - [d, 'The 08:30 open', 'A reference price.']
+  answer: a
+  explanation: New York runs London's last low; that is the inducement.
+  level: remember
+- type: single-choice
+  stem: At 08:45 London's last low is wicked and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "It ran into London's gap."]
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The same setup at 11:30 keeps its A+ grade.
+  answer: false
+  explanation: The model's window is the New York AM killzone; outside it the time gate is missed.
+  level: evaluate
+- type: single-choice
+  stem: What separates this model from the New York open reversal?
+  options:
+    - [a, It continues London's move instead of reversing it]
+    - [b, It has no killzone, 'Both trade New York AM.']
+    - [c, It needs SMT, "SMT is the reversal's gate."]
+    - [d, It ignores the daily trend, 'Both need it.']
+  answer: a
+  explanation: Here London went with the daily trend; New York's run is a pullback, not a reversal.
+  level: analyze

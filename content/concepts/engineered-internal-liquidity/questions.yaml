@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What separates internal from external liquidity?
+  options:
+    - [a, Whether the pool sits inside the dealing range or beyond its swing high or low]
+    - [b, Whether the pool is above or below price, 'Both kinds exist on both sides.']
+    - [c, The number of touches, 'Touches add weight but do not decide the tier.']
+    - [d, The session it formed in, 'Sessions do not decide the tier.']
+  answer: a
+  explanation: The dealing range's swing extremes are external; everything inside them is internal.
+  level: remember
+- type: single-choice
+  stem: How is internal liquidity usually taken in a trend?
+  options:
+    - [a, 'By a grab, a shallow wick with continuation']
+    - [b, By a sweep and reversal, 'That is the usual fate of external pools.']
+    - [c, By a breakout against the trend, 'That would be a change of character.']
+    - [d, It is never taken, 'Pullbacks take it all the time.']
+  answer: a
+  explanation: A shallow wick of at most about 0.3 ATR without a close beyond, then the trend resumes.
+  level: understand
+  classification: grab
+- type: true-false
+  stem: A pool that is internal on H1 can be external on M5.
+  answer: true
+  explanation: Tier depends on the dealing range of the timeframe you are reading.
+  level: understand
+- type: single-choice
+  stem: Where is the target after a long taken from an internal grab in an uptrend?
+  options:
+    - [a, The external buy-side pool at the old high]
+    - [b, The grabbed internal low, 'That is the stop side.']
+    - [c, The next internal low, 'That is behind the trade.']
+    - [d, Equilibrium of the range, 'A waypoint at most.']
+  answer: a
+  explanation: Internal pools are fuel on the way to the external pool the trend is drawing to.
+  level: apply

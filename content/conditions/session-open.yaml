@@ -1,0 +1,21 @@
+id: session-open
+title: Session open
+summary: The first hour of London or New York, where the opening move often runs one side of the overnight range before the session's real direction.
+description: |
+  The open of London (02:00–05:00 New York time) and of New York equities (09:30) concentrate volume and volatility. The overnight session leaves a range — usually the Asian high and low — and the open is when that liquidity is most likely to be taken.
+
+  The classic pattern is the Judas swing: the opening move runs one side of the range, trapping traders who follow it, then reverses and expands the other way. Not every open does this; the opening move can also be the real move, which is why the displacement after the take decides the trade, not the take.
+teachingNotes: |
+  - Before the open, mark the Asian range, the midnight open and the previous day's high and low.
+  - Expect the first take of liquidity within the first 30 to 60 minutes of the killzone.
+  - A take against the higher-timeframe bias followed by displacement in its favour is the highest-quality open setup.
+overlay:
+  condition: session-open
+  regimeWeights: { trend-up: 1, trend-down: 1 }
+  volatility: { multiplier: 1.1, clustering: 0.55, atrPercentile: null }
+  trendEfficiency: [0.3, 0.55]
+  news: []
+  sessionEmphasis: [london, ny-open-range]
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

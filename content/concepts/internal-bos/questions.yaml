@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What does an internal break of structure break?
+  options:
+    - [a, A minor swing inside the current external leg]
+    - [b, The external high or low of the leg, That is an external break.]
+    - [c, A higher-timeframe swing, 'Internal refers to the leg, not the timeframe.']
+    - [d, A trendline, Structure breaks are closes beyond swings.]
+  answer: a
+  explanation: Internal structure sits inside the external leg.
+  level: remember
+- type: single-choice
+  stem: In an uptrend, the pullback breaks an internal high with a close. What is the read?
+  options:
+    - [a, The pullback is likely over; the next leg up has started]
+    - [b, The trend has reversed, Only an external break changes the trend.]
+    - [c, A sell signal, The break goes with the trend.]
+    - [d, Nothing until the external high breaks, The internal break is the early signal.]
+  answer: a
+  explanation: With the trend, an iBOS ends the pullback.
+  level: apply
+- type: true-false
+  stem: An internal break against the external trend changes the trend.
+  answer: false
+  explanation: It is usually inducement; only an external break changes the trend.
+  level: understand
+- type: single-choice
+  stem: Which is the best entry after an internal break with the trend?
+  options:
+    - [a, The retest of the broken level or the gap the break leaves]
+    - [b, The breaking candle's close, Chasing the candle risks the worst price.]
+    - [c, The external low, 'Too far: the internal break already happened.']
+    - [d, Wait for an external break first, That gives up most of the leg.]
+  answer: a
+  explanation: 'Retest or gap: the house entries after any break.'
+  level: apply

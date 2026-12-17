@@ -1,0 +1,36 @@
+- type: multi-select
+  stem: Which features define a breakout under rulebook v1?
+  options:
+    - [a, Closes beyond the level with displacement]
+    - [b, No close back inside within the window]
+    - [c, A far-side retest that holds]
+    - [d, A wick beyond with no close, 'That describes a sweep.']
+  answer: [a, b, c]
+  explanation: Acceptance is shown by closes with displacement, staying out through the window and holding the retest.
+  level: remember
+- type: single-choice
+  stem: Where does the stop go on a breakout retest entry?
+  options:
+    - [a, "Back inside the old range, beyond the retest's swing"]
+    - [b, Exactly at the broken level, 'Normal retests often trade back to the level.']
+    - [c, Beyond the next pool, 'That is the target side.']
+    - [d, No stop is needed on a breakout, 'Every trade needs an invalidation.']
+  answer: a
+  explanation: If price returns inside beyond the retest swing, the breakout has failed.
+  level: apply
+- type: true-false
+  stem: A breakout against the higher-timeframe draw is as reliable as one with it.
+  answer: false
+  explanation: Breakouts against the draw are the ones most often reclaimed.
+  level: evaluate
+- type: single-choice
+  stem: Price closes above equal highs with large bodies, stays above for the whole window and the retest holds. What is it?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'Closes above rule out a sweep.']
+    - [c, A reclaim, 'Price never returned inside.']
+    - [d, A grab, 'Closes above and acceptance rule out a grab.']
+  answer: a
+  explanation: Closes with displacement, no return and a holding retest are acceptance.
+  level: apply
+  classification: breakout

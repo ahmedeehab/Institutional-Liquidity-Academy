@@ -1,0 +1,62 @@
+# Starter template (Blueprint §18.5): the AM silver bullet traded from its fair value gap.
+id: silver-bullet-fvg
+title: Silver Bullet FVG
+summary: >-
+  Between 10:00 and 11:00 New York, price sweeps a pool on the stop side, displaces through structure and leaves a
+  fair value gap; the retest of the gap's near edge is the entry.
+description: >-
+  The silver bullet is a time model: the liquidity is taken inside the AM silver bullet window, and the shift that
+  follows leaves a fair value gap in the trade's direction. This template trades only with the daily bias and only
+  when the plan pays at least 2 R, so most of the plain model's quick scalps fall away and the A+ version's setups
+  remain. Change the window to trade the London or PM silver bullet instead.
+conceptIds: [silver-bullet, a-plus-silver-bullet]
+status: published
+definition:
+  meta:
+    name: Silver Bullet FVG
+    description: >-
+      Liquidity taken in the AM silver bullet window, a shift, and the retest of the fair value gap it leaves.
+    instruments: [EURUSD, GBPUSD, NAS100, SPX500]
+    timeframes: [M15, M5, M1]
+    conceptIds: [silver-bullet, a-plus-silver-bullet]
+    tags: [time model, new york]
+  context:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: htf.withBias, operator: is, value: true } }
+  time:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.windows, operator: in, value: [silver-bullet-am] } }
+  liquidity:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.class, operator: in, value: [sweep] } }
+      - { op: leaf, leaf: { feature: take.stopSide, operator: is, value: true } }
+  trigger:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: shift.confirmed, operator: is, value: true } }
+  entry:
+    model: fvg-edge
+    orderType: limit
+    rule:
+      op: all
+      children:
+        - { op: leaf, leaf: { feature: entry.pdArrays, operator: in, value: [fvg] } }
+  risk:
+    stop: { anchor: sweep-extreme, bufferTicks: 2, bufferAtr: null }
+    riskPercent: 0.5
+    maxTradesPerSession: 1
+    minPlannedR: 2
+  targets:
+    - { kind: opposing-pool, fraction: 1 }
+  management:
+    - { kind: break-even, atR: 1 }
+  invalidation:
+    op: any
+    children:
+      - { op: leaf, leaf: { feature: take.extremeHeld, operator: is, value: false } }
+      - { op: leaf, leaf: { feature: news.minutesAway, operator: lt, value: 10 } }
+  checklist: []
+  examples: []

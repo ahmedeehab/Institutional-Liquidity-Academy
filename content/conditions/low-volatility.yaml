@@ -1,0 +1,21 @@
+id: low-volatility
+title: Low volatility
+summary: ATR in its bottom 20th percentile; pools build slowly, penetrations are shallow and follow-through is limited.
+description: |
+  Low volatility means the ATR sits in the bottom fifth of its recent range. Candles are small, sessions overlap without expansion, and engineered pools take longer to form because each swing covers little distance.
+
+  Takes of liquidity are shallow — often a few ticks — and the move that follows is modest. Low volatility rarely lasts: it is often the compression before a news release or a session open that expands range. The risk is reading tiny wicks as meaningful sweeps when they are just noise.
+teachingNotes: |
+  - Expect smaller targets: internal liquidity, the opposite side of the session range, not distant external pools.
+  - Do not shrink stops below the ATR-based minimum; noise is still noise.
+  - Note what is scheduled: low volatility before a high-impact release is compression, not calm.
+overlay:
+  condition: low-volatility
+  regimeWeights: { range: 0.6, trend-up: 0.2, trend-down: 0.2 }
+  volatility: { multiplier: 0.55, clustering: 0.35, atrPercentile: [0, 20] }
+  trendEfficiency: [0.15, 0.4]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 0.9

@@ -1,0 +1,47 @@
+title: Engineered Internal Liquidity
+noun: internal pool
+aliases: [internal range liquidity, IRL pools]
+domains: [engineered-liquidity, market-structure, institutional-delivery-models]
+summary: >-
+  Pools inside the dealing range: minor swing highs and lows and the stops behind them. Price grabs them on
+  pullbacks to refuel, then continues toward the external liquidity the trend is drawing to.
+rulebookRefs: [classification.grab, detection.swings]
+classification:
+  primary: grab
+  intent: rebalance
+  intentNote: >-
+    A trend cannot travel in a straight line; it needs opposing orders to keep filling. Minor swings inside the leg hold
+    the stops of traders who entered late or faded the move, and a brief grab of them rebalances the order flow before
+    the next leg.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 2], expansion: [1, 2.5] }
+  failures:
+    - [
+        The internal low was the range edge,
+        "If the grabbed swing was really the dealing range's edge, the grab can become a shift and a reversal.",
+      ]
+    - [
+        Close beyond the internal swing,
+        'A close beyond and continued movement turn the pullback into a change of character.',
+      ]
+    - [
+        No external target left,
+        'When the trend has already reached its external pool, internal grabs stop resolving with continuation.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Decide what is internal and what is external: the H1 dealing range's swing high and low are external, every
+      swing inside them is internal.
+    M5: >-
+      The grab itself is small; read it on M5 or M15 as a single wick into the minor swing with an immediate close
+      back in the trend's favour.
+relationships:
+  nesting: >-
+    An internal pool on H1 can be external on M5. Always name the timeframe when you call a pool internal or external.
+prerequisites: [engineered-buy-side-liquidity, engineered-sell-side-liquidity]
+related: [engineered-external-liquidity, liquidity-grabs, internal-to-external-transfers, liquidity-generation]
+difficulty: 2
+minutes: 12

@@ -1,0 +1,4 @@
+- ['Inverse fair value gap?', 'A gap that price closed through; its role flips.']
+- ['What inverts a gap?', 'A body close through it, not a wick.']
+- ['Engineered IFVG sequence?', 'Gap left by a move up, sweep of the high, displacement down through the gap.']
+- ['IFVG invalidation?', 'A close back through the inverted gap.']

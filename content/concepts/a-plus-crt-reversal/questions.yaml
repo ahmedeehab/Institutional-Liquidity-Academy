@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does the H1 range candle's low count as meaningful liquidity?
+  options:
+    - [a, It is a higher-timeframe pool taken on the M15 chart]
+    - [b, It is always external, "It is a candle's low."]
+    - [c, It has three touches, 'One candle.']
+    - [d, It is a round number, 'Not necessarily.']
+  answer: a
+  explanation: A higher-timeframe candle's extreme holds that timeframe's stops.
+  level: understand
+- type: single-choice
+  stem: The next H1 candle wicks below the range candle's low and closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The range low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: In the A+ version the target can be past the range candle's high.
+  answer: true
+  explanation: With the daily trend behind it, the external high past the range is the draw.
+  level: understand
+- type: single-choice
+  stem: The H1 closes below the range candle's low. What happens?
+  options:
+    - [a, The model is invalid]
+    - [b, A deeper run, 'A close below is acceptance.']
+    - [c, Buy the close, 'The premise failed.']
+    - [d, Nothing, 'It is the invalidation.']
+  answer: a
+  explanation: A close below the range ends the model.
+  level: evaluate

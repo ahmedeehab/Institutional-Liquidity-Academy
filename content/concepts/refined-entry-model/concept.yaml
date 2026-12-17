@@ -1,0 +1,49 @@
+title: Refined Entry Model
+noun: refined entry
+aliases: [lower-timeframe refinement, top-down entry, HTF POI LTF confirmation]
+domains: [smart-money-concepts, trade-execution, institutional-order-flow]
+summary: >-
+  A higher-timeframe order block is the point of interest. Price runs the last low above it into the block, the lower
+  timeframe shifts inside it, and the entry is the lower-timeframe gap, with a stop far tighter than the block's.
+  Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The H1 block holds the participant's unfilled orders. The run of the last low in front of it collects early buyers'
+    stops, and the lower-timeframe shift inside the block shows those orders are being filled.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Block closed through, 'An H1 body below the block ends the model, whatever the lower timeframe shows.']
+    - [No lower-timeframe shift, 'Without the shift inside the block there is no refined entry.']
+    - [Shift outside the block, 'A shift before price reaches the block is not the block holding.']
+candle: >-
+  On H1, price wicks into the block; on M5, a sweep candle and displacement candles leave a small gap inside it.
+structure: >-
+  H1 leg up from the block, a retracement that runs the last low above the block, an M5 shift inside the block.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the order block that launched the leg and the last low above it.
+    M5: Wait for the shift inside the block; trade its gap.
+model:
+  window: The killzone in which price reaches the H1 block.
+  timeframes: { bias: H4, setup: H1, entry: M5 }
+  entry: confirmation
+  checklist:
+    - Mark the H1 order block that launched the leg.
+    - Wait for the last low above it to be run into the block.
+    - On M5 a shift leaves a gap inside the block.
+    - A limit at the M5 gap's midpoint, the stop below the M5 swing low.
+    - The target is the H1 swing high.
+  stop: Below the M5 shift's low, inside the H1 block.
+  target: The H1 swing high the leg made.
+  rr: [3, 8]
+prerequisites: [decisional-poi, order-block-entry]
+related: [order-block-entry, extreme-poi, decisional-poi, ict-2022-model]
+difficulty: 4
+minutes: 13

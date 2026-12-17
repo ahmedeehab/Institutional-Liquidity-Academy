@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes an order block likely to be a decoy?
+  options:
+    - [a, 'Liquidity resting just behind it, such as equal lows']
+    - [b, A large body, 'Body size does not decide it.']
+    - [c, A tap in London, 'Session alone does not decide it.']
+    - [d, A fair value gap above it, 'Gaps above support the block.']
+  answer: a
+  explanation: A pool behind the block gives price a reason to trade through it.
+  level: understand
+- type: true-false
+  stem: In an order block inducement, the long entry is taken at the tap of the block.
+  answer: false
+  explanation: The block is the decoy; the entry follows the sweep of the pool behind it.
+  level: apply
+- type: single-choice
+  stem: After closing through the block, price wicks below the equal lows and the M15 candle closes back above them. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below the equal lows.']
+    - [c, A reclaim, 'The equal lows were not closed below.']
+    - [d, A grab, 'A grab is minor and shallow; this is the main take.']
+  answer: a
+  explanation: Through the equal lows and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: What does the failed order block usually become on the way back up?
+  options:
+    - [a, A breaker that is retested]
+    - [b, A new order block, 'It failed; it is a breaker now.']
+    - [c, Nothing, 'Failed blocks still matter.']
+    - [d, The stop level, 'The stop is below the sweep.']
+  answer: a
+  explanation: A failed bullish block turned through becomes a breaker that price retests.
+  level: understand

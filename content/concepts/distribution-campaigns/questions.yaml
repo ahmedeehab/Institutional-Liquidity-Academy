@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: How does the rulebook classify a distribution campaign's key event?
+  options:
+    - [a, Hybrid sweep → breakout]
+    - [b, Hybrid breakout → reclaim, 'That is the false breakout.']
+    - [c, A single sweep, 'The break of the range low is part of the sequence.']
+    - [d, A single breakout, 'The sweep of the high comes first.']
+  answer: a
+  explanation: The range high is swept, then the range low is broken and accepted.
+  level: remember
+  classification: hybrid
+- type: true-false
+  stem: The run above the range high in a distribution campaign is the participant's last chance to sell at good prices.
+  answer: true
+  explanation: The buy stops and breakout entries above the high are the final buyers before the markdown.
+  level: understand
+- type: single-choice
+  stem: Which entry is the confirmed one in a distribution campaign?
+  options:
+    - [a, Selling the retest of the broken range low from below]
+    - [b, Selling the first touch of the range high, 'Before the upthrust; no confirmation.']
+    - [c, Buying the upthrust, 'That is the trap.']
+    - [d, Selling equilibrium of the range, 'No event there.']
+  answer: a
+  explanation: The retest of the broken low confirms the breakout leg of the hybrid.
+  level: apply
+- type: single-choice
+  stem: What most often invalidates a distribution read?
+  options:
+    - [a, Acceptance above the range high]
+    - [b, A sweep of the range high, 'That is part of the campaign.']
+    - [c, A quiet range, 'Quiet ranges are typical.']
+    - [d, Divergence with the correlated market, 'That supports the read.']
+  answer: a
+  explanation: Closes above the high with displacement mean the range was re-accumulation.
+  level: evaluate

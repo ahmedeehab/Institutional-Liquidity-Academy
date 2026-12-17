@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes a pullback valid?
+  options:
+    - [a, It takes the low of the candle that made the high]
+    - [b, It retraces at least 50%, 'Depth does not validate; taking liquidity does.']
+    - [c, It lasts three candles, 'Duration does not validate.']
+    - [d, It forms equal lows, 'Equal lows are a pool, not the test.']
+  answer: a
+  explanation: Taking that candle's liquidity is what confirms the high as a swing.
+  level: remember
+- type: true-false
+  stem: A close above a high that no pullback has confirmed is a break of structure.
+  answer: false
+  explanation: Without a valid pullback the high is unconfirmed, and a close above it is internal extension.
+  level: understand
+- type: single-choice
+  stem: The pullback trades 0.2 ATR below the prior candle low and closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A hybrid, 'There is a single resolution.']
+  answer: a
+  explanation: A run below the low that closes back above is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: Three inside bars form under a new high without trading below the push candle. What do you conclude?
+  options:
+    - [a, The high is not yet confirmed]
+    - [b, The high is confirmed by time, 'Time does not confirm a swing.']
+    - [c, The trend has reversed, 'Nothing was broken.']
+    - [d, The pullback is valid, 'No liquidity was taken.']
+  answer: a
+  explanation: Until the pullback takes the candle low, the high remains an unconfirmed extension.
+  level: evaluate

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In a harvest, where should you look for the reversal?
+  options:
+    - [a, After the deepest pool of the stack is swept]
+    - [b, At the first pool, 'That is the usual mistake: the run continues.']
+    - [c, Halfway through the stack, 'No pool there.']
+    - [d, Before the run starts, 'Too early.']
+  answer: a
+  explanation: The reversal comes once the last, largest pool has filled the position.
+  level: apply
+- type: true-false
+  stem: Pools within about 2 ATR of each other on the same side are often run as one.
+  answer: true
+  explanation: That is a stack; the run harvests it in one move.
+  level: understand
+- type: single-choice
+  stem: Which condition is worst for harvesting?
+  options:
+    - [a, Low volatility]
+    - [b, High volatility, 'The home condition.']
+    - [c, News, 'Releases harvest whole stacks.']
+    - [d, Session opens, 'Opens often harvest overnight stacks.']
+  answer: a
+  explanation: Runs stop at the first pool when volatility is low.
+  level: evaluate
+- type: single-choice
+  stem: Classify the final take of a harvest that wicks below the deepest low, closes back above and displaces up.
+  options:
+    - [a, Sweep]
+    - [b, Grab, 'The deepest pool is external and price reverses.']
+    - [c, Breakout, 'Nothing accepted.']
+    - [d, Reclaim, 'No close below.']
+  answer: a
+  explanation: The last pool is swept and price reverses.
+  level: apply
+  classification: sweep

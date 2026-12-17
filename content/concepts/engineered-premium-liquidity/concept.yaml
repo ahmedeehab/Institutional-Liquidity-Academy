@@ -1,0 +1,39 @@
+title: Engineered Premium Liquidity
+noun: premium pool
+aliases: [liquidity in premium, premium buy-side]
+domains: [engineered-liquidity, smart-money-concepts, market-structure]
+summary: >-
+  Buy-side pools that sit in the upper half of the dealing range, above equilibrium. Selling a sweep there sells at an
+  expensive price; the same sweep in discount would be fighting the location.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    Sellers prefer to sell expensive. A buy-side pool in premium lets a seller fill against stops at a price that is
+    already high in the range, so the reward to the opposite side of the range is largest.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Range redrawn higher,
+        "A close above the dealing range high resets the range; yesterday's premium is today's discount.",
+      ]
+    - [Premium of the wrong timeframe, 'A pool in M15 premium can sit in H4 discount; the higher range wins.']
+    - [Sweep without a shift, 'Location alone is not confirmation; without displacement the sell has no proof.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Draw the daily dealing range and its equilibrium; only pools above it count as premium for swing trades.
+    H1: >-
+      Find the buy-side pools in that premium half and wait for one to be swept in a killzone.
+relationships:
+  conflict: >-
+    A pool can be in premium on H1 but in discount on D1. When the ranges disagree, the higher timeframe's location
+    decides; a premium sell inside daily discount is a short-term trade only.
+prerequisites: [engineered-buy-side-liquidity]
+related: [engineered-discount-liquidity, engineered-equal-highs, liquidity-distribution, distribution-campaigns]
+difficulty: 3
+minutes: 12

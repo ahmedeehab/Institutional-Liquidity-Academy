@@ -1,0 +1,10 @@
+title: A rising wedge's throw-over sweeps the upper line
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: wedge, pattern: wedge, side: buy-side, bars: 48, label: the wedge }
+  - take: { id: throw, target: wedge.upper, resolution: sweep, label: the throw-over }
+  - displace: { id: shift, direction: down, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

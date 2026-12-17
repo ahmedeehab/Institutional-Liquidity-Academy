@@ -1,0 +1,49 @@
+title: Venom Model
+noun: Venom model
+aliases: [ICT Venom, Venom box, '08:00 to 09:30 range model']
+domains: [ict-concepts, trade-execution, session-behavior]
+summary: 'An index-futures model for the New York open: mark the 08:00 to 09:30 range, wait for the 09:30 open to run one side of it, then enter the reversal in the gap it leaves, targeting the other side of the range. Classified as a sweep.'
+rulebookRefs: [classification.sweep, detection.range, detection.fvg]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: The pre-open range collects stops on both sides. The cash open brings volume, and the algorithm uses it to run one side of the range against the day's direction, the wrong-way move, before delivering to the other side.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3.5]
+  failures:
+    - [Run accepted, 'If bodies hold beyond the range side after the open, the run was the move.']
+    - [No gap, 'Without a gap in the reversal, there is no defined entry.']
+    - [Range too wide, A range wider than the typical morning move leaves no room to the target.]
+candle: The 09:30 candles push beyond one side of the range with a wick; the reversal leaves a gap back inside.
+structure: A false break of the opening range; a shift back inside points at the opposite side.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the 08:00 to 09:30 high and low and the draw beyond them.
+    M5: After 09:30, wait for one side to be run and price to shift back inside.
+    M1: Enter at the gap's edge; the stop goes beyond the run.
+model:
+  window: 'The New York cash open: the 08:00 to 09:30 range, traded from 09:30 to about 11:00 (the same idea applies to the 01:30 to 03:00 London range).'
+  timeframes:
+    bias: M15
+    setup: M5
+    entry: M1
+  entry: limit
+  checklist:
+    - Mark the high and low of the 08:00 to 09:30 range.
+    - After 09:30, one side of the range is run against the draw.
+    - Price shifts back inside the range with displacement and leaves a gap.
+    - A limit at the gap's edge; the stop beyond the run.
+    - The target is the opposite side of the range.
+  stop: Beyond the extreme of the run after the open.
+  target: The opposite side of the 08:00 to 09:30 range, then the next pool.
+  rr: [2, 4]
+prerequisites: [engineered-range-liquidity, new-york-session]
+related: [ny-open-model, silver-bullet, judas-swing, balanced-price-range]
+difficulty: 3
+minutes: 14

@@ -1,0 +1,40 @@
+title: Liquidity Voids
+noun: void
+aliases: [price void, thin zone]
+domains: [institutional-order-flow, institutional-delivery-models, pattern-recognition]
+summary: >-
+  Three or more one-directional candles with almost no overlap leave a void: prices where almost nothing traded. Voids
+  form when a level breaks violently and are usually revisited, often filled deeper than a simple gap.
+rulebookRefs: [detection.liquidityVoid, classification.breakout]
+classification:
+  primary: breakout
+  intent: rebalance
+  intentNote: >-
+    A violent break leaves no two-sided trade behind it. Price later revisits the void to build that trade, filling it
+    deeply before the move resumes or reverses.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.8, 2.0], resolution: [1, 3], expansion: [3, 6] }
+  failures:
+    - [Never revisited, 'In a strong expansion the void can stay open for days; waiting for the fill misses the move.']
+    - [Filled and closed through, 'A close through the whole void means the break has reversed.']
+    - [Void too small, 'Fewer than three candles or more than about 15 percent overlap is a gap, not a void.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Voids are clearest on H1: three or more large candles in one direction with almost no overlap.
+    M15: >-
+      Read the return: how deep into the void price trades and whether it closes back out in the break's direction.
+relationships:
+  confluence: >-
+    A void whose midpoint lines up with the broken level is the strongest revisit target.
+prerequisites: [liquidity-breakouts, delivery-imbalances]
+related: [delivery-imbalances, engineered-fair-value-gaps, liquidity-breakouts, liquidity-cascades]
+difficulty: 3
+minutes: 12
+candle: >-
+  Three or more large one-directional candles with almost no overlap between them; on the return, candles trade back
+  into the void with small bodies.
+structure: >-
+  The void is the leg of a violent structure break; price revisits it, often deeply, before the move resumes.

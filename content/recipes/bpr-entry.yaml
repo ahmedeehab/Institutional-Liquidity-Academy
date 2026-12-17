@@ -1,0 +1,16 @@
+title: A breakdown and its reclaim leave a balanced price range, entered on the return
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, label: the low }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: reclaim,
+        session: ny-am+15,
+        imbalance: true,
+        label: the breakdown and reclaim,
+      }
+  - retrace: { id: entry, into: bpr, depth: 0.55, entry: ce, label: the balanced price range entry }
+  - deliver: { id: target, target: swing-high }

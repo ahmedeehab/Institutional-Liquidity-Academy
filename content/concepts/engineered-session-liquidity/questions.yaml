@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: When is the Asian range in the house session profile?
+  options:
+    - [a, 20:00 to 00:00 New York time]
+    - [b, 02:00 to 05:00 New York time, 'That is the London killzone.']
+    - [c, 07:00 to 10:00 New York time, 'That is the New York AM killzone.']
+    - [d, 00:00 to 08:00 London time, 'The academy uses New York time throughout.']
+  answer: a
+  explanation: The house session profile defines the Asian range as 20:00 to 00:00 New York time.
+  level: remember
+- type: true-false
+  stem: The first side of the Asian range taken in London is usually the direction of the day.
+  answer: false
+  explanation: The first run is usually the Judas swing, against the day's eventual direction.
+  level: understand
+- type: single-choice
+  stem: London runs the Asian low, closes back inside and displaces up. What is the first target?
+  options:
+    - [a, The Asian high]
+    - [b, The run's low, 'That is the stop.']
+    - [c, The midnight open, 'A reference, but not the pool target.']
+    - [d, The previous week's low, 'That is in the wrong direction.']
+  answer: a
+  explanation: The opposite Asian extreme holds the other session pool and is the natural first target.
+  level: apply
+- type: single-choice
+  stem: Which correlation signal fits session liquidity best?
+  options:
+    - [a, One market takes its Asian high while its twin fails to]
+    - [b, Both markets take their Asian highs together, 'Agreement is not divergence.']
+    - [c, One market gaps at the open, 'Gaps are a separate issue.']
+    - [d, Both markets range all day, 'No signal.']
+  answer: a
+  explanation: That is SMT divergence at the session pool, one of the strongest session setups.
+  level: analyze

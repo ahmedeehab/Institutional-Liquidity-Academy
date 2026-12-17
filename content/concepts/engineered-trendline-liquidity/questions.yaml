@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: How many touches does the rulebook need before a trendline counts as a pool?
+  options:
+    - [a, Three touches within 0.15 ATR]
+    - [b, Two touches, 'Two points draw any line; they do not show traders relying on it.']
+    - [c, Five touches, 'More helps, but three is the threshold.']
+    - [d, Any number on a daily chart, 'The threshold is the same on every timeframe.']
+  answer: a
+  explanation: Rulebook `detection.trendline` uses at least three touches within 0.15 ATR.
+  level: remember
+- type: true-false
+  stem: A wick through a rising trendline that closes back above it often precedes the next leg up.
+  answer: true
+  explanation: The run takes the stops below the line; with no close below, the uptrend is intact.
+  level: understand
+  classification: sweep
+- type: single-choice
+  stem: What makes a trendline run most reliable?
+  options:
+    - [a, The run ends at a horizontal pool or a discount PD array]
+    - [b, The line is very steep, 'Steep lines are run less often.']
+    - [c, The line has exactly two touches, 'That is not yet a pool.']
+    - [d, The run happens in a liquidity crisis, 'Gaps break the pattern.']
+  answer: a
+  explanation: Confluence with a horizontal pool or array gives the run a second reason to reverse there.
+  level: analyze
+- type: single-choice
+  stem: Where is the stop after buying a run below a rising trendline?
+  options:
+    - [a, Below the low of the run]
+    - [b, Just below the trendline, 'That is where the stops were just taken.']
+    - [c, Below the first touch of the line, 'Too far and unrelated to the event.']
+    - [d, At the last high, 'That is the target.']
+  answer: a
+  explanation: The run's extreme is the invalidation; a close beyond it means the line was broken.
+  level: apply

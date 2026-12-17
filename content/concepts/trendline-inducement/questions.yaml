@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does a trendline become a liquidity pool?
+  options:
+    - [a, Each touch adds buyers with stops just under the line]
+    - [b, Trendlines attract limit sells, 'The stops sit under the line.']
+    - [c, It is a round number, 'It is sloped, not a round number.']
+    - [d, It marks the session open, 'It is unrelated to sessions.']
+  answer: a
+  explanation: Predictable entries make predictable stops.
+  level: understand
+- type: true-false
+  stem: A run below the trendline that closes back above it continues the uptrend.
+  answer: true
+  explanation: That is the sweep; only acceptance below the line or the protected low ends the trend.
+  level: understand
+- type: single-choice
+  stem: The fourth approach wicks 0.5 ATR under the line and the M15 candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A grab, '0.5 ATR is deeper than a grab.']
+    - [d, A reclaim, 'Nothing closed below first.']
+  answer: a
+  explanation: Through the line and closed back above it is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: Where is the real invalidation of a trendline inducement long?
+  options:
+    - [a, A close below the protected swing low under the line]
+    - [b, Any wick below the line, 'That is the run.']
+    - [c, The third touch, 'That builds the bait.']
+    - [d, A close above the last high, 'That is the target.']
+  answer: a
+  explanation: The line is bait; the protected low defines the trend.
+  level: evaluate

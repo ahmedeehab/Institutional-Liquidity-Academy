@@ -1,0 +1,39 @@
+title: Compression Inducement
+noun: compression
+aliases: [CP, compression into POI, wedge into the zone]
+domains: [engineered-liquidity, pattern-recognition, market-manipulation]
+summary: >-
+  Price grinds into the point of interest in shrinking, overlapping swings. Each swing leaves stops on both sides and
+  looks like weakness. The last low is run into the zone, then price reverses through the compression highs. Classified
+  as a sweep.
+rulebookRefs: [classification.sweep, detection.trendline, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    A slow, overlapping move into a zone convinces traders the zone is failing; sellers press and buyers wait. The
+    participant accumulates quietly inside the compression, then runs its lower edge into the zone for the last fills
+    and lets the compression highs, full of sellers' stops, fuel the reversal.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.2, 1.2], resolution: [1, 3], expansion: [1.8, 3.5] }
+  failures:
+    - [Displacement down out of the compression, 'A large close below the lower line with a gap is a breakdown.']
+    - [The zone breaks, 'Closes below the zone after the run end the setup.']
+    - [No overlap, 'Swings that do not overlap are a trend leg, not compression.']
+candle: >-
+  Small, overlapping candles with wicks on both sides; the run candle has the longest lower wick of the move and closes
+  back inside the compression.
+structure: >-
+  Lower highs and lower lows that shrink and overlap: a falling wedge inside the pullback. The reversal breaks the last
+  lower high and runs the compression highs.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 zone the compression is heading into.
+    M15: Draw the M15 compression lines; prepare when the lower line meets the zone.
+prerequisites: [wedges, inducement-idm]
+related: [wedges, inducement-ladder, trendline-inducement, engineered-consolidation-liquidity]
+difficulty: 4
+minutes: 13

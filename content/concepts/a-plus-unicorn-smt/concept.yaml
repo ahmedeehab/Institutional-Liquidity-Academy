@@ -1,0 +1,54 @@
+title: A+ Unicorn with SMT
+noun: A+ unicorn with SMT
+aliases: [unicorn SMT, breaker gap overlap with SMT, A+ unicorn]
+domains: [ict-concepts, smart-money-concepts, trade-execution]
+summary: >-
+  The unicorn with every A+ gate: the external high is swept in one market only in the New York AM killzone, the break
+  makes a breaker, and the overlap of the breaker and the gap is sold deep with the daily trend. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.fvg, detection.smt]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    The sweep fills the participant's selling against buy stops; the twin's refusal shows it. Buyers of the last leg
+    are trapped above the breaker, and the gap marks the imbalance of the break: their overlap is where the rest is sold.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [No overlap, 'Without a gap over the breaker the confluence gate is missed.']
+    - [No divergence, "Without SMT the model's own gate is missed."]
+    - [Body above the overlap, 'A close above the overlap ends the setup.']
+candle: >-
+  A sweep wick above the high in one market only, a displacement candle that breaks the low, and a return that stalls
+  in the overlap.
+structure: >-
+  A higher high in one market, a lower high in the twin, a break of the last low, a retest of the breaker from below.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be falling.
+    M15: Mark the breaker and the gap; the overlap is the zone.
+    M5: Compare both markets at the sweep; sell deep in the overlap.
+model:
+  window: The New York AM killzone, 07:00 to 10:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - Daily closes have fallen over the last ten days.
+    - The external high is swept in one market while the twin holds.
+    - A break of the last low turns the last up-leg into a breaker.
+    - The displacement's gap overlaps the breaker; rest the limit deep in the overlap.
+    - The target is the external low, at least 2 R away.
+  stop: Above the sweep's high.
+  target: The external low.
+  rr: [2, 5]
+grading:
+  upgrades: unicorn-model
+  requires: [smt, confluence]
+  windows: []
+prerequisites: [unicorn-model, smt-reversal-model]
+related: [unicorn-model, a-plus-smt-reversal, engineered-breakers, a-plus-ifvg-reversal]
+difficulty: 5
+minutes: 14

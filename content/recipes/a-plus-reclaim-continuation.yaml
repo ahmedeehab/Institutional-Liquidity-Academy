@@ -1,0 +1,29 @@
+title: In a rising market equal lows are broken and reclaimed in the New York AM killzone, and the balanced price range is bought
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      {
+        id: pullback,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 30,
+        label: the pullback into discount,
+      }
+  - build:
+      { id: low, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 24, label: the equal lows }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: reclaim,
+        session: ny-am+15,
+        imbalance: true,
+        label: the breakdown and reclaim,
+      }
+  - displace: { id: shift, direction: up, strength: 2.2, break: internal }
+  - retrace: { id: entry, into: bpr, depth: 0.85, entry: deep, label: the balanced price range entry }
+  - deliver: { id: target, target: swing-high }

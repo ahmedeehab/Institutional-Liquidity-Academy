@@ -1,0 +1,10 @@
+title: A limit at the consequent encroachment of the displacement's gap
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 30, label: the equal lows }
+  - take: { id: take, target: pool, resolution: sweep, session: london+30, penetration: [0.2, 0.5], label: the sweep }
+  - displace: { id: shift, direction: up, strength: 2.6, candles: 3, label: the displacement }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce, label: the limit at consequent encroachment }
+  - deliver: { id: target, target: swing-high }

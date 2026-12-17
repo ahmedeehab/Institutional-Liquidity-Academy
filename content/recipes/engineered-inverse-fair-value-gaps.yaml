@@ -1,0 +1,10 @@
+title: Bullish gap inverted after a sweep of the high
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: base, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 24, label: the base }
+  - displace: { id: leg, direction: up, strength: 1.6, candles: 3, break: none, label: the bullish gap }
+  - take: { id: take, target: swing-high, resolution: sweep, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: down, strength: 3.4, candles: 3, label: the inversion }
+  - retrace: { id: entry, into: ifvg, depth: 0.5, label: the inverse gap }
+  - deliver: { id: target, target: swing-low }

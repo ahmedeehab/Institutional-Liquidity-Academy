@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In a bullish two-sided inducement, which side is taken first?
+  options:
+    - [a, 'The range high, with a false break']
+    - [b, The range low, 'That is taken last, by the sweep.']
+    - [c, The midpoint, 'It is a reference, not a pool.']
+    - [d, Both at once, 'They are separate events.']
+  answer: a
+  explanation: Breakout buyers are trapped first; the low is swept last.
+  level: understand
+- type: single-choice
+  stem: Which take sets the class of the setup?
+  options:
+    - [a, The sweep of the range low]
+    - [b, The false break of the high, 'That is the first take, not the main one.']
+    - [c, The delivery to the high, 'That is the target.']
+    - [d, The midpoint retest, 'That is management.']
+  answer: a
+  explanation: The main take is the last one before the displacement.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A false break above a range high always means price will fall to the range low and keep going.
+  answer: false
+  explanation: It can be the first half of a two-sided inducement that ends with a rally.
+  level: evaluate
+- type: single-choice
+  stem: Where do trapped breakout buyers usually exit?
+  options:
+    - [a, 'Near the range high, at break even']
+    - [b, At the range low, 'They are stopped below the false break or hold.']
+    - [c, At the midpoint, 'Not their break-even level.']
+    - [d, They never exit, 'Trapped traders exit at break even.']
+  answer: a
+  explanation: Their exits slow price near the range high on the way up.
+  level: analyze

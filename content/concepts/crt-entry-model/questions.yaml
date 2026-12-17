@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the target of the CRT entry model?
+  options:
+    - [a, "The range candle's opposite end"]
+    - [b, 'A new daily high', 'Beyond the model.']
+    - [c, "The run's low", 'That is the stop.']
+    - [d, 'The range midpoint only', 'That is a partial target.']
+  answer: a
+  explanation: The range is delivered to its other end.
+  level: remember
+- type: single-choice
+  stem: The next H1 candle wicks below the range candle's low and closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The range low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The CRT model enters on the lower timeframe after a shift confirms the run.
+  answer: true
+  explanation: The M15 shift is the confirmation; the gap is the entry.
+  level: understand
+- type: single-choice
+  stem: The H1 closes below the range candle's low. What happens?
+  options:
+    - [a, The model is invalid]
+    - [b, A deeper run, 'A close below is acceptance.']
+    - [c, Buy the close, 'The premise failed.']
+    - [d, Nothing, 'It is the invalidation.']
+  answer: a
+  explanation: A close below the range ends the model.
+  level: evaluate

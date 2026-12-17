@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is a propulsion block?
+  options:
+    - [a, The candle that traded into an order block and propelled price out of it]
+    - [b, Any candle inside an order block, 'It must be followed by a leg out.']
+    - [c, The order block itself, 'It is a candle inside the order block.']
+    - [d, The last candle of a leg, 'That is not the definition.']
+  answer: a
+  explanation: The tapping candle that started the next leg is the propulsion block.
+  level: remember
+- type: single-choice
+  stem: Which level of a propulsion block should hold on the next return?
+  options:
+    - [a, Its midpoint]
+    - [b, "The order block's far edge", 'That is the last line, not the propulsion block.']
+    - [c, Its extreme only, 'The midpoint should hold on a closing basis.']
+    - [d, None, 'The midpoint is the reference.']
+  answer: a
+  explanation: A body close beyond the midpoint shows the block is not being defended.
+  level: understand
+- type: true-false
+  stem: When a propulsion block fails, the order block it formed in is the last line.
+  answer: true
+  explanation: The propulsion block refines the order block; the order block stays behind it.
+  level: understand
+- type: single-choice
+  stem: Inside a bullish propulsion block, price runs a short-term low by 0.1 ATR and closes back above it. How is it classified?
+  options:
+    - [a, A grab]
+    - [b, A sweep, 'The low is internal and the leg continues.']
+    - [c, A breakout, 'There was no close below.']
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: Shallow, internal and continuing is the grab profile.
+  level: apply
+  classification: grab

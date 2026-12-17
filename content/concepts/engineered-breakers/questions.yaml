@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What separates a breaker from a mitigation block?
+  options:
+    - [a, A breaker comes after a liquidity sweep; a mitigation block does not]
+    - [b, Breakers are larger, 'Size is not the criterion.']
+    - [c, Mitigation blocks only form on H4, 'Any timeframe.']
+    - [d, There is no difference, 'The sweep makes the difference.']
+  answer: a
+  explanation: The sweep before the structure break traps more traders and makes the breaker stronger.
+  level: remember
+- type: true-false
+  stem: A bearish breaker is the bullish order block that failed after a sweep of the high.
+  answer: true
+  explanation: Its buyers are trapped once displacement breaks the swing below it.
+  level: understand
+- type: single-choice
+  stem: Where is the best entry zone for a breaker trade?
+  options:
+    - [a, Where the breaker overlaps the displacement's fair value gap]
+    - [b, Above the sweep's high, 'That is the stop side.']
+    - [c, At the broken swing low only, 'The zone, not a single price, is the reference.']
+    - [d, At the next sell-side pool, 'That is the target.']
+  answer: a
+  explanation: The overlap gives two reasons for the rejection.
+  level: apply
+- type: single-choice
+  stem: Classify the liquidity event that precedes a breaker.
+  options:
+    - [a, Sweep]
+    - [b, Breakout, 'Then the order block would not fail.']
+    - [c, Grab, 'The take reverses the move.']
+    - [d, Reclaim, 'No close beyond the high.']
+  answer: a
+  explanation: The high is swept; the displacement that follows breaks the swing.
+  level: apply
+  classification: sweep

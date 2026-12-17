@@ -1,0 +1,32 @@
+title: London Session
+noun: London session
+aliases: [London open, London killzone, European session]
+domains: [session-behavior, ict-concepts, institutional-delivery-models]
+summary: "The London session, with its killzone from 02:00 to 05:00 New York time. London often makes the high or low of the day: it runs the Asian range or the previous day's extreme, then sets the day's direction. Classified as a sweep."
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: Volume arrives with London. The positioned participant uses it to run the nearest pool against the intended direction, filling size there; the day's high or low is often printed in the first hours of London.
+  probability: high
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [London trends from the start, 'Without a run first, London may be continuing, not reversing.']
+    - [The run is accepted, "If bodies hold beyond the pool, the day's direction is the run's direction."]
+    - [No draw, A London run with no pool to deliver to rarely trends.]
+candle: A run beyond the Asian or previous-day extreme with a wick, then large bodies the other way.
+structure: Often prints the day's high or low; the shift after the run sets the day's structure.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the Asian range and the previous day's high and low.
+    M15: In the killzone, wait for a pool to be run and price to shift.
+prerequisites: [asian-session, killzones]
+related: [london-open-model, judas-swing, new-york-session, london-close-reversal]
+difficulty: 2
+minutes: 12

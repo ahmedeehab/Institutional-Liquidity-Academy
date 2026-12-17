@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What defines an outside bar?
+  options:
+    - [a, 'It trades beyond both extremes of the previous candle and closes beyond one']
+    - [b, Its body is larger than the previous body, 'That is part of an engulfing pair.']
+    - [c, It gaps away from the previous close, 'A gap is a different event.']
+    - [d, It closes at its open, 'That is a doji.']
+  answer: a
+  explanation: Both extremes taken, one closed beyond, is the outside bar.
+  level: remember
+- type: single-choice
+  stem: An outside bar runs the previous low and closes above the previous high. How does the house system classify it?
+  options:
+    - [a, Hybrid sweep → breakout]
+    - [b, A sweep, 'The far side was broken with a close.']
+    - [c, A breakout, 'The near side was swept first.']
+    - [d, A reclaim, 'Nothing closed beyond the low.']
+  answer: a
+  explanation: The near side is swept and the far side broken with a close, in that order.
+  level: apply
+  classification: hybrid
+- type: true-false
+  stem: The direction of an outside bar is set by the side it runs first.
+  answer: false
+  explanation: The first run is the sweep; the close sets the direction.
+  level: understand
+- type: single-choice
+  stem: Where does the stop go for a bullish outside bar?
+  options:
+    - [a, 'Below its low, the swept side']
+    - [b, "Below the previous candle's high", 'Too tight; that is the retest level.']
+    - [c, At its open, 'That is inside the bar.']
+    - [d, Above its high, 'Wrong side for a long.']
+  answer: a
+  explanation: The swept extreme is the invalidation of the bar.
+  level: apply

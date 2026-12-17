@@ -1,0 +1,36 @@
+title: Liquidity Distribution
+noun: distributed pool
+aliases: [buy-side build-up, offer distribution]
+domains: [liquidity-engineering, institutional-order-flow, market-structure]
+summary: >-
+  Buy-side orders pile up above a level the longer price fails under it: every test adds stops above. The pool grows
+  with time and touches until a seller sweeps it to distribute a position at a premium.
+rulebookRefs: [liquidityScore, classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    A seller who needs size benefits from waiting while the pool above a level grows. The more often the level caps
+    price, the more stops sit above it, and the larger the position the eventual sweep can sell into.
+  probability: moderate
+  reliability: high
+  volatility: { regime: low, penetration: [0.1, 0.6], resolution: [1, 4], expansion: [2, 4] }
+  failures:
+    - [Taken before it matures, 'A sweep after one or two tests sells little; the decline is small.']
+    - [Accepted above, 'Closes above the matured level with displacement mean the orders fuelled a breakout.']
+    - [Level in discount, 'Buy-side building in the lower half of the range is more often a target than a top.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Note how long the level has capped price on the daily chart; age adds to the pool.
+    H1: >-
+      Count every test and how close each came; touches and equality carry the most weight.
+relationships:
+  stacking: >-
+    A level that has capped H1 for days at the same price as a daily high holds two pools; its sweep is deep and the
+    decline large.
+prerequisites: [engineered-buy-side-liquidity]
+related: [distribution-campaigns, liquidity-accumulation, engineered-equal-highs, engineered-premium-liquidity]
+difficulty: 3
+minutes: 14

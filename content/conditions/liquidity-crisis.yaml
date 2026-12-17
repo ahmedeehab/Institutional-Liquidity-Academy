@@ -1,0 +1,21 @@
+id: liquidity-crisis
+title: Liquidity crisis
+summary: Extreme volatility with gaps, widened spreads and several external pools swept in a row; levels fail faster than they can be traded.
+description: |
+  A liquidity crisis is the tail of the distribution: ATR above its 98th percentile, gaps between bars, spreads several times normal and pools swept one after another without a meaningful reaction. Resting liquidity is withdrawn, so price moves through levels instead of reacting at them.
+
+  Engineered-liquidity concepts still apply, but the timeline compresses and the reliability of every reaction falls. Cascades — three or more stacked pools taken in sequence with rising speed — are the signature. Stops are filled at gaps, not at their price.
+teachingNotes: |
+  - Reliability is low for every reversal concept; respect the cascade until a higher-timeframe pool is taken and displacement reverses.
+  - Stops can be filled far beyond their level when price gaps; position size must assume slippage.
+  - In the simulator this condition widens spreads and inserts gaps so you can feel the execution risk.
+overlay:
+  condition: liquidity-crisis
+  regimeWeights: { crisis: 1 }
+  volatility: { multiplier: 2.3, clustering: 0.9, atrPercentile: [98, 100] }
+  trendEfficiency: [0.45, 0.8]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 4
+  spreadMultiplier: 4

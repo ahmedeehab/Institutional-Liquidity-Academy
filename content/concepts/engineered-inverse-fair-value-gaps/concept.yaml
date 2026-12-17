@@ -1,0 +1,42 @@
+title: Engineered Inverse Fair Value Gaps
+noun: inverse fair value gap
+aliases: [IFVG, inverted gap]
+domains: [smart-money-concepts, ict-concepts, market-structure]
+summary: >-
+  A fair value gap that price closes through flips its role: a failed bullish gap becomes resistance. It forms when a
+  sweep of the high that the gap's move reached is followed by displacement back through the gap.
+rulebookRefs: [detection.fvg, classification.sweep]
+classification:
+  primary: sweep
+  intent: defend
+  intentNote: >-
+    The traders who bought the bullish gap are trapped once price closes through it. On the return, their exits and the
+    participant who swept the high defend the inverted gap as resistance.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [No close through, 'A wick through the gap without a body close is a deep fill, not an inversion.']
+    - [Retest closes back through, 'A close back through the inverted gap means it failed twice; stand aside.']
+    - [Inversion against the draw, 'An inversion against a strong higher-timeframe draw is often temporary.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the original gap, the high its move reached, and the displacement that closes back through it.
+    M15: >-
+      Read the inversion close and the retest of the gap from the other side.
+relationships:
+  chaining: >-
+    The H1 sweep of the high produces the M15 displacement through the bullish gap; the M15 retest of the inverted gap
+    is the entry.
+prerequisites: [engineered-fair-value-gaps]
+related: [engineered-fair-value-gaps, engineered-breakers, liquidity-conversion, liquidity-sweeps]
+difficulty: 4
+minutes: 14
+candle: >-
+  A candle body closes through a bullish gap from above; on the retest from below, candles wick into the inverted gap
+  and close back under it.
+structure: >-
+  The close through the gap breaks the leg that made it, after a sweep of that leg's high; the inverted gap becomes
+  the level of the first lower high.

@@ -1,0 +1,21 @@
+title: An internal low is run, and the delivery goes to the external high of the range
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: high,
+        pattern: swing-high,
+        side: buy-side,
+        tier: external,
+        touches: 1,
+        bars: 40,
+        label: the external range high,
+      }
+  - build:
+      { id: low, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 20, label: the internal low }
+  - take:
+      { id: take, target: low, resolution: sweep, session: ny-am+30, penetration: [0.2, 0.6], label: the internal run }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: high, bars: 30, label: the external range liquidity }

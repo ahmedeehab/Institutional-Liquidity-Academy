@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which pool does the New York open model run?
+  options:
+    - [a, "London's session extreme against the day's draw"]
+    - [b, 'The Asian range', 'That is the London model.']
+    - [c, 'The weekly open', 'A reference, not the pool.']
+    - [d, "The prior day's close", 'Not a pool.']
+  answer: a
+  explanation: London's extremes are New York's pools.
+  level: remember
+- type: single-choice
+  stem: At 08:31 the London low is wicked and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The London low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The model enters on the 08:30 spike itself.
+  answer: false
+  explanation: It enters in the gap of the shift after the spike closes.
+  level: understand
+- type: single-choice
+  stem: London's low breaks and closes below into 10:00. What do you conclude?
+  options:
+    - [a, 'Acceptance; it may be a trend day']
+    - [b, 'A deeper sweep', 'Held closes are acceptance.']
+    - [c, 'Buy the retest', 'The retest failed.']
+    - [d, 'Nothing changed', 'The model is invalid.']
+  answer: a
+  explanation: Acceptance below London ends the model.
+  level: evaluate

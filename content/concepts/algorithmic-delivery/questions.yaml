@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is the sequence of the algorithmic delivery model?
+  options:
+    - [a, 'Killzone sweep, displacement, retrace to the 62 to 79 percent zone, delivery']
+    - [b, 'Breakout, reclaim, sweep, grab', 'That mixes unrelated classes.']
+    - [c, 'Delivery first, then the sweep', 'The sweep comes first.']
+    - [d, 'Any order, as long as it is in London', 'The order matters.']
+  answer: a
+  explanation: The model's sequence is sweep, displacement, optimal trade entry retrace and delivery.
+  level: remember
+- type: true-false
+  stem: IPDA is a proven mechanism that controls price.
+  answer: false
+  explanation: It is a teaching model; the academy treats it as a hypothesis to test in your journal.
+  level: evaluate
+- type: single-choice
+  stem: Which filter carries most of the model's edge?
+  options:
+    - [a, Time: the sweep inside a killzone]
+    - [b, The colour of the candles, 'Not a filter.']
+    - [c, The instrument's price level, 'Not part of the model.']
+    - [d, The day of the month, 'The look-backs are ranges, not dates.']
+  answer: a
+  explanation: Killzones are where the model expects orders to be worked.
+  level: understand
+- type: single-choice
+  stem: Where is the entry in the model?
+  options:
+    - [a, In the optimal trade entry zone of the displacement leg]
+    - [b, On the sweep wick, 'Before confirmation.']
+    - [c, At the target pool, 'That is the exit.']
+    - [d, At the session open price, 'A reference, not the entry.']
+  answer: a
+  explanation: The retrace to 62 to 79 percent of the displacement leg defines the entry.
+  level: apply

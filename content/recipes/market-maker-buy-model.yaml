@@ -1,0 +1,11 @@
+title: A sell program from the original consolidation, the reversal, and the buy program back to it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: oc, pattern: consolidation, side: buy-side, touches: 2, bars: 32, label: the original consolidation }
+  - displace: { id: sell, direction: down, strength: 2.2, break: internal, label: the sell program }
+  - induce: { id: steps, count: 2, side: sell-side, label: the lows of the sell program }
+  - take: { id: take, target: fresh-low, resolution: sweep, session: ny-am+30, label: the smart money reversal }
+  - displace: { id: buy, direction: up, strength: 2.8, break: internal, label: the buy program }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: oc.high, label: the original consolidation }

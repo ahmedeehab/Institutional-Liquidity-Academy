@@ -1,0 +1,21 @@
+id: bear
+title: Bear market
+summary: Higher-timeframe structure prints lower highs and lower lows below a falling mean; buy-side liquidity is engineered to sell into.
+description: |
+  A bear market shows lower highs and lower lows on the daily and 4H, with price below a falling 50-bar mean. Rallies are retracements into premium arrays, and the external sell-side liquidity below the last low is the draw on liquidity.
+
+  Distribution needs buyers. Equal highs, trendline highs and session highs are engineered during retracements so that resting buy stops and breakout buy orders can absorb institutional selling. Declines are faster than rallies: displacement legs are longer, and volatility rises as price falls.
+teachingNotes: |
+  - In a bear market, buy-side pools inside the dealing range are fuel, not targets.
+  - Sweeps of highs into premium order blocks and fair value gaps are the with-trend setup; sweeps of lows usually lead only to short-covering rallies.
+  - Watch for higher volatility and wider penetrations on down moves; size stops accordingly.
+overlay:
+  condition: bear
+  regimeWeights: { trend-down: 1 }
+  volatility: { multiplier: 1.05, clustering: 0.55, atrPercentile: [35, 75] }
+  trendEfficiency: [0.35, 0.6]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What does a repricing do?
+  options:
+    - [a, Moves fast through an earlier leg's inefficiency toward fair value]
+    - [b, Breaks the external structure, That is a break of structure.]
+    - [c, Builds a range, 'Repricing is a move, not a range.']
+    - [d, Creates new gaps only, It fills earlier gaps.]
+  answer: a
+  explanation: Repricing rebalances inefficiency.
+  level: remember
+- type: single-choice
+  stem: What usually comes before a repricing?
+  options:
+    - [a, A run of the pool at the end of the one-sided leg]
+    - [b, A news release, Not required.]
+    - [c, A triangle, Not required.]
+    - [d, A doji, Not required.]
+  answer: a
+  explanation: The run releases the move back through the gaps.
+  level: understand
+- type: true-false
+  stem: A repricing that stalls at the first gap and returns to the run is still valid.
+  answer: false
+  explanation: 'That is the invalidation: it was a pullback, not a repricing.'
+  level: apply
+- type: single-choice
+  stem: Where does a repricing usually stop?
+  options:
+    - [a, 'At the array where the inefficiency ends, often the origin of the earlier leg']
+    - [b, At the run's extreme, That is where it starts.]
+    - [c, At random, It moves array to array.]
+    - [d, At the daily open always, 'Sometimes, but the array decides.']
+  answer: a
+  explanation: Repricing ends at the next array.
+  level: understand

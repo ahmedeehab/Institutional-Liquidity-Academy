@@ -1,0 +1,55 @@
+title: A+ Market Maker Reversal
+noun: A+ market maker reversal
+aliases: [A+ market maker buy model, MMBM with SMT, smart money reversal with SMT]
+domains: [ict-concepts, market-manipulation, institutional-delivery-models]
+summary: >-
+  The market maker buy model with every A+ gate: a sell program steps down from the original consolidation into the
+  external low, the smart money reversal sweeps it with SMT in New York, and the buy program's first gap is bought
+  deep. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.displacement, detection.smt]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The sell program engineers sell-side liquidity in steps. The participant accumulates against the final run of the
+    external low, the twin's refusal shows it, and the daily trend says the buy program is the real move.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2.5, 4.5] }
+  failures:
+    - [No divergence, "Without SMT at the final low the model's own gate is missed."]
+    - [Reversal without displacement, 'A slow turn is often one more step of the sell program.']
+    - [Daily trend down, 'In a falling daily market the sell program usually continues.']
+candle: >-
+  The sell program steps down in legs; the reversal candle wicks below the external low and closes back above it; the
+  buy program starts with large bodies.
+structure: >-
+  Original consolidation, lower lows taken as grabs, a sweep of the external low with SMT, then a structure shift up.
+mtf:
+  band: swing
+  notes:
+    D1: The daily closes must be rising; the sell program is a pullback in that trend.
+    H1: Mark the original consolidation and the steps of the sell program.
+    M15: Compare both markets at the final low; trade the first gap of the buy program.
+model:
+  window: The New York AM killzone, after the sell program's steps.
+  timeframes: { bias: D1, setup: H1, entry: M15 }
+  entry: confirmation
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - Mark the original consolidation and the lows the sell program takes in steps.
+    - The external low is swept in New York while the twin holds a higher low.
+    - The buy program displaces; rest the limit deep in its first gap.
+    - Targets are the steps' highs, then the original consolidation.
+  stop: Below the smart money reversal's low.
+  target: The original consolidation, past the sell program's highs.
+  rr: [3, 8]
+grading:
+  upgrades: market-maker-buy-model
+  requires: [smt]
+  windows: []
+prerequisites: [market-maker-buy-model, smt-inducement]
+related: [market-maker-buy-model, a-plus-smt-reversal, accumulation-campaigns, a-plus-power-of-three]
+difficulty: 5
+minutes: 15

@@ -1,0 +1,43 @@
+title: Confirmation Trap
+noun: confirmation trap
+aliases: [failed confirmation, LTF CHoCH trap, early confirmation entry]
+domains: [trade-execution, market-manipulation, smart-money-concepts]
+summary: >-
+  At a point of interest, the first lower-timeframe shift is the confirmation traders wait for. It fails: price closes
+  back below the lower high, then runs the new low into the zone before the real shift. The failed confirmation is a
+  reclaim.
+rulebookRefs: [classification.reclaim, classification.sweep, detection.swings]
+classification:
+  primary: reclaim
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Confirmation traders buy the first lower-timeframe CHoCH at the zone and rest tight stops under it. The participant
+    needs one more round of selling at the zone, so the first shift is allowed to fail and its buyers' stops supply the
+    final fills before the real turn.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.7], resolution: [1, 4], expansion: [1.6, 3.2] }
+  failures:
+    - [The first shift holds, 'A confirmation made with displacement that holds its higher low is the real turn.']
+    - [The zone breaks, 'After the failed confirmation, closes below the zone end the setup.']
+    - [No zone, 'A lower-timeframe shift away from any zone is noise, not confirmation.']
+candle: >-
+  The confirmation candle closes just above the lower high without a gap; the failure is a full-bodied candle back
+  below it, and the real shift later displaces with a gap.
+structure: >-
+  At the zone, an M5 CHoCH prints, fails and is reclaimed. A lower low sweeps into the zone; the second CHoCH, made
+  with displacement, is the real shift.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the zone and the M15 pullback into it.
+    M5: Do not act on the first M5 shift; wait for a sweep of its low into the zone and a second shift with a gap.
+relationships:
+  conflict: >-
+    The lower timeframe says turn while the higher timeframe has not reached its level; the failed confirmation is the
+    conflict resolving in favour of the higher timeframe.
+prerequisites: [change-of-character, fake-choch]
+related: [fake-choch, change-of-character, market-structure-shift, decisional-poi]
+difficulty: 4
+minutes: 13

@@ -1,0 +1,32 @@
+title: Correlated Pair Analysis
+noun: correlated pair analysis
+aliases: [intermarket analysis, pair comparison, relative strength read]
+domains: [institutional-order-flow, smart-money-concepts, multi-timeframe-analysis]
+summary: 'Reading two correlated markets side by side: which one leads, which one lags, which made the extreme and which refused. It chooses the market to trade, confirms or vetoes a setup, and reveals SMT. Classified as a sweep.'
+rulebookRefs: [detection.smt, classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: Large participants trade baskets, not single charts. Comparing correlated markets shows where they are defending and where they are using liquidity; the weaker market at a high is the one being sold.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Decoupled pair, 'Correlation is not permanent: check it over the last days before relying on it.']
+    - [Different sessions, Markets with different opening times can disagree for timing reasons.]
+    - [News specific to one market, A release that moves only one side breaks the comparison.]
+candle: 'At the shared extreme: a wick beyond it in one market, a lower high in the other.'
+structure: The leader breaks structure first; the laggard confirms.
+mtf:
+  band: intraday
+  notes:
+    H1: Check that the pair is correlated (or inversely correlated) over recent days.
+    M15: 'At each pool, compare: who made the extreme, who refused, who shifted first.'
+prerequisites: [smt-divergence]
+related: [smt-divergence, smt-continuation, smt-reversal-model, a-plus-unicorn-smt]
+difficulty: 3
+minutes: 14

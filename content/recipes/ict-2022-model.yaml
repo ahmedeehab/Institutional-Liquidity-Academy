@@ -1,0 +1,19 @@
+title: Sell-side swept, a market structure shift with displacement, and the entry in its gap
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build:
+      {
+        id: ssl,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 30,
+        label: the sell-side liquidity,
+      }
+  - take: { id: take, target: ssl, resolution: sweep, session: ny-am+30, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: mss, direction: up, strength: 2.6, break: internal, label: the market structure shift }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce, label: the fair value gap entry }
+  - deliver: { id: target, target: swing-high, label: the buy-side target }

@@ -1,0 +1,35 @@
+title: Buy-Side Liquidity (BSL)
+noun: buy-side liquidity
+aliases: [BSL, buy stops, liquidity above highs]
+domains: [ict-concepts, smart-money-concepts, liquidity-engineering]
+summary: 'The resting buy orders above a high: the stops of short sellers and the buy stops of breakout traders. Price is drawn to it, and a participant who wants to sell size uses it as the counterparty. Classified as a sweep.'
+rulebookRefs: [detection.swings, classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: A large seller needs buyers. The stops above an old high turn into market buy orders when they trigger, so running them lets a position be sold at the best prices of the leg.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [
+        Acceptance above,
+        'Bodies close above the high and the retest holds: the pool fuelled a breakout, not a reversal.',
+      ]
+    - [No displacement, A run without a strong move back shows no seller stepping in.]
+    - [The draw is higher, 'When the higher-timeframe draw is above, buy-side pools are stepping stones, not tops.']
+candle: The run prints a wick above the high; the candle that follows closes back below it with a large body.
+structure: The high is an external or internal swing; after the run, a lower-timeframe shift lower confirms that the pool was used to sell.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the old highs, equal highs and session highs above price: each one is a buy-side pool.'
+    M15: Watch the run and the close back below; trade only after the shift.
+prerequisites: [swing-points]
+related: [sell-side-liquidity, engineered-buy-side-liquidity, liquidity-sweeps, draw-on-liquidity, stop-hunts]
+difficulty: 1
+minutes: 10

@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is the draw on liquidity?
+  options:
+    - [a, The pool price is moving toward]
+    - [b, The pool price has just run, 'A run pool is used, not drawn to.']
+    - [c, The strongest support level, 'Draws are pools of orders, not support.']
+    - [d, The entry zone, The draw is the target.]
+  answer: a
+  explanation: The draw is the destination of the delivery.
+  level: remember
+- type: single-choice
+  stem: Equal highs above, a swing low just run below, and a shift higher. Where is the draw?
+  options:
+    - [a, The equal highs]
+    - [b, The swing low, 'It was just run: it was the opposite pool.']
+    - [c, The midpoint, 'A waypoint, not the draw.']
+    - [d, There is none until a break, The shift already points at the highs.]
+  answer: a
+  explanation: After a run against it, the shift points at the draw.
+  level: apply
+- type: true-false
+  stem: A pool that was taken yesterday is still the draw today.
+  answer: false
+  explanation: A taken pool is spent; the draw is the next untaken one.
+  level: understand
+- type: single-choice
+  stem: Why decide the draw before looking for entries?
+  options:
+    - [a, It tells you which pools are fuel and which are targets]
+    - [b, It replaces the stop, Stops are still required.]
+    - [c, It guarantees the trade, Nothing guarantees a trade.]
+    - [d, It is only needed for swing trades, Every timeframe has a draw.]
+  answer: a
+  explanation: The draw frames every setup.
+  level: understand

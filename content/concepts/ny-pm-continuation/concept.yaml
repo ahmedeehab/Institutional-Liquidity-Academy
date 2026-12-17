@@ -1,0 +1,49 @@
+title: New York PM Continuation
+noun: PM continuation
+aliases: [afternoon continuation, lunch range run, PM session model]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  The morning trend pauses in a lunch range. After 13:30 New York time the PM session runs the lunch low, shifts back
+  up, and the entry is the gap of the shift, targeting the morning high. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    Lunch builds stops under a small range while the morning's buyers wait. The PM session runs them to add at a
+    discount before the morning trend resumes.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.5], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [Close below the lunch range, 'Closes below lunch that hold turn the afternoon into a reversal.']
+    - [No morning trend, 'Without a morning trend there is nothing to continue.']
+    - [Late in the session, 'After 15:00 the follow-through often fades into the close.']
+candle: >-
+  An afternoon candle wicks below the lunch range and closes back inside; the shift candles are moderate.
+structure: >-
+  Morning higher high, lunch range, PM run of the lunch low that holds above the morning's last higher low, then a shift
+  up.
+mtf:
+  band: intraday
+  notes:
+    H1: Confirm the morning trend and its high.
+    M5: Mark the lunch range; trade the gap after the run of its low.
+model:
+  window: The New York PM session, 13:30 to 16:00 New York time.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - The morning trended with displacement.
+    - Lunch built a range under the morning high.
+    - After 13:30 the lunch low is run and the candle closes back inside.
+    - A shift leaves a gap; a limit at its midpoint, the stop below the run.
+    - The target is the morning high, then the next buy-side pool.
+  stop: Below the run of the lunch low.
+  target: The morning high, then the next buy-side pool.
+  rr: [1.5, 3.5]
+prerequisites: [ny-open-model, session-inducement]
+related: [ny-open-model, london-close-reversal, silver-bullet, engineered-range-liquidity]
+difficulty: 2
+minutes: 10

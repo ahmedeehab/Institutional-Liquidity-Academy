@@ -1,0 +1,18 @@
+title: London runs the Asian low against the daily bias, then the day goes the bias's way
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build: { id: asia, pattern: session-extreme, side: sell-side, touches: 1, bars: 16, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.low,
+        resolution: sweep,
+        session: london+15,
+        penetration: [0.2, 0.6],
+        label: the Judas swing,
+      }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

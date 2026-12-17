@@ -1,0 +1,9 @@
+title: The wick of a swept high becomes a rejection block
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: external, label: the swing high }
+  - take: { id: take, target: high, resolution: sweep, candle: pin-bar, block: rejection, label: the rejection }
+  - displace: { id: shift, direction: down, strength: 2.2 }
+  - retrace: { id: entry, into: rejection-block, depth: 0.3, label: the return to the rejection block }
+  - deliver: { id: target, target: swing-low }

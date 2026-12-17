@@ -1,0 +1,19 @@
+title: Matured low swept after four tests
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: equal-lows,
+        side: sell-side,
+        zone: discount,
+        touches: 4,
+        tolerance: 0.08,
+        bars: 60,
+        label: the accumulated lows,
+      }
+  - take: { id: take, target: pool, resolution: sweep, session: london+30, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: up, strength: 2.6 }
+  - retrace: { id: entry, into: ote, depth: 0.7 }
+  - deliver: { id: target, target: swing-high }

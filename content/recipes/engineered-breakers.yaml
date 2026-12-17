@@ -1,0 +1,9 @@
+title: Sweep, structure break and the breaker retest
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: pool, pattern: swing-high, side: buy-side, tier: external, touches: 1, bars: 36, label: the high }
+  - take: { id: take, target: pool, resolution: sweep, session: ny-am+25, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: down, strength: 2.8, break: internal, label: the structure break }
+  - retrace: { id: entry, into: breaker, depth: 0.5, label: the breaker }
+  - deliver: { id: target, target: swing-low }

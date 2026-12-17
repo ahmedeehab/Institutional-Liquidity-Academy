@@ -1,0 +1,17 @@
+title: A pullback becomes valid only when it takes the low of the candle before it
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: leg, direction: up, strength: 2.4, break: external, label: the push to a new high }
+  - take:
+      {
+        id: take,
+        target: fresh-low,
+        resolution: sweep,
+        penetration: [0.15, 0.45],
+        label: "the pullback that takes the prior candle's low",
+      }
+  - displace: { id: shift, direction: up, strength: 2.2, break: internal, label: the high confirmed and broken }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

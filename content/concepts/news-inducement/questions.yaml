@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the inducement in a news inducement?
+  options:
+    - [a, The drift into equal highs before the release]
+    - [b, The release candle, 'That is the sweep.']
+    - [c, The lower high after it, 'That is the entry structure.']
+    - [d, The spread, 'Spread is a cost, not liquidity.']
+  answer: a
+  explanation: The drift piles stops and breakout orders where the spike will reach.
+  level: understand
+- type: single-choice
+  stem: The release wicks 1.2 ATR above the highs and the M5 candle closes back below them. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'Far too deep for a grab.']
+  answer: a
+  explanation: Through the highs and closed back below is a sweep, however violent.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The safest entry is a market order during the release spike.
+  answer: false
+  explanation: Spreads and slippage make spike fills unreliable; wait for the close.
+  level: apply
+- type: single-choice
+  stem: Two M5 candles after the release close above the highs and the retest holds. What changed?
+  options:
+    - [a, The number moved the market; the setup is invalid]
+    - [b, The sweep is deeper, 'Held closes are acceptance.']
+    - [c, A short at the retest, 'The retest held from above.']
+    - [d, Nothing, 'It is invalidated.']
+  answer: a
+  explanation: Acceptance above the highs after the release ends the inducement read.
+  level: evaluate

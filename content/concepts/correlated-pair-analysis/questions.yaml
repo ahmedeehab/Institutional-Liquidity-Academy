@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: For a short at a shared high, which market of the pair do you sell?
+  options:
+    - [a, 'The weaker one, which failed to make the higher high']
+    - [b, The stronger one, 'Buy strength, sell weakness.']
+    - [c, Either, The comparison picks one.]
+    - [d, Neither, The comparison is the tool.]
+  answer: a
+  explanation: Sell weakness.
+  level: apply
+- type: true-false
+  stem: Correlation between two markets can be assumed permanent.
+  answer: false
+  explanation: Check it over recent days.
+  level: understand
+- type: multi-select
+  stem: What can correlated pair analysis do?
+  options:
+    - [a, Choose the market to trade]
+    - [b, Confirm or veto a setup]
+    - [c, Reveal SMT divergence]
+    - [d, Replace the stop, Stops are always needed.]
+  answer: [a, b, c]
+  explanation: Selection, confirmation, SMT.
+  level: understand
+- type: single-choice
+  stem: A release moves only one market of the pair. What about the comparison?
+  options:
+    - [a, It is unreliable until the release is absorbed]
+    - [b, It is stronger, The release breaks it.]
+    - [c, It is SMT, Not a liquidity disagreement.]
+    - [d, Nothing changes, It distorts it.]
+  answer: a
+  explanation: Market-specific news breaks the comparison.
+  level: analyze

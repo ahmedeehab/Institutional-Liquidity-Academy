@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In the A+ version, which way does the reversal go?
+  options:
+    - [a, "Back to the daily trend, against the morning's move"]
+    - [b, Against the daily trend, 'That is not A+.']
+    - [c, With the morning's move, 'That is continuation.']
+    - [d, Either way, 'The daily bias is a gate.']
+  answer: a
+  explanation: The morning moved against the trend; the London close sweep turns it back to the trend.
+  level: understand
+- type: single-choice
+  stem: At 10:40 the morning's equal highs are wicked and the candle closes back below. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'Equal highs are a main pool.']
+  answer: a
+  explanation: Through the highs and closed back below is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The same sweep at 12:30 keeps the A+ grade.
+  answer: false
+  explanation: The model's window is 10:00 to 12:00; outside it the time gate is missed.
+  level: evaluate
+- type: single-choice
+  stem: What is the model's window?
+  options:
+    - [a, '10:00 to 12:00 New York time']
+    - [b, '02:00 to 05:00 New York time', 'That is London.']
+    - [c, '13:30 to 16:00 New York time', 'That is the PM session.']
+    - [d, '07:00 to 10:00 New York time', 'That is New York AM.']
+  answer: a
+  explanation: The London close killzone is 10:00 to 12:00.
+  level: remember

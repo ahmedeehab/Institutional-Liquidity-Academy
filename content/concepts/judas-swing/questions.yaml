@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is a Judas swing?
+  options:
+    - [a, A false move at a session open against the day's direction]
+    - [b, The real move of the day, It is the false one.]
+    - [c, A New York PM pattern, It happens at the opens.]
+    - [d, A trend continuation pattern, It is a manipulation leg.]
+  answer: a
+  explanation: The wrong-way move at the open.
+  level: remember
+- type: single-choice
+  stem: Daily bias bullish. At the London open price runs the Asian low and shifts up. What is the trade?
+  options:
+    - [a, Long from the gap of the shift]
+    - [b, Short the breakdown, That is the Judas swing.]
+    - [c, Wait for the Asian high to break, The entry is now.]
+    - [d, No trade, This is the setup.]
+  answer: a
+  explanation: Trade with the bias after the Judas swing.
+  level: apply
+- type: true-false
+  stem: The Judas swing's extreme is often the day's high or low.
+  answer: true
+  explanation: The manipulation sets the extreme.
+  level: understand
+- type: single-choice
+  stem: The opening run holds beyond the Asian low for an hour. What now?
+  options:
+    - [a, 'The bias was wrong: no Judas long']
+    - [b, Buy more, The invalidation printed.]
+    - [c, Move the stop, The read failed.]
+    - [d, Wait for New York to reverse it, Reassess.]
+  answer: a
+  explanation: Acceptance beyond invalidates.
+  level: apply

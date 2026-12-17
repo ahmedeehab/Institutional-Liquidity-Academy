@@ -1,0 +1,32 @@
+title: Sell-Side Liquidity (SSL)
+noun: sell-side liquidity
+aliases: [SSL, sell stops, liquidity below lows]
+domains: [ict-concepts, smart-money-concepts, liquidity-engineering]
+summary: 'The resting sell orders below a low: the stops of buyers and the sell stops of breakdown traders. Price is drawn to it, and a participant who wants to buy size uses it as the counterparty. Classified as a sweep.'
+rulebookRefs: [detection.swings, classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: A large buyer needs sellers. The stops below an old low turn into market sell orders when they trigger, so running them lets a position be bought at the lowest prices of the leg.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Acceptance below, 'Bodies close below the low and the retest holds: the pool fuelled a breakdown.']
+    - [No displacement, A run without a strong move back up shows no buyer stepping in.]
+    - [The draw is lower, 'When the higher-timeframe draw is below, sell-side pools are stepping stones, not bottoms.']
+candle: The run prints a wick below the low; the next candle closes back above it with a large body.
+structure: The low is an external or internal swing; after the run, a lower-timeframe shift higher confirms the pool was used to buy.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the old lows, equal lows and session lows below price: each one is a sell-side pool.'
+    M15: Watch the run and the close back above; trade only after the shift.
+prerequisites: [swing-points]
+related: [buy-side-liquidity, engineered-sell-side-liquidity, liquidity-sweeps, draw-on-liquidity, stop-hunts]
+difficulty: 1
+minutes: 10

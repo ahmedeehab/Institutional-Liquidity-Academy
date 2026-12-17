@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which candle is the bullish order block?
+  options:
+    - [a, The last down-candle before a bullish displacement that breaks structure]
+    - [b, The largest up-candle of the move, 'That is part of the displacement.']
+    - [c, Any down-candle at a low, 'It needs the structure-breaking displacement after it.']
+    - [d, The first candle of the session, 'Unrelated.']
+  answer: a
+  explanation: The house rule uses the body of the last opposite candle and requires a structure break.
+  level: remember
+- type: true-false
+  stem: An order block's stop belongs beyond the sweep's extreme, not just beyond the block.
+  answer: true
+  explanation: The sweep's extreme is the structural invalidation of the whole setup.
+  level: apply
+- type: single-choice
+  stem: What happens to an order block that price closes through?
+  options:
+    - [a, It is invalidated and may become a breaker or mitigation block]
+    - [b, It becomes stronger, 'It failed.']
+    - [c, Nothing changes, 'A close through changes its role.']
+    - [d, It becomes a fair value gap, 'Different structure.']
+  answer: a
+  explanation: Failed blocks flip role and are read from the other side.
+  level: understand
+- type: single-choice
+  stem: Classify the liquidity event that makes an order block engineered.
+  options:
+    - [a, Sweep]
+    - [b, Breakout, "The take reverses into the block's direction."]
+    - [c, Reclaim, 'No close beyond.']
+    - [d, Grab, 'The engineered version follows an external sweep.']
+  answer: a
+  explanation: The sweep precedes the displacement that defines the block.
+  level: apply
+  classification: sweep

@@ -1,0 +1,50 @@
+title: Candle Range Theory (CRT)
+noun: candle range
+aliases: [CRT, range candle, higher-timeframe candle range, candle range model]
+domains: [ict-concepts, multi-timeframe-analysis, institutional-delivery-models]
+summary: >-
+  A higher-timeframe candle's high and low form a range. The next candle often runs one extreme on the lower timeframe,
+  closes back inside, then delivers to the other extreme. The run is a sweep. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    A higher-timeframe candle leaves stops above its high and below its low. The participant in the next candle runs one
+    side to fill, closes back inside the range, and delivers to the other side, where the opposite orders pay for the
+    position.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.1, 0.8], resolution: [1, 4], expansion: [1.5, 4] }
+  failures:
+    - [
+        Close beyond the range,
+        "A lower-timeframe close beyond the candle's extreme that holds is a breakout; the range is no longer the model.",
+      ]
+    - [
+        Wrong candle,
+        'The range must be a completed higher-timeframe candle; a forming candle changes while you read it.',
+      ]
+    - [
+        Run toward the larger draw,
+        'If the run takes the side the higher timeframe is drawing to, expect continuation, not the return.',
+      ]
+candle: >-
+  One higher-timeframe candle sets the range. On the lower timeframe the next candle runs one extreme with a wick,
+  closes back inside, and expands across.
+structure: >-
+  The candle's high and low are external swings for the lower timeframe: the run of one is a sweep, and the shift back
+  inside starts the delivery to the other.
+mtf:
+  band: swing
+  notes:
+    H4: Mark the previous H4 candle's high and low; that is the range.
+    M15: Watch the M15 run of one extreme, the close back inside and the shift, then deliver to the other extreme.
+relationships:
+  nesting: >-
+    The candle range of H4 holds the candle ranges of H1: a run of an H1 extreme inside the H4 range is a smaller
+    version of the same model.
+prerequisites: [candle-anatomy, dealing-ranges]
+related: [candle-anatomy, outside-bars, dealing-ranges, engineered-session-liquidity]
+difficulty: 3
+minutes: 13

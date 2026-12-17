@@ -1,0 +1,20 @@
+title: Equal highs above price run in the New York morning, then sold
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: external,
+        zone: premium,
+        touches: 2,
+        bars: 36,
+        label: the buy-side pool,
+      }
+  - take:
+      { id: take, target: pool, resolution: sweep, session: ny-am+30, penetration: [0.2, 0.6], label: the buy-side run }
+  - displace: { id: shift, direction: down, strength: 2.5, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

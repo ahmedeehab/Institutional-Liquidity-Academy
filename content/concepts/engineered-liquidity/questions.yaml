@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What makes liquidity engineered?
+  options:
+    - [a, 'Price builds an obvious level on purpose, so that orders gather beyond it']
+    - [b, Liquidity that is placed by an algorithm only, The orders are retail; the level is allowed to form.]
+    - [c, Any level that has held three times, 'Context decides, not the count alone.']
+    - [d, Liquidity on a higher timeframe, 'Engineering is about how a level forms, not its timeframe.']
+  answer: a
+  explanation: An engineered pool is an obvious level that gathers orders by design.
+  level: remember
+- type: true-false
+  stem: Engineered levels act as barriers that price struggles to break.
+  answer: false
+  explanation: 'They are targets: the orders beyond them are why price goes there.'
+  level: understand
+- type: single-choice
+  stem: Equal lows have formed under a rising market. What is the house read?
+  options:
+    - [a, A sell-side pool that is likely to be run before the next leg up]
+    - [b, Strong support to buy at the next touch, Buying the touch puts your stop in the pool.]
+    - [c, A breakdown signal, 'In a rising market the run is the entry, not a breakdown.']
+    - [d, Irrelevant until broken, Engineered pools are the targets that shape the move.]
+  answer: a
+  explanation: Equal lows engineer a sell-side pool.
+  level: apply
+- type: multi-select
+  stem: Which are typical engineered pools?
+  options:
+    - [a, Equal highs]
+    - [b, A clean trendline with three touches]
+    - [c, A flat range edge]
+    - [d, A single swing broken with displacement, 'A broken swing is structure, not an engineered pool.']
+  answer: [a, b, c]
+  explanation: Obvious repeated levels are engineered pools.
+  level: understand

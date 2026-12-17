@@ -1,0 +1,4 @@
+- ['CRT range?', 'The high and low of a completed higher-timeframe candle.']
+- ['CRT sequence?', 'Run one extreme, close back inside, deliver to the other.']
+- ['CRT invalidation?', "A lower-timeframe close beyond the run's extreme."]
+- ['CRT targets?', "The candle's 50%, then its opposite extreme."]

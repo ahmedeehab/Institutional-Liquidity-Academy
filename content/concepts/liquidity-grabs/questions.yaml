@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is the maximum typical depth of a grab under the house rules?
+  options:
+    - [a, About 0.3 ATR]
+    - [b, 1.0 ATR, 'That is the upper limit of a sweep.']
+    - [c, Two candles closed beyond, 'A grab has no close beyond.']
+    - [d, Any depth, 'Depth is one of the tests.']
+  answer: a
+  explanation: Grabs are shallow; around 0.3 ATR is the guide in rulebook v1.
+  level: remember
+- type: single-choice
+  stem: Which of these is the decisive difference between a grab and a sweep?
+  options:
+    - [a, What happens next and which tier is taken; a grab continues from an internal pool]
+    - [b, The colour of the candle, 'Not a rule.']
+    - [c, Whether the wick is visible on H4, 'Visibility is not the test.']
+    - [d, The session, 'Both happen in all sessions.']
+  answer: a
+  explanation: Both are wicks without closes beyond. Tier and outcome separate them.
+  level: understand
+- type: true-false
+  stem: In a sideways market without a prevailing flow, a shallow take of a minor swing is still a grab.
+  answer: false
+  explanation: A grab needs a flow to continue. In a range the take is a rotation.
+  level: analyze
+- type: single-choice
+  stem: Why do grabs offer a good risk profile in a clear trend?
+  options:
+    - [a, The stop beyond a shallow wick is small and the target is the external pool]
+    - [b, Grabs never fail, 'They fail when the swing was really the range edge.']
+    - [c, Brokers reduce spreads, 'Unrelated.']
+    - [d, Grabs happen only at round numbers, 'They do not.']
+  answer: a
+  explanation: Small risk to a distant target gives high reward to risk when the trend holds.
+  level: evaluate

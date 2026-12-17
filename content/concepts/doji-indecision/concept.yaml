@@ -1,0 +1,42 @@
+title: Doji and Indecision Candles
+noun: doji
+aliases: [doji, spinning top, indecision candle, long-legged doji]
+domains: [pattern-recognition, liquidity-engineering]
+summary: >-
+  A candle that closes almost where it opened after trading both sides: neither side won the bar. Its high and low hold
+  the stops of both sides, and the first close beyond them decides. Classified as a breakout.
+rulebookRefs: [classification.breakout]
+classification:
+  primary: breakout
+  intent: defend
+  intentNote: >-
+    Both sides traded the bar and neither gained ground: buyers defended its low and sellers its high. Each side's stops
+    now rest beyond the doji, and the participant who wins the next bar takes one side with a close beyond it.
+  probability: moderate
+  reliability: low
+  volatility: { regime: low, penetration: [0.3, 1.2], resolution: [1, 3], expansion: [1, 3] }
+  failures:
+    - [
+        Doji read as a reversal,
+        'A doji says the bar was balanced, not that the trend is over; it needs the close beyond to mean anything.',
+      ]
+    - [
+        Wick beyond that closes back,
+        "A run beyond the doji's high that closes back inside is a sweep, not the resolution.",
+      ]
+    - [Doji inside a range, 'In the middle of a range dojis are normal and resolve nowhere.']
+candle: >-
+  A body of at most about a tenth of the range with wicks on both sides; later, a candle that closes beyond the doji's
+  high or low.
+structure: >-
+  A pause: the doji's high and low are a tiny range at the end of a leg, and the close beyond one side decides whether
+  the leg continues or turns.
+mtf:
+  band: intraday
+  notes:
+    H1: An H1 doji at an H4 level is a balanced hour; the M15 break of its range decides.
+    M15: Mark the doji's high and low and wait for the close beyond, not the first touch.
+prerequisites: [candle-anatomy]
+related: [inside-bars, star-reversals, engineered-consolidation-liquidity, liquidity-breakouts]
+difficulty: 1
+minutes: 9

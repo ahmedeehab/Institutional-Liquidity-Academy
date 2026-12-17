@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: In a downtrend, which close is a change of character?
+  options:
+    - [a, The first close above the last lower high]
+    - [b, A close below the last low, 'That continues the trend.']
+    - [c, A wick above the last lower high, 'No close, no break.']
+    - [d, A close above an older lower high, 'Only the last lower high counts.']
+  answer: a
+  explanation: The first close against the structure, at its most recent swing, is the change of character.
+  level: remember
+- type: single-choice
+  stem: What separates a CHoCH from an MSS?
+  options:
+    - [a, An MSS follows a liquidity sweep; a CHoCH does not]
+    - [b, A CHoCH needs displacement, 'Both can come with displacement.']
+    - [c, An MSS is always external, 'Both break internal swings.']
+    - [d, Nothing, 'The sweep is the difference.']
+  answer: a
+  explanation: The sweep just before the break is what turns a change of character into a market structure shift.
+  level: understand
+- type: true-false
+  stem: A change of character confirms a new trend.
+  answer: false
+  explanation: It interrupts the old trend; a new one needs a higher low and a higher high (or the mirror).
+  level: understand
+- type: single-choice
+  stem: After a CHoCH up, where is the conservative entry?
+  options:
+    - [a, In the gap or order block after the next higher low forms]
+    - [b, On the breaking candle, 'That is chasing a warning.']
+    - [c, At the trend's low, 'That is below the invalidation.']
+    - [d, Anywhere above the broken high, 'Use a defined array.']
+  answer: a
+  explanation: Waiting for the higher low turns the warning into structure and gives a defined entry and stop.
+  level: apply

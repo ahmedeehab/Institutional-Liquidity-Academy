@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What turns a turtle soup into an A+ turtle soup?
+  options:
+    - [a, 'The house gates: daily bias, killzone, external liquidity, shift, discount entry, 2 R and a draw']
+    - [b, A bigger wick, 'Wick size is not a gate.']
+    - [c, A second run of the low, 'A second run usually ends the setup.']
+    - [d, A news release, 'News is not required.']
+  answer: a
+  explanation: The A+ grade comes from the rubric's gates and extras, not from the candle alone.
+  level: understand
+- type: single-choice
+  stem: One London candle runs the old low 0.3 ATR and closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The old low is external.']
+  answer: a
+  explanation: Through the old low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A low formed six bars ago counts as meaningful liquidity for the A+ turtle soup.
+  answer: false
+  explanation: Fresh lows hold few orders; the model needs an old external low.
+  level: evaluate
+- type: single-choice
+  stem: Where does the A+ turtle soup enter?
+  options:
+    - [a, Deep in the first gap of the shift]
+    - [b, On the close of the pin bar, "That is the base model's market entry."]
+    - [c, At the old low, 'That is where the stop goes.']
+    - [d, At the external high, 'That is the target.']
+  answer: a
+  explanation: The A+ version waits for the shift and enters deep in its first gap, in discount.
+  level: remember

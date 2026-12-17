@@ -1,0 +1,28 @@
+title: The morning moves against the daily trend, the London close runs its equal lows, and price returns to the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - displace:
+      {
+        id: am,
+        direction: down,
+        strength: 2.2,
+        session: ny-am+30,
+        break: none,
+        label: the morning move against the trend,
+      }
+  - build:
+      { id: low, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 16, label: the morning lows }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: london-close+15,
+        penetration: [0.15, 0.5],
+        label: the London close run,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

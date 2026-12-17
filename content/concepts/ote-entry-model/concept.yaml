@@ -1,0 +1,49 @@
+title: OTE Entry Model
+noun: OTE entry
+aliases: [optimal trade entry model, 62-79 entry, Fibonacci entry model]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  After a sweep starts an impulse, the entry is a limit at the 70.5% retracement of the leg, inside the 62 to 79% band,
+  with the stop below the leg's origin and the target at the leg's extension. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.displacement, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The sweep fills the first orders and the impulse shows intent. The participant adds on the retracement into the
+    discount of the leg, where late sellers give the best prices before the next leg.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Close below 79 percent, 'Acceptance below the band puts the leg origin at risk.']
+    - [No impulse, 'A leg without displacement gives an OTE no one defends.']
+    - [Measured on the wrong leg, 'Measure the leg that broke structure, not a swing inside it.']
+candle: >-
+  The impulse is three or four large-bodied candles; the retracement into the band slows with smaller bodies and wicks.
+structure: >-
+  Sweep, impulse that breaks structure, retracement into 62 to 79% of the impulse; the retracement low is the higher
+  low.
+mtf:
+  band: intraday
+  notes:
+    H1: Measure the band on the H1 impulse when the leg is large.
+    M15: Place the limit at 70.5% of the M15 impulse after it breaks structure.
+model:
+  window: Any killzone; the retracement often comes in the next session.
+  timeframes: { bias: H4, setup: M15, entry: M15 }
+  entry: limit
+  checklist:
+    - A sweep starts an impulse that breaks structure.
+    - Measure the impulse from the sweep's low to its high.
+    - Place a limit at 70.5%, inside the 62 to 79% band.
+    - The stop goes below the sweep's low.
+    - The target is the leg's high, then its -27% extension.
+  stop: Below the sweep's low that started the leg.
+  target: The leg's high, then the -27% extension.
+  rr: [2, 4]
+prerequisites: [retracements-ote, displacement]
+related: [retracements-ote, ote-inducement, ict-2022-model, order-block-entry]
+difficulty: 3
+minutes: 12

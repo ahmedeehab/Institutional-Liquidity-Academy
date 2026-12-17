@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where does the decisional POI sit?
+  options:
+    - [a, Between the inducement and the extreme zone at the origin]
+    - [b, Above the inducement, 'The inducement sits in front of it, above.']
+    - [c, At the origin of the leg, 'That is the extreme POI.']
+    - [d, At the leg's high, 'That is the target.']
+  answer: a
+  explanation: It is the zone of the second push, below the IDM and above the extreme zone.
+  level: remember
+- type: true-false
+  stem: A decisional POI is traded only after the inducement in front of it has been swept.
+  answer: true
+  explanation: Liquidity left in front of the zone usually pulls price through it.
+  level: understand
+- type: single-choice
+  stem: The IDM is swept into the decisional order block and the M15 candle closes back above the IDM. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A reclaim, 'Nothing closed below first.']
+    - [c, A breakout, 'No close below.']
+    - [d, A grab, 'The run reached the zone.']
+  answer: a
+  explanation: The IDM is run and the candle closes back above it.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: After the sweep the reaction from the decisional zone is slow and overlapping. What is most likely?
+  options:
+    - [a, Price continues to the extreme zone]
+    - [b, The leg's high breaks at once, 'There is no displacement.']
+    - [c, The trend has ended, 'The extreme zone has not been tested.']
+    - [d, The IDM forms again, 'The IDM was already swept.']
+  answer: a
+  explanation: Without displacement the decision is no; the extreme zone is next.
+  level: analyze

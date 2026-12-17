@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where is the limit in the OTE entry model?
+  options:
+    - [a, 'At 70.5% of the impulse, inside the 62 to 79% band']
+    - [b, 'At 50% of the impulse', 'That is equilibrium.']
+    - [c, 'At 38.2%', 'Too shallow for the model.']
+    - [d, 'At the impulse low', 'That is where the stop goes.']
+  answer: a
+  explanation: The model's limit sits at 70.5%.
+  level: remember
+- type: single-choice
+  stem: Which take starts the leg the model measures?
+  options:
+    - [a, A sweep of a pool before the impulse]
+    - [b, A breakout of the high, 'That is the impulse.']
+    - [c, A reclaim, 'The model starts from a sweep.']
+    - [d, A grab, 'A grab is internal.']
+  answer: a
+  explanation: The sweep fills the first orders and starts the impulse.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The OTE model is a resting limit, not a confirmation entry.
+  answer: true
+  explanation: The limit rests at 70.5% once the impulse has broken structure.
+  level: understand
+- type: single-choice
+  stem: Where is the first target?
+  options:
+    - [a, "The leg's high"]
+    - [b, 'The -100% extension', 'That is a later target.']
+    - [c, 'The 50% level', 'That is inside the trade.']
+    - [d, 'The sweep low', 'That is the stop.']
+  answer: a
+  explanation: The leg's high first, then the -27% extension.
+  level: apply

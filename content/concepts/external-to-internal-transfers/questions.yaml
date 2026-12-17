@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What triggers an external-to-internal transfer?
+  options:
+    - [a, A sweep of the external pool at the range edge]
+    - [b, A grab of an internal swing, 'That launches internal-to-external.']
+    - [c, A breakout of the range high, 'That leaves price outside.']
+    - [d, A news release alone, 'News may cause it but is not the trigger.']
+  answer: a
+  explanation: Once the external orders are used, price returns inside.
+  level: remember
+  classification: sweep
+- type: single-choice
+  stem: Where is the first target after the external sweep?
+  options:
+    - [a, The nearest internal fair value gap or minor swing]
+    - [b, The opposite external pool, 'Possible later; the internal target comes first.']
+    - [c, A new external pool beyond the swept one, 'Wrong direction.']
+    - [d, The sweep's extreme, 'That is the stop.']
+  answer: a
+  explanation: The return rebalances the imbalances the leg out left behind.
+  level: apply
+- type: true-false
+  stem: An external sweep usually starts a new trend in the opposite direction.
+  answer: false
+  explanation: More often it starts a rebalancing leg back to internal liquidity.
+  level: understand
+- type: single-choice
+  stem: When does the return inside tend to be shallow?
+  options:
+    - [a, When the higher timeframe still draws beyond the swept pool]
+    - [b, When the leg out left several gaps, 'That gives the return targets.']
+    - [c, In a range, 'Ranges return inside reliably.']
+    - [d, After SMT divergence, 'That strengthens the return.']
+  answer: a
+  explanation: If the bigger picture wants more, the rebalance is brief.
+  level: evaluate

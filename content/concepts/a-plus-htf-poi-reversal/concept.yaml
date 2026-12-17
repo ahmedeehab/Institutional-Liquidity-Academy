@@ -1,0 +1,55 @@
+title: A+ HTF POI Reversal
+noun: A+ HTF POI reversal
+aliases: [HTF POI refined entry, H1 order block reversal, POI with LTF confirmation]
+domains: [smart-money-concepts, trade-execution, institutional-order-flow]
+summary: >-
+  The refined entry with every A+ gate in place: the daily trend is up, the IDM in front of an H1 order block is run
+  into it in the London killzone, M5 shifts inside the block, and the deep M5 gap is bought. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The H1 block holds the orders that launched the leg. Running the IDM into it fills the rest against early buyers'
+    stops, and the M5 shift inside the block shows those orders being filled, with the daily trend behind them.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [H1 close through the block, 'A body below the H1 order block ends the model, whatever M5 shows.']
+    - [No M5 shift inside the block, 'Without the lower-timeframe shift there is no entry.']
+    - [Daily trend against the trade, 'Against the daily bias the block is more often broken than defended.']
+candle: >-
+  On H1 a wick reaches into the order block; on M5 the sweep candle is followed by displacement candles that leave a
+  small gap inside the block.
+structure: >-
+  Daily higher highs; an H1 leg up from the block; a pullback whose IDM is run into the block; an M5 market structure
+  shift inside it.
+mtf:
+  band: intraday
+  notes:
+    D1: Confirm the daily closes are rising; the block must sit in the daily trend's direction.
+    H1: Mark the order block that launched the leg and the last low in front of it.
+    M5: Wait for the shift inside the block, then rest the limit deep in its first gap.
+model:
+  window: The London killzone, 02:00 to 05:00 New York time.
+  timeframes: { bias: D1, setup: H1, entry: M5 }
+  entry: confirmation
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - Mark the H1 order block that launched the leg and the IDM in front of it.
+    - The IDM is run into the block in the London killzone.
+    - M5 shifts with displacement inside the block.
+    - A limit deep in the first M5 gap, the stop below the sweep, aiming at least 3 R at the external high.
+  stop: Below the low of the IDM sweep, inside the H1 block.
+  target: The external high the H1 leg points to.
+  rr: [3, 6]
+grading:
+  upgrades: refined-entry-model
+  requires: [inducement]
+  windows: []
+prerequisites: [refined-entry-model, decisional-poi]
+related: [refined-entry-model, a-plus-extreme-poi, inducement-idm, engineered-order-blocks]
+difficulty: 4
+minutes: 14

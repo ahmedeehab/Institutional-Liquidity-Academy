@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What defines three drives up?
+  options:
+    - [a, 'Three pushes up, each beyond the last, with pullbacks between']
+    - [b, Three equal highs, 'That is a triple top.']
+    - [c, Three candles up, 'Drives are swings, not candles.']
+    - [d, Three gaps, 'Gaps are a different event.']
+  answer: a
+  explanation: Each drive extends beyond the last while momentum fades.
+  level: remember
+- type: single-choice
+  stem: What does the third drive do?
+  options:
+    - [a, Runs the orders above the second drive and fails]
+    - [b, Breaks out and holds, 'That is continuation.']
+    - [c, Builds a range, 'It is a push.']
+    - [d, Nothing, 'It sweeps the second drive.']
+  answer: a
+  explanation: The third drive is the sweep that ends the leg.
+  level: understand
+- type: true-false
+  stem: Drives that travel further each time signal exhaustion.
+  answer: false
+  explanation: Growing drives show acceleration; exhaustion shows as shorter pushes.
+  level: understand
+- type: single-choice
+  stem: The third drive wicks 0.3 ATR above the second drive's high and closes back below it. How is it classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close above.']
+    - [c, A grab, 'The high is external and the move reverses.']
+    - [d, A reclaim, 'There was no close above first.']
+  answer: a
+  explanation: External, wick only, back inside and reversing is the sweep profile.
+  level: apply
+  classification: sweep

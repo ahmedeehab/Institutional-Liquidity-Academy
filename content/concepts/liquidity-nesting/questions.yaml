@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is a nested pool?
+  options:
+    - [a, A lower-timeframe pool inside a higher-timeframe array]
+    - [b, Two pools at the same price, That is stacking.]
+    - [c, A pool beyond the range, That is external.]
+    - [d, Any equal lows, Location in the array is required.]
+  answer: a
+  explanation: Pool inside the array.
+  level: remember
+- type: single-choice
+  stem: In nesting, what does each timeframe provide?
+  options:
+    - [a, The higher gives the location and target; the lower gives the trigger]
+    - [b, The lower gives the target, The higher does.]
+    - [c, Both give entries, 'One locates, one triggers.']
+    - [d, Only the higher matters, The lower triggers.]
+  answer: a
+  explanation: Location high, trigger low.
+  level: understand
+- type: true-false
+  stem: A pool just above a discount array is nested in it.
+  answer: false
+  explanation: It must be inside.
+  level: understand
+- type: single-choice
+  stem: Price closes through the H1 array after running the nested low. What now?
+  options:
+    - [a, The nesting failed; no long]
+    - [b, Buy the next low, Invalidation printed.]
+    - [c, Widen the stop, Never to rescue.]
+    - [d, Nothing, It failed.]
+  answer: a
+  explanation: A close through the array ends it.
+  level: apply

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which two requirements does this model add to the house gates?
+  options:
+    - [a, SMT and the New York AM window]
+    - [b, Inducement and confluence, 'Those are extras here.']
+    - [c, A news release and 3 R, 'Neither is a model gate.']
+    - [d, None, 'It adds SMT and a window.']
+  answer: a
+  explanation: SMT is a gate and the take must fall in the New York AM killzone.
+  level: remember
+- type: single-choice
+  stem: At 08:40 London's equal lows are wicked and closed back above while the twin holds. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'Equal lows are a main pool.']
+  answer: a
+  explanation: Through the lows and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A single minor London low counts as meaningful liquidity for this model.
+  answer: false
+  explanation: The rubric needs external liquidity, a score of 50 or session weight; a single minor low rarely has it.
+  level: evaluate
+- type: single-choice
+  stem: London's lows break and closes below them hold into 10:00. What do you conclude?
+  options:
+    - [a, Acceptance; the setup is invalid and it may be a trend day]
+    - [b, A deeper sweep, 'Held closes are acceptance.']
+    - [c, Buy the retest, 'The premise failed.']
+    - [d, Nothing changed, 'It is the invalidation.']
+  answer: a
+  explanation: Acceptance below London ends the model.
+  level: evaluate

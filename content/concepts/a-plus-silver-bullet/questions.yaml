@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is this model's own window?
+  options:
+    - [a, '10:00 to 11:00 New York time']
+    - [b, '07:00 to 10:00 New York time', 'That is the killzone, not the hour.']
+    - [c, '02:00 to 05:00 New York time', 'That is London.']
+    - [d, '13:30 to 16:00 New York time', 'That is the PM session.']
+  answer: a
+  explanation: The A+ silver bullet only counts a sweep inside the 10:00 hour.
+  level: remember
+- type: single-choice
+  stem: At 10:20 the equal lows are wicked and the candle closes back above them. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'Equal lows are a main pool.']
+  answer: a
+  explanation: Through the lows and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: Entering at the near edge of the first gap usually keeps the entry in discount.
+  answer: false
+  explanation: The near edge is the shallowest part of the gap; deep entries are what reach discount.
+  level: understand
+- type: single-choice
+  stem: The sweep comes at 11:15 with every other gate met. What is the grade?
+  options:
+    - [a, B at best]
+    - [b, A+, 'The time gate is missed.']
+    - [c, A, 'A needs every gate.']
+    - [d, It cannot be graded, 'It can; the time gate fails.']
+  answer: a
+  explanation: Outside the hour the model's time gate fails, which caps the grade at B.
+  level: evaluate

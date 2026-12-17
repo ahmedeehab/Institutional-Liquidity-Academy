@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does the second candle of a bullish engulfing do under the house rule?
+  options:
+    - [a, "Runs below the first candle's low and closes above its open"]
+    - [b, "Closes above the first candle's high only", 'It must also take the low.']
+    - [c, Has a larger range, 'Range alone does not engulf.']
+    - [d, Opens with a gap up, "It opens at the first candle's close."]
+  answer: a
+  explanation: Taking the first candle's extreme and closing beyond its open is what traps the first candle's traders.
+  level: remember
+- type: single-choice
+  stem: Who is trapped by a bullish engulfing pair at a low?
+  options:
+    - [a, The traders who sold the first candle]
+    - [b, The buyers of the first candle, 'They are in profit.']
+    - [c, No one, 'The sellers are trapped.']
+    - [d, Breakout buyers above, 'They have not entered.']
+  answer: a
+  explanation: The sellers of the first candle are stopped or underwater once the second closes above its open.
+  level: understand
+- type: true-false
+  stem: An engulfing pair in the middle of a range is as reliable as one at a pool.
+  answer: false
+  explanation: Without a pool beneath it, no stops were run and no one is trapped.
+  level: understand
+- type: single-choice
+  stem: The second candle runs 0.3 ATR below an external swing low and closes above the first candle's open. How is the run classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close below.']
+    - [c, A reclaim, 'There was no close below first.']
+    - [d, A grab, 'The low is external and the candle reverses.']
+  answer: a
+  explanation: A wick through an external low that closes back inside and reverses is a sweep.
+  level: apply
+  classification: sweep

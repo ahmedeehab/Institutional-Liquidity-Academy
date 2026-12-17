@@ -1,0 +1,28 @@
+title: Inducement grabbed before the real high is swept
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-high,
+        side: buy-side,
+        tier: external,
+        zone: premium,
+        touches: 1,
+        bars: 44,
+        label: the real high,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: hybrid,
+        hybrid: [grab, sweep],
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the inducement and sweep,
+      }
+  - displace: { id: shift, direction: down, strength: 2.5 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

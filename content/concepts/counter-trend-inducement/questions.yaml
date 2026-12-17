@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Who is induced by a double bottom in a falling market?
+  options:
+    - [a, Counter-trend buyers who rest stops under the base]
+    - [b, Breakout buyers above the highs, 'They are induced in an advance.']
+    - [c, With-trend sellers, 'They profit from the break.']
+    - [d, Nobody, 'The base is built to attract buyers.']
+  answer: a
+  explanation: Bottom pickers buy the base and their stops sit just under it.
+  level: understand
+- type: single-choice
+  stem: Price closes 0.8 ATR below the base and the retest from below fails. Classify the take.
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'There was a close beyond that held.']
+    - [c, A reclaim, 'Price did not close back above.']
+    - [d, A grab, 'A grab is shallow.']
+  answer: a
+  explanation: Closes beyond that hold a retest are a breakout.
+  level: apply
+  classification: breakout
+- type: true-false
+  stem: The bounce from the base is the best short entry.
+  answer: false
+  explanation: The short is taken on the retest after the break; the bounce can still extend.
+  level: apply
+- type: single-choice
+  stem: What most often makes the base hold instead?
+  options:
+    - [a, A strong higher-timeframe demand zone directly below it]
+    - [b, Equal lows, 'Those make it bait.']
+    - [c, A session open, 'Opens often break bases.']
+    - [d, A long wick, 'Wicks alone do not hold a base.']
+  answer: a
+  explanation: Demand below gives the base real support; check the higher timeframe first.
+  level: evaluate

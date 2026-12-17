@@ -1,0 +1,57 @@
+title: A+ SMT Reversal
+noun: A+ SMT reversal
+aliases: [SMT reversal with daily bias, correlated sweep reversal, A+ smart money technique]
+domains: [ict-concepts, market-manipulation, trade-execution]
+summary: >-
+  The SMT reversal with every A+ gate: the daily trend is up, a minor low goes first, the external low is swept in the
+  New York AM killzone while the twin holds, and the first gap of the shift is bought deep. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.smt]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    A real sell program would take both markets lower. When only one sweeps the external low, after a minor low has
+    already drawn sellers in, the run is a liquidity operation and the daily trend is the side the buying is on.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Both markets sweep, 'Without the divergence the SMT gate is missed.']
+    - [
+        Daily trend against the trade,
+        'Against the daily bias the divergence is often resolved by the twin breaking too.',
+      ]
+    - [Shallow entry, 'A gap in the premium half of the shift misses the location gate.']
+candle: >-
+  The sweeping market wicks below the external low and closes back above it; the twin's candle at the same time stays
+  above its own low.
+structure: >-
+  A lower low in one market, a higher low in the twin, then a market structure shift up in the market that swept.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    M15: Mark the shared external low and the minor low above it.
+    M5: Compare both markets at the sweep; enter deep in the first gap of the shift.
+model:
+  window: The New York AM killzone, 07:00 to 10:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: confirmation
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - A minor low is taken before the external low.
+    - The external low is swept in the New York AM killzone while the twin holds.
+    - A shift with displacement leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high, at least 3 R away.
+  stop: Below the sweep's low.
+  target: The external high.
+  rr: [3, 6]
+grading:
+  upgrades: smt-reversal-model
+  requires: [smt]
+  windows: []
+prerequisites: [smt-reversal-model, smt-inducement]
+related: [smt-reversal-model, smt-inducement, a-plus-unicorn-smt, a-plus-ny-open-reversal]
+difficulty: 4
+minutes: 13

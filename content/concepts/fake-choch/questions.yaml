@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What most often separates a false change of character from a real one?
+  options:
+    - [a, The real one closes through the lower high with displacement]
+    - [b, The false one has a longer wick, 'Wicks do not decide it.']
+    - [c, The real one happens in Asia, 'Session alone does not decide it.']
+    - [d, The false one closes higher, 'Distance is not the test.']
+  answer: a
+  explanation: Displacement and a fair value gap show intent; a slow grind above the lower high is suspect.
+  level: understand
+- type: single-choice
+  stem: The CHoCH close is followed two bars later by a close back below the lower high. Classify the take of the lower high.
+  options:
+    - [a, A reclaim]
+    - [b, A breakout, 'It did not hold.']
+    - [c, A sweep, 'There was a close beyond.']
+    - [d, A grab, 'A grab has no close beyond.']
+  answer: a
+  explanation: Closes beyond then back inside within the window is a reclaim.
+  level: apply
+  classification: reclaim
+- type: true-false
+  stem: A false change of character usually targets the reaction low below it next.
+  answer: true
+  explanation: Reversal traders rest stops under the reaction low; the resumed decline takes them.
+  level: understand
+- type: multi-select
+  stem: Which facts make a change of character more likely to be real?
+  options:
+    - [a, It closes through the lower high with displacement]
+    - [b, The higher timeframe draws upward]
+    - [c, The pullback after it holds above the reaction low]
+    - [d, It forms in a slow grind with small bodies, 'That is the profile of a false CHoCH.']
+  answer: [a, b, c]
+  explanation: Displacement, the higher-timeframe draw and a holding higher low confirm a reversal.
+  level: evaluate

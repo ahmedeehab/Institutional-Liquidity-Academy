@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is an SMT divergence at a low?
+  options:
+    - [a, One market sweeps the low while its correlated twin holds a higher low]
+    - [b, Both markets sweep the low, 'That is no divergence.']
+    - [c, An RSI divergence, 'SMT compares markets, not oscillators.']
+    - [d, A gap in one market, 'Gaps are not SMT.']
+  answer: a
+  explanation: The divergence is between correlated markets at a shared extreme.
+  level: remember
+- type: single-choice
+  stem: The sweeping market wicks below the external low and closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The external low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The SMT divergence itself is the entry signal.
+  answer: false
+  explanation: It confirms the sweep; the entry is the gap of the shift.
+  level: understand
+- type: single-choice
+  stem: After the entry, the twin also sweeps its low. What do you do?
+  options:
+    - [a, Exit; the divergence is gone]
+    - [b, Add, 'The confirmation has disappeared.']
+    - [c, Move the stop lower, 'The premise is broken.']
+    - [d, Nothing, 'It is the invalidation.']
+  answer: a
+  explanation: Without the divergence, the model's confirmation is gone.
+  level: evaluate

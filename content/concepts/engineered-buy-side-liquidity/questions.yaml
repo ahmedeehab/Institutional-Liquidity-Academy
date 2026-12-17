@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which orders make up buy-side liquidity?
+  options:
+    - [a, Buy stops of short sellers and buy-stop entries of breakout traders]
+    - [b, Limit buy orders resting below the low, 'Bids below price sit on the other side of the market.']
+    - [c, Sell stops below the swing low, 'That is sell-side liquidity.']
+    - [d, Market orders sent at the open, 'They are not resting orders.']
+  answer: a
+  explanation: Buy-side liquidity is every buy order waiting above a high, whether it protects a short or enters a breakout.
+  level: remember
+- type: true-false
+  stem: A run above a high that closes back below within three bars, followed by displacement lower, reads as a sweep.
+  answer: true
+  explanation: No close above, quick rejection and a shift lower are the three parts of the house sweep definition.
+  level: understand
+  classification: sweep
+- type: single-choice
+  stem: Where is the entry after a buy-side sweep and shift?
+  options:
+    - [a, On the wick above the high, 'The run may continue; nothing is confirmed yet.']
+    - [b, In the fair value gap or order block left by the displacement]
+    - [c, On the first close back below the high, 'That chases the move before the shift confirms it.']
+    - [d, At the next sell-side pool, 'That is the target.']
+  answer: b
+  explanation: The displacement confirms the seller; its gap or order block gives a defined entry with the stop above the run.
+  level: apply
+- type: multi-select
+  stem: Which signs say a buy-side run was **accepted** rather than swept?
+  options:
+    - [a, Two closes above the high]
+    - [b, Displacement higher after the run]
+    - [c, A return below the high within two bars, 'That is rejection, which supports the sweep.']
+    - [d, A bearish fair value gap below the high, 'That supports the sweep.']
+  answer: [a, b]
+  explanation: Closes beyond and displacement in the direction of the run are acceptance; the read becomes a breakout.
+  level: analyze

@@ -1,0 +1,43 @@
+title: Rejection Wicks (Pin Bars)
+noun: pin bar
+aliases: [pin bar, hammer, shooting star, rejection candle, wick rejection]
+domains: [pattern-recognition, market-manipulation, smart-money-concepts]
+summary: >-
+  A candle whose long wick runs through a level and whose body closes back near the far end: a hammer at lows, a
+  shooting star at highs. At a pool the wick is a sweep inside one candle. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    The wick is where stops were filled. A participant on the other side absorbed them and let price return, so the
+    candle closes back near its open. The longer the wick relative to the body, the more orders were absorbed in the
+    run.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.35, 1.0], resolution: [1, 2], expansion: [1.2, 3] }
+  failures:
+    - [Pin bar away from any level, 'A long wick away from any pool or array is noise; the wick must run a level.']
+    - [
+        Next candle closes beyond the wick,
+        "A close beyond the wick's extreme cancels the rejection; the run was acceptance.",
+      ]
+    - [
+        Body too large,
+        'With the wick shorter than twice the body, the candle is not a pin bar and the rejection is weak.',
+      ]
+candle: >-
+  One candle: a wick at least twice the body that runs through the level, and a close in the part of the range away from
+  the wick.
+structure: >-
+  The wick prints the swing. The next candles should break the opposite minor swing for the rejection to become a
+  reversal.
+mtf:
+  band: intraday
+  notes:
+    H1: A pin bar on H1 at an H4 pool is meaningful; inside the range it is noise.
+    M5: On M5 the pin bar's wick is several candles, a sweep and a shift.
+prerequisites: [candle-anatomy, swing-points]
+related: [liquidity-sweeps, rejection-blocks, star-reversals, engulfing-candles]
+difficulty: 1
+minutes: 10

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the range in candle range theory?
+  options:
+    - [a, The high and low of a completed higher-timeframe candle]
+    - [b, "The current day's range so far", 'It must be a completed candle.']
+    - [c, The Asian session, 'That is a session range.']
+    - [d, Any two swings, 'The candle defines it.']
+  answer: a
+  explanation: A completed higher-timeframe candle's extremes hold the orders the model runs.
+  level: remember
+- type: single-choice
+  stem: After the run of the candle's low closes back inside, where is the final target?
+  options:
+    - [a, "The candle's high"]
+    - [b, "The candle's low", 'That was just run.']
+    - [c, Wherever price stops, 'The model names the far extreme.']
+    - [d, "The next candle's open", 'Use the range.']
+  answer: a
+  explanation: The far extreme holds the opposite orders that pay for the position.
+  level: understand
+- type: true-false
+  stem: A lower-timeframe close beyond the candle's low that holds keeps the model valid.
+  answer: false
+  explanation: Acceptance beyond the extreme is a breakout; the range no longer applies.
+  level: understand
+- type: single-choice
+  stem: On M15, price wicks 0.4 ATR below the previous H1 candle's low and closes back inside. How is the run classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close below.']
+    - [c, A grab, "The candle's low is the range's external extreme and price reverses."]
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: A wick through the range's external extreme that closes back inside is a sweep.
+  level: apply
+  classification: sweep

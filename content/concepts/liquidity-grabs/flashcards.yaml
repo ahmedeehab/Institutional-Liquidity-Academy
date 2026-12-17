@@ -1,0 +1,4 @@
+- ['Grab: three tests?', 'Shallow (about 0.3 ATR or less), internal pool, no close beyond, then continuation.']
+- ['Grab vs sweep?', 'Grab continues from an internal pool; sweep reverses from an external pool.']
+- ['Where is the grab stop?', "Beyond the grab's extreme: small by design."]
+- ['Grab in a range?', 'Not a grab. With no flow to continue, it is a rotation.']

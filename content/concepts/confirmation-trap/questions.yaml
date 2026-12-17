@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What separates the real shift from the confirmation trap?
+  options:
+    - [a, The real shift displaces with a gap after a sweep into the zone]
+    - [b, The trap happens later, 'The trap comes first.']
+    - [c, The real shift has a smaller body, 'Displacement means larger bodies.']
+    - [d, Nothing separates them, 'Displacement and the sweep do.']
+  answer: a
+  explanation: Intent shows as displacement after the liquidity at the zone is taken.
+  level: understand
+- type: single-choice
+  stem: The first M5 close above the lower high is followed by a close back below it. Classify that take.
+  options:
+    - [a, A reclaim]
+    - [b, A sweep, 'There was a close beyond.']
+    - [c, A breakout, 'It did not hold.']
+    - [d, A grab, 'A grab has no close beyond.']
+  answer: a
+  explanation: Closes beyond then back inside is a reclaim.
+  level: apply
+  classification: reclaim
+- type: true-false
+  stem: Waiting for lower-timeframe confirmation at a zone removes the risk of being induced.
+  answer: false
+  explanation: The first confirmation is itself a common inducement.
+  level: evaluate
+- type: single-choice
+  stem: Where is the entry in a confirmation trap setup?
+  options:
+    - [a, 'In the fair value gap of the second, displaced shift']
+    - [b, On the first close above the lower high, 'That is the trap.']
+    - [c, At the zone before any shift, 'That is blind and pre-sweep.']
+    - [d, After the high of the first shift breaks, 'That is a target.']
+  answer: a
+  explanation: The second shift, after the sweep into the zone, carries the intent.
+  level: apply

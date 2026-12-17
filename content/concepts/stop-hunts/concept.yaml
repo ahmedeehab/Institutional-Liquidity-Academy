@@ -1,0 +1,39 @@
+title: Stop Hunts
+noun: stop run
+aliases: [stop runs, liquidity runs]
+domains: [market-manipulation, institutional-order-flow, session-behavior]
+summary: >-
+  A fast run through an obvious level whose job is to trigger the stops behind it. The run supplies the orders a large
+  participant needs; the trade is the reversal once the run fails to hold.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    Stops are market orders waiting to happen. Running them hands the stopped-out traders' risk to the participant on
+    the other side, at the worst moment for the stopped traders and the best for the taker.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.3, 1.0], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [The run keeps going, 'If candles close beyond the level and the next bars extend, the stops fuelled a breakout.']
+    - [Wrong time of day, 'Runs outside killzones and news windows are more often genuine moves.']
+    - [Two-sided hunt, 'When both sides are run in the same session, the market is unstable; stand aside.']
+candle: >-
+  A fast wick through the obvious level with a close back inside, often on rising range.
+structure: >-
+  The hunted level is an obvious swing; the hunt does not break structure, it takes the stops behind it.
+mtf:
+  band: scalp
+  notes:
+    M15: >-
+      Mark the obvious level: the previous day's high or low, the session extreme or a round number near price.
+    M5: >-
+      Read the hunt here: the speed of the run, how far beyond the level it reaches and the first close back inside.
+relationships:
+  chaining: >-
+    An M5 stop hunt at the New York open is often the H1 sweep that ends the London move; the M5 shift is the entry.
+prerequisites: [engineered-buy-side-liquidity, engineered-sell-side-liquidity]
+related: [liquidity-sweeps, engineered-session-liquidity, false-breakouts, engineered-inducement]
+difficulty: 2
+minutes: 10

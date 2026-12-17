@@ -1,0 +1,39 @@
+title: Engineered Reaction Points
+noun: reaction point
+aliases: [reaction level, engineered support and resistance]
+domains: [market-manipulation, institutional-order-flow, trade-execution]
+summary: >-
+  A PD array where price is made to react: an order block or gap with a minor pool just beyond it. Price grabs the pool,
+  taps the array and resumes; the reaction is where the defended position is added to.
+rulebookRefs: [classification.grab]
+classification:
+  primary: grab
+  intent: defend
+  intentNote: >-
+    A participant with a position defends the level it was built from. When price returns, a shallow grab of the pool
+    just beyond the array fills more orders, and the defence shows as a sharp reaction.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 2], expansion: [1, 2.5] }
+  failures:
+    - [
+        Close through the array,
+        'A body closing through the order block or gap means the defence failed; the array is invalidated.',
+      ]
+    - [Third return, 'Each return weakens the defence; by the third visit the array is often broken.']
+    - [No originating displacement, 'An array that did not come from displacement has nothing to defend.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the PD arrays that started the last displacement; those are the candidate reaction points.
+    M5: >-
+      Watch the return: a shallow grab of the minor pool just beyond the array and a close back in favour.
+relationships:
+  confluence: >-
+    A reaction point that sits at the 62 to 79 percent retracement of the leg, in the right half of the range, is the
+    strongest version.
+prerequisites: [liquidity-grabs, engineered-order-blocks]
+related: [engineered-order-blocks, liquidity-grabs, engineered-fair-value-gaps, engineered-mitigation-blocks]
+difficulty: 3
+minutes: 12

@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is the minimum fair value gap size under rulebook v1?
+  options:
+    - [a, 0.1 ATR]
+    - [b, 1 ATR, 'Far too large.']
+    - [c, Any visible gap, 'The rulebook sets a minimum.']
+    - [d, 10 pips, 'The rule is in ATR, not pips.']
+  answer: a
+  explanation: Rulebook `detection.fvg.minGapAtr` is 0.1.
+  level: remember
+- type: true-false
+  stem: The stop on a fair value gap entry after a sweep belongs just beyond the gap.
+  answer: false
+  explanation: It belongs beyond the sweep's extreme, the real invalidation.
+  level: apply
+- type: single-choice
+  stem: What makes a fair value gap engineered?
+  options:
+    - [a, It comes from the displacement after a liquidity take]
+    - [b, It is larger than 1 ATR, 'Size is not the criterion.']
+    - [c, It forms on H4, 'Any timeframe.']
+    - [d, It forms at a round number, 'Not the criterion.']
+  answer: a
+  explanation: The liquidity event gives the gap its purpose.
+  level: understand
+- type: single-choice
+  stem: What reference level inside the gap is used for entries?
+  options:
+    - [a, 'The 50 percent level, the consequent encroachment']
+    - [b, The far edge, 'That is closer to the invalidation of the gap.']
+    - [c, The open of the middle candle, 'Not the house reference.']
+    - [d, Equilibrium of the range, 'Different reference.']
+  answer: a
+  explanation: Many returns stop at the gap's midpoint.
+  level: apply

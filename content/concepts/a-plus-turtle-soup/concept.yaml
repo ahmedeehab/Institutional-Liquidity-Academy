@@ -1,0 +1,53 @@
+title: A+ Turtle Soup
+noun: A+ turtle soup
+aliases: [turtle soup with daily bias, old low turtle soup, A+ false break fade]
+domains: [ict-concepts, market-manipulation, trade-execution]
+summary: >-
+  Turtle soup with every A+ gate: in a rising daily market an old external low is run by one pin-bar candle in the
+  London killzone after a minor low goes first, and the first gap of the shift is bought deep. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    An old low collects weeks of stops and breakdown entries. Running it in one candle fills a large buy order against
+    all of them, and with the daily trend up the breakdown has nothing behind it.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.15, 0.5], resolution: [1, 2], expansion: [2, 3.5] }
+  failures:
+    - [Close below the old low, 'A body closing below the old low is a breakdown, not a turtle soup.']
+    - [Fresh low, 'A low only a few bars old holds few orders and is minor liquidity.']
+    - [Daily trend down, 'In a falling daily market old lows break for real.']
+candle: >-
+  One candle runs the old low and closes back above it with a long lower wick: a pin bar.
+structure: >-
+  An old external low is swept; the shift that follows breaks the last lower high.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    H4: Mark lows older than 20 bars; those are the soup.
+    M15: Read the pin bar's close, then trade the first gap of the shift.
+model:
+  window: The London killzone, 02:00 to 05:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M15 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - An old external low (20 bars or more) has a minor low above it.
+    - The minor low goes first, then one candle runs the old low in London and closes back above.
+    - A shift leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high, at least 3 R away.
+  stop: Below the pin bar's wick.
+  target: The external high.
+  rr: [3, 6]
+grading:
+  upgrades: turtle-soup
+  requires: []
+  windows: []
+prerequisites: [turtle-soup, liquidity-sweeps]
+related: [turtle-soup, a-plus-smt-reversal, a-plus-crt-reversal, false-breakouts]
+difficulty: 3
+minutes: 12

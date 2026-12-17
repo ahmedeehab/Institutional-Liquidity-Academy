@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: When is the Asian session in New York time?
+  options:
+    - [a, '20:00 to 00:00']
+    - [b, '02:00 to 05:00', That is the London killzone.]
+    - [c, '07:00 to 10:00', That is the New York AM killzone.]
+    - [d, '13:30 to 16:00', That is the New York PM session.]
+  answer: a
+  explanation: Asia runs from 20:00 to midnight New York time.
+  level: remember
+- type: single-choice
+  stem: Why does the Asian range matter to the London session?
+  options:
+    - [a, Its high and low are the nearest pools that London runs]
+    - [b, It sets the trend for the week, 'It frames the day, not the week.']
+    - [c, Asia has the most volume, It has the least.]
+    - [d, Its midpoint is the daily open, The midnight open is the reference.]
+  answer: a
+  explanation: The range edges are the first pools of the day.
+  level: understand
+- type: true-false
+  stem: The first break of the Asian range at the London open is the best breakout trade.
+  answer: false
+  explanation: That break is usually the run against the day's direction.
+  level: apply
+- type: single-choice
+  stem: The Asian range is unusually wide. What does it suggest?
+  options:
+    - [a, Part of the day's move is spent; expect smaller targets]
+    - [b, A larger day ahead, Narrow ranges promise larger days.]
+    - [c, No trading in London, London still trades; targets shrink.]
+    - [d, The range will be broken both ways, Not necessarily.]
+  answer: a
+  explanation: Wide Asian ranges leave less for the day.
+  level: analyze

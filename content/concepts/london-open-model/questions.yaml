@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the London open killzone?
+  options:
+    - [a, '02:00 to 05:00 New York time']
+    - [b, '07:00 to 10:00 New York time', 'That is New York AM.']
+    - [c, '20:00 to 00:00 New York time', 'That is Asia.']
+    - [d, '10:00 to 12:00 New York time', 'That is the London close.']
+  answer: a
+  explanation: London's killzone is 02:00 to 05:00 New York time.
+  level: remember
+- type: single-choice
+  stem: London wicks below the Asian low and closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The Asian low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A London run in the direction of the daily bias is the model's setup.
+  answer: false
+  explanation: The run against the bias is the setup; with the bias it is continuation.
+  level: understand
+- type: single-choice
+  stem: What is the first target?
+  options:
+    - [a, The other side of the Asian range]
+    - [b, The London run's extreme, 'That is the stop.']
+    - [c, The midnight open, 'A reference, not the target.']
+    - [d, The weekly high, 'Too far for this model.']
+  answer: a
+  explanation: The opposite Asian side holds the next stops.
+  level: apply

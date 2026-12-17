@@ -1,0 +1,11 @@
+title: Sell-side swept, then the internal high closed through
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: external, label: the external low }
+  - build: { id: internal, pattern: swing-high, side: buy-side, tier: internal, label: the internal high }
+  - take: { id: mss, target: low, hybrid: [sweep, breakout], label: the sweep and the shift }
+  - displace: { id: expansion, direction: up, strength: 2.0, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

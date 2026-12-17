@@ -1,0 +1,14 @@
+title: In an uptrend the pullback takes a low in one market while its twin holds a higher low
+orientation: follow-condition
+instrument: fx-major
+correlated: true
+structure: true
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the trend leg }
+  - build: { id: pullback, pattern: swing-low, side: sell-side, tier: internal, bars: 14, label: the pullback low }
+  - take:
+      { id: take, target: pullback, resolution: sweep, penetration: [0.2, 0.6], label: the low only one market takes }
+  - smt: { id: smt, extreme: low, leader: primary, label: the SMT continuation }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

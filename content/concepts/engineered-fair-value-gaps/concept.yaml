@@ -1,0 +1,45 @@
+title: Engineered Fair Value Gaps
+noun: fair value gap
+aliases: [FVG, imbalance gap]
+domains: [smart-money-concepts, ict-concepts, institutional-order-flow]
+summary: >-
+  A three-candle gap left by the displacement that follows a liquidity take. Price usually returns to it before the
+  move continues, which makes it the standard entry after a sweep and shift.
+rulebookRefs: [detection.fvg, classification.sweep]
+classification:
+  primary: sweep
+  intent: rebalance
+  intentNote: >-
+    The displacement after a sweep delivers in one direction only and leaves a gap. The return to it offers the skipped
+    prices; the participant who swept the pool adds there before the delivery continues.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [No liquidity taken first, 'A gap without a prior sweep has no engineered origin; it fails more often.']
+    - [
+        Close through the gap,
+        'A body closing through the far side of the gap invalidates it; it may become an inverse gap.',
+      ]
+    - [Gap too small, 'Gaps under 0.1 ATR are noise under the house rule.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the gap left by the shift after the sweep and its 50 percent level, the consequent encroachment.
+    M5: >-
+      Refine the entry inside the M15 gap: the first M5 close back in the shift's direction.
+relationships:
+  nesting: >-
+    An M15 gap often contains M1 and M5 gaps; the deepest one that holds is the refined entry.
+prerequisites: [liquidity-sweeps]
+related:
+  [delivery-imbalances, engineered-inverse-fair-value-gaps, engineered-order-blocks, external-to-internal-transfers]
+difficulty: 2
+minutes: 12
+candle: >-
+  Three candles inside a displacement leg: the first candle's wick and the third candle's wick do not overlap, leaving
+  a gap of at least 0.1 ATR across the middle candle's body.
+structure: >-
+  The gap sits inside the displacement that shifts structure after the sweep; the return into it is a pullback that
+  should not close through its far side.

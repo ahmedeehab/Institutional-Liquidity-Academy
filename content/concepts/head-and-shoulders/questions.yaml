@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What completes a head and shoulders top?
+  options:
+    - [a, A candle closing through the neckline]
+    - [b, The right shoulder forming, 'Not until the neckline closes through.']
+    - [c, The head running the left shoulder, 'That is the sweep, not the completion.']
+    - [d, A doji at the right shoulder, 'Candles alone do not complete it.']
+  answer: a
+  explanation: The close through the neckline is the decision.
+  level: remember
+- type: single-choice
+  stem: What is the head's run above the left shoulder in liquidity terms?
+  options:
+    - [a, A sweep of the buy stops above the left shoulder]
+    - [b, A breakout, 'It fails and comes back.']
+    - [c, A reclaim, 'Nothing was closed beyond first.']
+    - [d, Nothing, 'It takes the left shoulder.']
+  answer: a
+  explanation: The head runs the stops above the left shoulder and fails.
+  level: understand
+- type: true-false
+  stem: The stop for a head and shoulders short goes above the head.
+  answer: false
+  explanation: The house stop sits beyond the right shoulder; the head is the wide version.
+  level: apply
+- type: single-choice
+  stem: A displacement candle closes 0.6 ATR below the neckline and the retest holds. How is the neckline event classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It stayed beyond.']
+  answer: a
+  explanation: A close beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

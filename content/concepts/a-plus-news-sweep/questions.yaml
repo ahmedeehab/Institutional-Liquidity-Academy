@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: When can this setup be graded?
+  options:
+    - [a, After the release candle closes]
+    - [b, At 08:29, 'Nothing has happened yet.']
+    - [c, During the spike, 'The close decides the class.']
+    - [d, After the target, 'The grade is about the entry.']
+  answer: a
+  explanation: The release candle's close decides whether the take is a sweep.
+  level: understand
+- type: single-choice
+  stem: The 08:30 candle spikes through the equal highs and closes back below them. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'Equal highs are a main pool.']
+  answer: a
+  explanation: Through the highs and closed back below is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A release before the entry costs the calendar point.
+  answer: false
+  explanation: The calendar point is about releases while the trade is open; this one comes before the entry.
+  level: evaluate
+- type: single-choice
+  stem: Why must the equal highs be built in premium?
+  options:
+    - [a, So the short is sold from premium with the target far below]
+    - [b, The rubric names premium highs, 'It measures location and reward.']
+    - [c, To make SMT, 'SMT is about a twin.']
+    - [d, It does not matter, 'It decides the reward.']
+  answer: a
+  explanation: Highs in premium leave room to the external low, which the reward gates need.
+  level: analyze

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which gate does this model add to the house rubric?
+  options:
+    - [a, Clearing the inducement first]
+    - [b, SMT divergence, 'SMT is an extra here, not a gate.']
+    - [c, A news release, 'News is not part of the model.']
+    - [d, A breakout, 'The take is a sweep.']
+  answer: a
+  explanation: The IDM run into the block is what the model is built on, so inducement is a gate.
+  level: remember
+- type: single-choice
+  stem: The IDM is wicked 0.3 ATR into the H1 block and the M15 candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'It ran into a point of interest.']
+  answer: a
+  explanation: Through the IDM and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: An M5 shift that forms before price reaches the H1 block still makes the setup A+.
+  answer: false
+  explanation: The shift must form inside the block; before it, nothing confirms the block.
+  level: evaluate
+- type: single-choice
+  stem: Every gate is met except the daily bias. What is the best possible grade?
+  options:
+    - [a, 'B: one gate missing']
+    - [b, A+, 'A missed gate rules out A and A+.']
+    - [c, A, 'A needs every gate.']
+    - [d, 'C: no trade', 'One missed gate with enough points is a B.']
+  answer: a
+  explanation: One missed gate caps the grade at B, however many extras are met.
+  level: analyze

@@ -1,0 +1,37 @@
+title: Balanced Price Range (BPR)
+noun: balanced price range
+aliases: [BPR, overlapping fair value gaps, balanced range]
+domains: [ict-concepts, institutional-delivery-models, smart-money-concepts]
+summary: >-
+  Where a bearish fair value gap and a bullish one overlap: the same prices were offered one way, then the other. It
+  forms when a break is reclaimed with energy. Classified as a reclaim.
+rulebookRefs: [detection.fvg, classification.reclaim]
+classification:
+  primary: reclaim
+  intent: rebalance
+  intentNote: >-
+    A breakdown offers prices only to sellers; a reclaim through the same prices offers them only to buyers. Where the
+    two overlap, both sides have been served, so the range is balanced, and the participant who reclaimed the level
+    often defends it on the first return.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 1.4], resolution: [2, 6], expansion: [1.5, 3.5] }
+  failures:
+    - [Overlap too thin, 'An overlap under 0.05 ATR is noise; the two gaps barely touch.']
+    - [Close back through the range, 'A close back through the BPR after the retest means the reclaim failed.']
+    - [No reclaim, 'Two overlapping gaps without a level reclaimed between them is a whipsaw, not a balanced range.']
+candle: >-
+  An impulsive leg down leaves a bearish gap; within a few candles, an impulsive leg up through the same prices leaves a
+  bullish gap. The overlap is the BPR.
+structure: >-
+  The level broken by the first leg is reclaimed by the second: structure returns to where it was, with the BPR as its
+  new support.
+mtf:
+  band: intraday
+  notes:
+    H1: A BPR on H1 is a strong support or resistance band for M15 entries.
+    M15: Mark both gaps and shade their overlap; the retest of the overlap is the entry.
+prerequisites: [liquidity-reclaims, displacement]
+related: [engineered-inverse-fair-value-gaps, engineered-fair-value-gaps, consequent-encroachment, volume-imbalances]
+difficulty: 3
+minutes: 12

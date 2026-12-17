@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In this model, what are the steps of the sell program?
+  options:
+    - [a, The inducement taken before the main sweep]
+    - [b, The target, 'The target is the original consolidation.']
+    - [c, The entry, "The entry is the buy program's gap."]
+    - [d, The stop, 'The stop is below the reversal.']
+  answer: a
+  explanation: Each step takes a low; together they are the inducement in front of the external low.
+  level: understand
+- type: single-choice
+  stem: The external low is wicked and closed back above while the twin holds. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "It is the program's main pool."]
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A market maker reversal without SMT at the final low can still grade A+ in this model.
+  answer: false
+  explanation: SMT is this model's own gate; missing it caps the grade at B.
+  level: evaluate
+- type: single-choice
+  stem: Where is the final target?
+  options:
+    - [a, The original consolidation]
+    - [b, The first step's high, 'That is a partial.']
+    - [c, The final low, 'That is the stop.']
+    - [d, The midnight open, 'A reference, not the draw.']
+  answer: a
+  explanation: The buy program returns to where the sell program began.
+  level: remember

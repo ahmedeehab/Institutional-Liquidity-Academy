@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes a three-candle pivot a swing under rulebook v1?
+  options:
+    - [a, The move away from it reaches 1.5 ATR on that timeframe]
+    - [b, Every pivot is a swing, 'Pivots inside a leg are filtered out as noise.']
+    - [c, It must be touched twice, 'Two touches make equal highs or lows.']
+    - [d, It must form in a killzone, 'Time does not define a swing.']
+  answer: a
+  explanation: The intermediate zigzag (detection.zigzagAtr) is 1.5 ATR; smaller pivots are noise on that timeframe.
+  level: remember
+- type: single-choice
+  stem: A new swing high forms above the previous swing high. How is it labelled?
+  options:
+    - [a, HH]
+    - [b, LH, 'A lower high is below the previous high.']
+    - [c, HL, 'HL labels lows.']
+    - [d, BOS, 'BOS labels a break, not a swing.']
+  answer: a
+  explanation: A high above the previous high on the same timeframe is a higher high.
+  level: remember
+- type: true-false
+  stem: Because stops rest just beyond a swing, the swing is as likely to be run as to hold.
+  answer: true
+  explanation: A swing is a pool of orders, not a wall; what happens there depends on the draw on liquidity.
+  level: understand
+- type: single-choice
+  stem: Price wicks 0.4 ATR above an external swing high and the M15 candle closes back below it. What is it?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close beyond.']
+    - [c, A grab, 'The swing is external and the move reverses.']
+    - [d, A reclaim, 'A reclaim needs a close beyond first.']
+  answer: a
+  explanation: External, wick only, back inside on the same bar is the sweep profile.
+  level: apply
+  classification: sweep

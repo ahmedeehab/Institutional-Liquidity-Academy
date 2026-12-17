@@ -1,0 +1,10 @@
+title: An internal low grabbed on the way to the external high
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: ext, pattern: swing-high, side: buy-side, tier: external, label: the external high }
+  - build: { id: int, pattern: swing-low, side: sell-side, tier: internal, label: the internal low }
+  - take: { id: grab, target: int, resolution: grab, label: the internal grab }
+  - displace: { id: leg, direction: up, strength: 2.2, break: internal }
+  - deliver: { id: target, target: ext, label: the external high }

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which gates does this model add?
+  options:
+    - [a, SMT and confluence]
+    - [b, Inducement and the London window, 'Neither is a model gate here.']
+    - [c, A news release, 'Not part of the model.']
+    - [d, None, 'It adds two.']
+  answer: a
+  explanation: The divergence and the breaker-gap overlap are both gates for this model.
+  level: remember
+- type: single-choice
+  stem: The external high is wicked in one market and closed back below while the twin holds. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'The external high is the main pool.']
+  answer: a
+  explanation: Through the high and closed back below is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: When no gap overlaps the breaker, the setup is still an A+ unicorn.
+  answer: false
+  explanation: Without the overlap the confluence gate is missed and it is not a unicorn.
+  level: evaluate
+- type: single-choice
+  stem: Why is the overlap a better zone than the breaker alone?
+  options:
+    - [a, It is smaller and has two reasons to hold]
+    - [b, It is always deeper, 'Not always.']
+    - [c, It removes the need for a stop, 'Every trade needs one.']
+    - [d, It replaces SMT, 'SMT is still a gate.']
+  answer: a
+  explanation: Two arrays in one place make a small zone with a tight stop.
+  level: analyze

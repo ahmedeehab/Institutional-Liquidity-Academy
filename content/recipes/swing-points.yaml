@@ -1,0 +1,10 @@
+title: A swing high's stops run, then a lower high
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: external, label: the swing high }
+  - take: { id: take, target: high, resolution: sweep, label: the run of the swing high }
+  - displace: { id: shift, direction: down, strength: 2.4 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

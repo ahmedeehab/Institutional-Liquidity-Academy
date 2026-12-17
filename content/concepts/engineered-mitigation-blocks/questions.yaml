@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is missing in a mitigation block that a breaker has?
+  options:
+    - [a, A liquidity sweep before the structure break]
+    - [b, A structure break, 'Both need one.']
+    - [c, An order block, 'Both come from a failed block.']
+    - [d, Displacement, 'Both need it.']
+  answer: a
+  explanation: The failure swing never takes the previous high's liquidity.
+  level: remember
+- type: true-false
+  stem: Mitigation blocks are usually stronger than breakers.
+  answer: false
+  explanation: Without the sweep fewer traders are trapped, so they are weaker.
+  level: understand
+- type: single-choice
+  stem: Why does price react at a mitigation block?
+  options:
+    - [a, Trapped buyers exit at break-even when price returns to their entry]
+    - [b, New buyers arrive, 'The reaction is supply.']
+    - [c, A sweep happens there, 'No sweep is involved.']
+    - [d, The block is a round number, 'Not the reason.']
+  answer: a
+  explanation: They mitigate their losses, and that supply caps the retrace.
+  level: understand
+- type: single-choice
+  stem: How is the break of the low in a mitigation-block setup classified?
+  options:
+    - [a, Breakout]
+    - [b, Sweep, 'The low is broken and accepted.']
+    - [c, Grab, 'It is not shallow and does not continue the prior flow.']
+    - [d, Reclaim, 'Price does not return inside.']
+  answer: a
+  explanation: Closes beyond with displacement and no return.
+  level: apply
+  classification: breakout

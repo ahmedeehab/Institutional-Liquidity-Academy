@@ -1,0 +1,19 @@
+title: The morning high is swept in the London close and the afternoon reverses
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: am, direction: up, strength: 2.2, session: ny-am+30, break: none, label: the morning rally }
+  - build:
+      { id: high, pattern: swing-high, side: buy-side, tier: internal, touches: 1, bars: 16, label: the morning high }
+  - take:
+      {
+        id: take,
+        target: high,
+        resolution: sweep,
+        session: london-close+15,
+        penetration: [0.15, 0.5],
+        label: the London close sweep,
+      }
+  - displace: { id: shift, direction: down, strength: 2.0, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: swing-low }

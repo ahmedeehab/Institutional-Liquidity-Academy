@@ -1,0 +1,49 @@
+title: BPR Entry
+noun: BPR entry
+aliases: [balanced price range entry, overlap of gaps entry]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  A breakdown leaves a bearish gap and the reclaim leaves a bullish one; where they overlap is a balanced price range.
+  The entry is a limit at its midpoint on the return. The reclaim that builds it is classified as a reclaim.
+rulebookRefs: [classification.reclaim, detection.fvg]
+classification:
+  primary: reclaim
+  hybridSequence: null
+  intent: rebalance
+  intentNote: >-
+    The breakdown and the reclaim both delivered price in one direction only. Their overlap is the one area offered to
+    both sides, and the participant who reclaimed the level defends it on the return.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.8], resolution: [1, 4], expansion: [1.6, 3] }
+  failures:
+    - [No overlap, 'Without an overlap of the two gaps there is no balanced range.']
+    - [Body below the range, 'A close below the overlap means the reclaim failed.']
+    - [Second breakdown, 'A new close below the low ends the reclaim.']
+candle: >-
+  A displacement candle down, a displacement candle back up; their gaps overlap. The return wicks into the overlap.
+structure: >-
+  A close below the low, a close back above it: the low is reclaimed. The overlap of the two legs' gaps sits around the
+  reclaimed level.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the reclaimed level on H1.
+    M15: Draw both gaps and their overlap; rest the limit at its midpoint.
+model:
+  window: Any killzone.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - Price closes below a low, then closes back above it.
+    - Both legs leave fair value gaps.
+    - The gaps overlap; the overlap is the balanced price range.
+    - A limit at the overlap's midpoint, the stop below the reclaim's low.
+    - The target is the next buy-side pool.
+  stop: Below the low of the breakdown.
+  target: The next buy-side pool above the reclaim.
+  rr: [2, 4]
+prerequisites: [balanced-price-range, liquidity-reclaims]
+related: [balanced-price-range, liquidity-reclaims, fvg-ce-entry, ifvg-entry]
+difficulty: 3
+minutes: 12

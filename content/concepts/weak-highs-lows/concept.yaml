@@ -1,0 +1,35 @@
+title: Weak Highs and Weak Lows
+noun: weak high
+aliases: [weak high, weak low, unprotected high, unprotected low]
+domains: [market-structure, smart-money-concepts, liquidity-engineering]
+summary: 'The swing the trend is expected to take: in an uptrend the latest high, in a downtrend the latest low. It did not produce a break of structure, nobody defends it, and its stops are the next target. Classified as a breakout.'
+rulebookRefs: [detection.swings, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: 'A weak high is the liquidity the trend runs next. It is the unprotected end of the leg: breakout traders and shorts have their stops above it, and the participant who is long lets price run them as the trend continues.'
+  probability: high
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.3, 1.2]
+    resolution: [1, 3]
+    expansion: [1.5, 3.5]
+  failures:
+    - [
+        The strong swing breaks first,
+        'If the protected low breaks before the weak high is taken, the trend has changed.',
+      ]
+    - [Taken and rejected, A wick through the weak high that closes back is a sweep at the draw.]
+    - [Weak high is the draw, 'When the weak high is also the higher-timeframe draw, it may end the move.']
+candle: Often a high formed by small or wicked candles without displacement; when taken, it breaks with a close.
+structure: 'In an uptrend: the latest high (weak) above the protected low (strong). The weak swing is the next target of the trend.'
+mtf:
+  band: intraday
+  notes:
+    H1: Label the latest high weak and the low that broke structure strong.
+    M15: Trade pullbacks toward the weak high; it is the target.
+prerequisites: [swing-points, external-bos]
+related: [strong-highs-lows, buy-side-liquidity, trend-structure, draw-on-liquidity]
+difficulty: 2
+minutes: 10

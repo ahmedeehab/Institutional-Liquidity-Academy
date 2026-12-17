@@ -1,0 +1,7 @@
+- ['Internal liquidity is...', 'Pools inside the dealing range: minor swings and gaps.']
+- ['Usual class of an internal take?', 'Grab: shallow wick, no close beyond, continuation.']
+- ['Fuel or target: internal pools?', 'Fuel. The target is external liquidity.']
+- [
+    'When does an internal grab fail?',
+    'When the swing was really the range edge, or price closes beyond and keeps going.',
+  ]

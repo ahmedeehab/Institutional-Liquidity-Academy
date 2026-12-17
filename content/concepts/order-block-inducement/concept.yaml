@@ -1,0 +1,41 @@
+title: Order Block Inducement
+noun: order block inducement
+aliases: [liquidity behind the OB, decoy order block, OB trap]
+domains: [smart-money-concepts, market-manipulation, engineered-liquidity]
+summary: >-
+  An order block with equal lows just behind it is a decoy. Buyers at the block rest stops under it, next to the
+  equal-low stops. Price taps the block, closes through it and sweeps the equal lows. The reversal comes from the
+  sweep, not the block. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.equalLevels]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    A visible order block attracts buyers whose stops sit just below it. With equal lows a little lower, the two sets
+    of stops form one pool. The participant lets the block fail to take both, filling its buying at the sweep.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.6], resolution: [1, 3], expansion: [1.6, 3] }
+  failures:
+    - [
+        The block holds,
+        'A strong reaction from the block before the equal lows are taken leaves them as the next target.',
+      ]
+    - [Closes below the equal lows, 'Acceptance below the equal lows turns the sweep into a breakdown.']
+    - [Nothing behind the block, 'Without a pool behind it, a failed block is just a failed block.']
+candle: >-
+  The block is tapped with a small reaction, then a larger candle closes below it; the sweep of the equal lows is a
+  wick that closes back above them.
+structure: >-
+  Equal lows, a break of structure that leaves an order block just above them, a pullback that fails the block and
+  sweeps the equal lows. The sweep is the pullback's real low.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 order block and any equal lows within an ATR below it.
+    M15: Watch the M15 close through the block; the sweep of the equal lows is the trigger.
+prerequisites: [engineered-order-blocks, engineered-equal-lows]
+related: [extreme-poi, equal-level-inducement, engineered-order-blocks, engineered-breakers]
+difficulty: 4
+minutes: 13

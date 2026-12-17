@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What are the three reasons at the entry?
+  options:
+    - ['a', 'The swept external low, the 62 to 79% band and the order block']
+    - ['b', 'Three indicators', 'The reasons are liquidity, displacement and an array.']
+    - ['c', 'Three timeframes', 'Timeframes are not reasons.']
+    - ['d', 'Three touches of the low', 'That is a pool, not a confluence.']
+  answer: a
+  explanation: Liquidity taken, the band of the impulse and the array where orders were filled.
+  level: understand
+- type: single-choice
+  stem: The external low is wicked in London and the candle closes back above. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The external low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: Confluence is an extra in this model.
+  answer: false
+  explanation: The model adds confluence as its own gate.
+  level: remember
+- type: single-choice
+  stem: Where is the limit placed?
+  options:
+    - [a, 'At 70.5% of the impulse']
+    - [b, 'At 50% of the impulse', 'That is equilibrium.']
+    - [c, "At the block's top edge", 'Too shallow.']
+    - [d, "At the sweep's low", 'That is the stop.']
+  answer: a
+  explanation: The model's limit is 70.5%, inside the band.
+  level: remember

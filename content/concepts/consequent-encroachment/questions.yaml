@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is consequent encroachment?
+  options:
+    - [a, The midpoint of a fair value gap]
+    - [b, "The gap's far edge", 'That is the invalidation, not the midpoint.']
+    - [c, The 50% of the dealing range, 'That is equilibrium.']
+    - [d, The 62% to 79% band, 'That is the OTE band.']
+  answer: a
+  explanation: CE is the halfway point between the gap's top and bottom.
+  level: remember
+- type: true-false
+  stem: A wick through the midpoint of a fair value gap invalidates it.
+  answer: false
+  explanation: The house rule judges the midpoint by candle bodies; wicks may reach through.
+  level: understand
+- type: single-choice
+  stem: What is the first sign that a fair value gap is failing?
+  options:
+    - [a, A candle body closing through its midpoint against the leg]
+    - [b, A wick into the gap, 'Wicks into a gap are expected.']
+    - [c, A small candle in the gap, 'Size alone says nothing.']
+    - [d, Time spent in the gap, 'Closes matter, not time.']
+  answer: a
+  explanation: A body through the midpoint shows the gap is not being defended.
+  level: understand
+- type: single-choice
+  stem: During the return, price runs a short-term low by 0.1 ATR at the midpoint and closes back above it. How is it classified?
+  options:
+    - [a, A grab]
+    - [b, A sweep, 'The low is internal and the leg continues.']
+    - [c, A breakout, 'There was no close below.']
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: Shallow, internal and continuing is the grab profile.
+  level: apply
+  classification: grab

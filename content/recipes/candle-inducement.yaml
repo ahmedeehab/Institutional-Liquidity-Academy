@@ -1,0 +1,9 @@
+title: The low of the mother bar invites stops and is run before the move higher
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: bar, pattern: inside-bar, side: sell-side, touches: 2, label: the inducing candle }
+  - take: { id: take, target: bar.low, resolution: sweep, penetration: [0.15, 0.5], label: the run of the candle low }
+  - displace: { id: shift, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

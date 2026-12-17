@@ -1,0 +1,33 @@
+title: Liquidity Chains
+noun: liquidity chain
+aliases: [liquidity chain, chained pools, pool-to-pool delivery]
+domains: [liquidity-engineering, institutional-order-flow, institutional-delivery-models]
+summary: 'A sequence of pools linked by delivery: each run supplies the orders to reach the next pool, until price arrives at the higher-timeframe draw. Reading the chain shows which link comes next and where it ends. Classified as a sweep.'
+rulebookRefs: [liquidityScore, classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: Size is built in stages. Each pool taken fills part of the position and becomes the base of the next leg, so the delivery moves from link to link until the draw is reached.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3.5]
+  failures:
+    - [A link holds, 'If price cannot take the next pool, the chain is broken and the draw is in doubt.']
+    - [Accepted back below, Closes back below a link already taken end the chain.]
+    - [No final draw, A chain without a higher-timeframe objective has no end to trade toward.]
+candle: Each link is taken with a wick or a strong body; between links, small pullbacks into gaps.
+structure: A staircase of breaks of structure, each starting at the pool just taken.
+mtf:
+  band: intraday
+  notes:
+    H4: 'Mark the final link: the higher-timeframe draw.'
+    H1: 'List the pools between price and the draw: those are the links.'
+    M15: Join after a link is run against the chain and price shifts toward the next one.
+prerequisites: [draw-on-liquidity, liquidity-delivery]
+related: [liquidity-cascades, liquidity-harvesting, liquidity-stacking, internal-to-external-transfers]
+difficulty: 3
+minutes: 14

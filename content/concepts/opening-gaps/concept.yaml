@@ -1,0 +1,36 @@
+title: Opening Gaps (NDOG and NWOG)
+noun: opening gap
+aliases: [NDOG, NWOG, new day opening gap, new week opening gap]
+domains: [ict-concepts, session-behavior, institutional-delivery-models]
+summary: >-
+  The gap between the last price before a market reopens and the first price after it: a new day opening gap at the
+  daily reopen, a new week opening gap over the weekend. Its midpoint is defended on the return. Classified as a grab.
+rulebookRefs: [classification.grab]
+classification:
+  primary: grab
+  intent: rebalance
+  intentNote: >-
+    Prices inside an opening gap never traded. The market returns into the gap to offer them, and the participant who
+    wants the gap's direction uses the return to take the stops of traders who faded the open, near its midpoint.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 4], expansion: [1, 3] }
+  failures:
+    - [Gap filled completely, 'A close through the whole gap means the open was rejected; the gap no longer supports.']
+    - [Gap too small, 'A gap no larger than the spread and normal noise is not a reference.']
+    - [Wrong market, 'Spot FX trades through the daily reopen; daily gaps are a feature of index and other futures.']
+candle: >-
+  The first candle after the reopen opens away from the last close; later candles return into the gap with small bodies
+  and wick toward its midpoint.
+structure: >-
+  The gap's edges and midpoint act as levels for days or weeks; price holds above the midpoint of a bullish gap while
+  the bias is up.
+mtf:
+  band: swing
+  notes:
+    D1: Mark the new week opening gap; it frames the week.
+    M15: Watch the return into the gap; the grab near its midpoint is the trigger.
+prerequisites: [consequent-encroachment]
+related: [volume-imbalances, consequent-encroachment, engineered-session-liquidity, liquidity-voids]
+difficulty: 3
+minutes: 12

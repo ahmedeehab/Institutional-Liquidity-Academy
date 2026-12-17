@@ -1,0 +1,32 @@
+title: Strong Highs and Strong Lows
+noun: strong low
+aliases: [strong high, strong low, protected high, protected low]
+domains: [market-structure, smart-money-concepts, risk-management]
+summary: 'The protected swing: in an uptrend, the low that produced the last break of structure; in a downtrend, the high. Pullbacks may run the internal liquidity above it, but while it holds the trend holds. Classified as a sweep.'
+rulebookRefs: [detection.swings, classification.sweep]
+classification:
+  primary: sweep
+  intent: defend
+  intentNote: The participant who drove the break defends the swing his position was built from. Pullbacks are allowed to run the internal pools above it for more size, but the strong low itself is where the position is invalidated, so it is protected.
+  probability: high
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [A close below the strong low, 'The protected swing failed: the structure changed.']
+    - [Not the producing swing, A low that did not produce a break is not strong; it can be run.]
+    - [Deep pullback with no reaction, A slow grind into the strong low weakens it.]
+candle: The pullback runs the internal low above the strong low with a wick, then closes back up with a strong body.
+structure: The strong low produced the external break; internal swings above it are inducement for the pullback.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the low that produced the last external break: the strong low.'
+    M15: Buy the pullback after it runs the internal liquidity above the strong low.
+prerequisites: [swing-points, external-bos]
+related: [weak-highs-lows, inducement-idm, valid-pullback, market-structure-shift]
+difficulty: 2
+minutes: 12

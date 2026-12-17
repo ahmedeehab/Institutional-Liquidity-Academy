@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Where is discount?
+  options:
+    - [a, Below the 50% level of the dealing range]
+    - [b, Below the previous day's low, 'That is a pool, not a zone.']
+    - [c, Anywhere below current price, 'Discount is measured from the range.']
+    - [d, Inside any order block, 'Order blocks can sit in either half.']
+  answer: a
+  explanation: Discount is the lower half of the dealing range.
+  level: remember
+- type: true-false
+  stem: Buying a sell-side sweep in discount is preferred over buying the same sweep in premium.
+  answer: true
+  explanation: The cheaper location gives more reward to the buy-side pools in premium.
+  level: understand
+- type: single-choice
+  stem: What redraws the dealing range and cancels the discount read?
+  options:
+    - [a, A close below the dealing range low]
+    - [b, A wick below the range low, 'A wick can be a sweep.']
+    - [c, A rally to equilibrium, 'That stays inside the range.']
+    - [d, The New York open, 'Sessions do not redraw the range.']
+  answer: a
+  explanation: Acceptance below the range low creates a new swing low and a new range.
+  level: apply
+- type: multi-select
+  stem: Which details make a discount sweep buy stronger?
+  options:
+    - [a, The pool sits in the lower quarter of the range]
+    - [b, The daily draw points to premium]
+    - [c, The correlated market holds above its own low]
+    - [d, The range low closed below twice yesterday, 'That would have redrawn the range.']
+  answer: [a, b, c]
+  explanation: Deep discount, an aligned draw and SMT divergence support the buy; closes below cancel the read.
+  level: analyze

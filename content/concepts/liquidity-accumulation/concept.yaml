@@ -1,0 +1,42 @@
+title: Liquidity Accumulation
+noun: accumulated pool
+aliases: [pool build-up, resting order build-up]
+domains: [liquidity-engineering, institutional-order-flow, market-structure]
+summary: >-
+  Sell-side orders pile up under a level the longer price respects it: every test adds stops below. The pool grows with
+  time and touches until a buyer sweeps it to accumulate a position at a discount.
+rulebookRefs: [liquidityScore, classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    A buyer who needs size benefits from waiting while the pool below a level grows. The more often the level holds, the
+    more stops sit beneath it, and the larger the position the eventual sweep can fill.
+  probability: moderate
+  reliability: high
+  volatility: { regime: low, penetration: [0.1, 0.6], resolution: [1, 4], expansion: [2, 4] }
+  failures:
+    - [Taken before it matures, 'A sweep after only one or two tests fills little; the reaction is small.']
+    - [
+        Accepted below,
+        'Closes below the matured level with displacement mean the accumulated orders fuelled a breakdown.',
+      ]
+    - [
+        Level in premium,
+        'Sell-side accumulating in the upper half of the range is more often a target than a launch point.',
+      ]
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Note how long the level has held on the daily chart; age adds to the liquidity score.
+    H1: >-
+      Count every test of the level and how close each came; touches and equality are the largest score weights.
+relationships:
+  stacking: >-
+    A level that has held on H1 for days and coincides with a daily low has accumulated two pools; its sweep is deep
+    and the reversal large.
+prerequisites: [engineered-sell-side-liquidity]
+related: [accumulation-campaigns, liquidity-distribution, engineered-equal-lows, engineered-discount-liquidity]
+difficulty: 3
+minutes: 14

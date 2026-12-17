@@ -1,0 +1,10 @@
+title: Three drives up, the third sweeping the second
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: drives, pattern: three-drives, side: buy-side, bars: 48, label: the first two drives }
+  - take: { id: third, target: drives, resolution: sweep, label: the third drive }
+  - displace: { id: shift, direction: down, strength: 2.4 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

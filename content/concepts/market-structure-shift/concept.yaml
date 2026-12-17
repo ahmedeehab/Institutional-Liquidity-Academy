@@ -1,0 +1,48 @@
+title: Market Structure Shift (MSS)
+noun: market structure shift
+aliases: [MSS, shift in market structure, sweep and shift]
+domains: [market-structure, ict-concepts, market-manipulation]
+summary: >-
+  A sweep of external liquidity followed within ten bars by a displacement that closes through the opposite internal
+  swing. The sweep supplies the fill and the shift proves the reversal. Classified as the hybrid sweep then breakout.
+rulebookRefs: [classification.mssWindowBars, classification.hybrid, classification.sweep, classification.breakout]
+classification:
+  primary: hybrid
+  hybridSequence: [sweep, breakout]
+  intent: transfer
+  intentNote: >-
+    The participant takes the stops beyond an external swing to fill a reversal position, then drives price through the
+    nearest internal swing. The close through that swing traps the traders who sold the sweep and confirms the transfer
+    of control.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.1, 0.9], resolution: [3, 10], expansion: [2, 4] }
+  failures:
+    - [
+        Shift too late,
+        'Rulebook classification.mssWindowBars is 10; a break long after the sweep is ordinary structure, not a shift.',
+      ]
+    - [No displacement, 'A slow drift through the internal swing proves little; the shift needs energy and a gap.']
+    - [
+        The take closed beyond,
+        'If the take closed beyond the external swing it was a breakout, and the later break is a reclaim, not an MSS.',
+      ]
+candle: >-
+  First a wick through the external swing that closes back inside; then one to three full-bodied candles that close
+  through the opposite internal swing and leave a gap.
+structure: >-
+  Structure reverses at the sweep: the internal swing that held the approach is broken, and the swept extreme becomes the
+  new invalidation.
+mtf:
+  band: intraday
+  notes:
+    H1: The sweep should take an H1 pool; the shift on M15 or M5 is the trigger for the H1 reversal.
+    M5: Refine the entry in the shift's fair value gap on M5.
+relationships:
+  chaining: >-
+    The H1 sweep creates the M15 shift, and the M15 shift's gap is where the M5 entry is taken: three timeframes, one
+    chain.
+prerequisites: [liquidity-sweeps, change-of-character]
+related: [change-of-character, break-of-structure, displacement, liquidity-sweeps]
+difficulty: 3
+minutes: 14

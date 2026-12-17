@@ -1,0 +1,42 @@
+title: Volume Imbalances
+noun: volume imbalance
+aliases: [VI, body gap, imbalance between candle bodies]
+domains: [ict-concepts, institutional-order-flow, pattern-recognition]
+summary: >-
+  A gap between the bodies of two consecutive candles whose wicks still overlap: the second opens away from the first
+  one's close. Common in index futures during displacement. Classified as the breakout that leaves it.
+rulebookRefs: [detection.displacement, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    When orders arrive faster than the book can absorb them, the next candle opens away from the last close. The prices
+    between the two bodies traded only in wicks, so the market returns to them, often to the edge of the gap, before
+    the move continues.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.3, 1.2], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Closed through by a body,
+        'If a later candle body closes through the whole imbalance, it has been rebalanced and no longer supports.',
+      ]
+    - [
+        Mistaken for a fair value gap,
+        'Wicks overlap in a volume imbalance and do not in a fair value gap; they are different arrays.',
+      ]
+    - [Imbalance in a quiet market, 'In thin hours a body gap can be a spread artefact rather than order flow.']
+candle: >-
+  Candle two opens above candle one's close (bullish case) while candle one's upper wick reaches above that open: the
+  bodies do not touch, the wicks do.
+structure: >-
+  Imbalances appear inside displacement legs; the leg's structure break is what gives them meaning.
+mtf:
+  band: scalp
+  notes:
+    M15: Volume imbalances are clearest on M15 and M5 in index futures.
+    M5: Use the imbalance's edge or midpoint for the entry on M5.
+prerequisites: [displacement]
+related: [engineered-fair-value-gaps, delivery-imbalances, balanced-price-range, opening-gaps]
+difficulty: 3
+minutes: 11

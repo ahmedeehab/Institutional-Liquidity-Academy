@@ -1,0 +1,11 @@
+title: In an uptrend the latest high is weak and is taken; the low that broke structure holds
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: leg, direction: up, strength: 2.4, break: external, label: the leg that makes its low strong }
+  - build: { id: weak, pattern: swing-high, side: buy-side, tier: external, label: the weak high }
+  - take: { id: take, target: weak, resolution: breakout, label: the weak high taken }
+  - displace: { id: expansion, direction: up, strength: 2.0, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

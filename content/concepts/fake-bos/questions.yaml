@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: How is a false break of structure classified in the house system?
+  options:
+    - [a, A reclaim]
+    - [b, A sweep, 'A sweep has no close beyond.']
+    - [c, A breakout, 'A breakout holds.']
+    - [d, A grab, 'A grab is shallow and has no close beyond.']
+  answer: a
+  explanation: One or more closes beyond the high, then back inside, is a reclaim.
+  level: remember
+  classification: reclaim
+- type: true-false
+  stem: A close beyond a swing high is a break of structure only once it holds a retest.
+  answer: true
+  explanation: Acceptance is shown by the retest; a close back inside turns it into a false break.
+  level: understand
+- type: single-choice
+  stem: Two M15 candles close above the high, then an engulfing candle closes back below and the retest fails. Where is the entry?
+  options:
+    - [a, 'On the retest from below, in the breaker or the next fair value gap']
+    - [b, Above the high on the next close, 'That buys the trap.']
+    - [c, At the higher low, 'That is the first target.']
+    - [d, At the first close beyond, 'That is the inducement.']
+  answer: a
+  explanation: The reclaim and the failed retest define the short; the breaker or gap gives the entry.
+  level: apply
+- type: multi-select
+  stem: Which conditions make a false break of structure more likely?
+  options:
+    - [a, The higher timeframe draws below the high]
+    - [b, Equal highs or a trendline sit under the high]
+    - [c, Strong expansion through the high with gaps, 'Expansion breaks tend to hold.']
+    - [d, A correlated market fails to break its own high]
+  answer: [a, b, d]
+  explanation: Opposing draw, crowded stops and SMT divergence all favour a failed break.
+  level: analyze

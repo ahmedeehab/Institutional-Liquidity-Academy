@@ -1,0 +1,10 @@
+title: Internal low grabbed in a rising leg
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 30, label: the internal low }
+  - take: { id: take, target: pool, resolution: grab, penetration: [0.05, 0.25], within: 2, label: the grab }
+  - displace: { id: resume, direction: up, strength: 2.0, candles: 2 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does compression into a zone often precede a reversal?
+  options:
+    - [a, It keeps buyers out and draws sellers in while accumulation happens]
+    - [b, It shows the zone is weak, 'That is the impression it is built to give.']
+    - [c, It removes all liquidity, 'It builds liquidity on both sides.']
+    - [d, It always ends with news, 'News is not required.']
+  answer: a
+  explanation: The slow approach is cover for accumulation and leaves stops on both sides.
+  level: understand
+- type: single-choice
+  stem: The lower line is run into the order block and the M15 candle closes back inside the compression. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below the line.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The run reached the zone; it was not shallow.']
+  answer: a
+  explanation: Through the line and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The first target after a compression inducement is the top of the compression.
+  answer: true
+  explanation: The compression highs hold the sellers' stops; they are taken first.
+  level: remember
+- type: multi-select
+  stem: Which features distinguish compression from a trend leg down?
+  options:
+    - [a, Overlapping swings]
+    - [b, Shrinking range]
+    - [c, Displacement candles with gaps, 'That is a trend leg.']
+    - [d, Wicks on both sides of most candles]
+  answer: [a, b, d]
+  explanation: Overlap, shrinking range and two-sided wicks are the compression profile.
+  level: analyze

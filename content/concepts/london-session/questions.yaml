@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: When is the London killzone in New York time?
+  options:
+    - [a, '02:00 to 05:00']
+    - [b, '20:00 to 00:00', That is Asia.]
+    - [c, '07:00 to 10:00', That is New York AM.]
+    - [d, '10:00 to 12:00', That is the London close.]
+  answer: a
+  explanation: 'London killzone: 02:00 to 05:00.'
+  level: remember
+- type: single-choice
+  stem: What does London often print in its first hours?
+  options:
+    - [a, The high or low of the day]
+    - [b, The weekly open, That is Sunday.]
+    - [c, The New York range, New York comes later.]
+    - [d, Nothing of note, London is the most active session.]
+  answer: a
+  explanation: London often sets the day's extreme.
+  level: understand
+- type: true-false
+  stem: London's first move is usually the trend of the day.
+  answer: false
+  explanation: It is often the run against it.
+  level: understand
+- type: single-choice
+  stem: London runs the Asian high, then shifts down with displacement. What is the plan?
+  options:
+    - [a, 'Sell the gap of the shift, target the Asian low']
+    - [b, Buy the breakout of the Asian high, The run was the trap.]
+    - [c, Wait for New York, The London setup is complete.]
+    - [d, 'No trade: London is unreliable', This is the classic setup.]
+  answer: a
+  explanation: Run, shift, gap, opposite side.
+  level: apply

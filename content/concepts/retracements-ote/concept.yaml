@@ -1,0 +1,39 @@
+title: Retracements and OTE
+noun: retracement
+aliases: [pullback, optimal trade entry, OTE, Fibonacci retracement, 62 to 79 percent]
+domains: [market-structure, ict-concepts, trade-execution]
+summary: >-
+  The pullback after an impulse. The optimal trade entry is the 62 to 79 percent retracement of the leg, where a
+  short-term low is often grabbed before the move resumes. Classified as a grab.
+rulebookRefs: [classification.grab]
+classification:
+  primary: grab
+  intent: rebalance
+  intentNote: >-
+    After an impulse, the participant who drove it lets price come back so it can add at a discount to the leg. The
+    pullback runs the stops of traders who bought late and refills the participant before the next leg.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [Beyond 100 percent, "A pullback that closes beyond the impulse's origin is a reversal, not a retracement."]
+    - [No impulse to measure, 'OTE is measured on a displacement leg; on a drifting move the levels mean nothing.']
+    - [
+        Shallow pullback in expansion,
+        'In strong expansion price may never reach 62 percent; waiting for OTE misses the move.',
+      ]
+candle: >-
+  The pullback has small, overlapping candles. Inside OTE a wick runs a short-term low and closes back above it, then a
+  full-bodied candle resumes the move.
+structure: >-
+  The retracement stays above the impulse's origin and forms a higher low; the internal low it grabs sits inside the 62
+  to 79 percent band.
+mtf:
+  band: intraday
+  notes:
+    H1: Measure the H1 impulse; its OTE band is where M15 entries are taken.
+    M5: Inside the OTE band, wait for the M5 grab and shift before entering.
+prerequisites: [displacement, dealing-ranges]
+related: [consequent-encroachment, liquidity-grabs, trend-structure, algorithmic-delivery]
+difficulty: 2
+minutes: 12

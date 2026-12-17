@@ -1,0 +1,16 @@
+id: trap
+title: Trap
+summary: An obvious move on the opposite side lures traders first — a break that is reclaimed — before the concept plays out for real.
+description: |
+  Trap examples put a decoy before the real event: price breaks a nearby level on the opposite side, closes beyond it so that breakout traders commit, then reclaims it and runs to the pool the concept is about. The trap is itself engineered liquidity — the trapped traders' stops fuel the real move.
+
+  The lesson is patience and context: the first decisive-looking close is not always the decision.
+modifier:
+  archetype: trap
+  noise: { wickMultiplier: 1.15, bodyJitterAtr: 0.05 }
+  extraInducements: 0
+  extraLiquidityTargets: 0
+  failConfirmation: false
+  trapOppositeSide: true
+  overlappingZones: false
+  timeframeDepth: 1

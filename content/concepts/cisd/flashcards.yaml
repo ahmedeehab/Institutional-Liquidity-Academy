@@ -1,0 +1,4 @@
+- ['CISD?', 'After a run, the first close beyond the opening price of the delivery series.']
+- ['CISD vs MSS?', CISD reads candles and comes first; MSS breaks a swing and confirms it.]
+- ['CISD requirement?', A pool must be run first.]
+- ['CISD stop?', Beyond the run's extreme.]

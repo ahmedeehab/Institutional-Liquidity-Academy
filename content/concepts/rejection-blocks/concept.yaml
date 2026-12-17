@@ -1,0 +1,38 @@
+title: Rejection Blocks
+noun: rejection block
+aliases: [RB, wick block, rejection wick zone]
+domains: [ict-concepts, smart-money-concepts, market-manipulation]
+summary: >-
+  The wick of a candle that swept a swing, measured from the body to the wick's extreme. When price returns to it, it
+  meets the orders that rejected the first run. Classified as the sweep that creates it.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    The wick shows where the participant filled against the stops beyond the swing: price ran there, met size and was
+    pushed back. When price returns into the wick, the same participant defends it, usually from the body's edge.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Body close beyond the wick,
+        "A candle body closing beyond the wick's extreme means the orders that rejected the first run are gone.",
+      ]
+    - [Wick too small, 'A wick under about 0.15 ATR is noise, not a rejection.']
+    - [No swept level, 'A long wick that took no pool is a quiet-hours spike, not a rejection block.']
+candle: >-
+  A candle whose wick runs through a swing high and whose body closes back below it; the block is the wick, from the
+  higher body edge to the high.
+structure: >-
+  The wick marks the swing that failed; the displacement after it usually breaks the last opposite swing.
+mtf:
+  band: intraday
+  notes:
+    H1: An H1 rejection wick at an H4 pool is the zone; refine the entry on M15.
+    M15: Mark the wick from the body to the extreme, and enter at the body edge on the return.
+prerequisites: [rejection-wicks, liquidity-sweeps]
+related: [rejection-wicks, engineered-order-blocks, liquidity-sweeps, engineered-mitigation-blocks]
+difficulty: 3
+minutes: 11

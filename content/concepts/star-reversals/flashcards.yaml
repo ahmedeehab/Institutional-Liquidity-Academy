@@ -1,0 +1,7 @@
+- [
+    'Morning star?',
+    "A full bearish candle, a small candle that runs the low, a full bullish candle closing beyond the first one's midpoint.",
+  ]
+- ['Which candle sweeps?', 'The small middle candle.']
+- ['Star invalidation?', "A close beyond the middle candle's extreme."]
+- ['Star target?', "The first candle's origin, then the opposing pool."]

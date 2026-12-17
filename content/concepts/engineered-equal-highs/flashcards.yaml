@@ -1,0 +1,12 @@
+- [What liquidity sits above equal highs?, Buy stops of short sellers and buy-stop entries of breakout traders.]
+- [Tolerance for equal highs?, '0.1 ATR, at least five bars apart.']
+- [
+    What confirms the sweep of equal highs?,
+    'No close above, rejection within three bars, then displacement down that breaks the last internal low.',
+  ]
+- [Where is the stop on an equal-highs sweep short?, Above the sweep wick's high plus spread.]
+- [
+    Equal highs in a bull market usually...,
+    '...break and get accepted. Trade the sweep only at a higher-timeframe premium array.',
+    condition,
+  ]

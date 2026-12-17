@@ -1,0 +1,4 @@
+- ['Liquidity nesting?', A lower-timeframe pool inside a higher-timeframe array.]
+- ['Roles?', 'Higher timeframe: location and target; lower: trigger.']
+- ['Invalidation?', A close through the higher-timeframe array.]
+- ['Benefit?', Small stops for higher-timeframe targets.]

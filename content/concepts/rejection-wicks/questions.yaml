@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes a candle a pin bar under the house rule?
+  options:
+    - [a, 'A wick at least twice the body and half the range, with the close away from the wick']
+    - [b, Any candle with a wick, 'The ratio matters.']
+    - [c, A candle with no body, 'That is a doji.']
+    - [d, A candle larger than the previous one, 'Size alone does not make a pin bar.']
+  answer: a
+  explanation: The wick-to-body ratio and where the candle closes define the pin bar.
+  level: remember
+- type: true-false
+  stem: A pin bar away from any pool or array is a reliable reversal signal.
+  answer: false
+  explanation: The wick must run a level; away from liquidity it is noise.
+  level: understand
+- type: single-choice
+  stem: Where does the stop go on a hammer entry?
+  options:
+    - [a, "Below the wick's extreme, plus spread"]
+    - [b, Below the body, 'The wick can be revisited.']
+    - [c, At the open, 'Too close.']
+    - [d, Above the high, 'Wrong side for a long.']
+  answer: a
+  explanation: The wick's extreme is where the rejection is proven wrong.
+  level: apply
+- type: single-choice
+  stem: A hammer's wick runs 0.6 ATR under a swing low and the candle closes back above it. How is the wick classified?
+  options:
+    - [a, A sweep]
+    - [b, A grab, 'The low is external and price reverses.']
+    - [c, A breakout, 'There was no close below.']
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: External, wick only, back inside and reversing is the sweep profile.
+  level: apply
+  classification: sweep

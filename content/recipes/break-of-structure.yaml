@@ -1,0 +1,10 @@
+title: A close above the external swing high, retested and held
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: external, label: the external swing high }
+  - take: { id: bos, target: high, resolution: breakout, label: the break of structure }
+  - displace: { id: expansion, direction: up, strength: 2.0, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

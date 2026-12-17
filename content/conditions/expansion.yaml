@@ -1,0 +1,21 @@
+id: expansion
+title: Expansion
+summary: Short-term ATR rises well above its long-term average with displacement candles; ranges break and price travels to distant liquidity.
+description: |
+  Expansion is measured as short ATR divided by long ATR above 1.5, together with displacement candles. It follows compression: the range that held resting orders on both sides breaks, and price travels quickly to the next external pool.
+
+  In expansion, the take of liquidity and the move away from it are both large. Fair value gaps are wide and are often left unfilled for a long time; order blocks are respected on the first touch or not at all. The opposite risk is chasing: expansion legs end at external liquidity, often abruptly.
+teachingNotes: |
+  - Identify which side of the prior range was taken first; expansion usually runs from that side to the other.
+  - Enter on the first shallow retracement into the displacement's gap, not at the extreme.
+  - Plan the exit at the next external pool before entering.
+overlay:
+  condition: expansion
+  regimeWeights: { expansion: 1 }
+  volatility: { multiplier: 1.15, clustering: 0.6, atrPercentile: [55, 90] }
+  trendEfficiency: [0.45, 0.75]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

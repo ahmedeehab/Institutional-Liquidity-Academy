@@ -1,0 +1,4 @@
+- ['Trendline inducement?', 'A touched trendline whose stops are run before the trend resumes.']
+- ['How many touches?', 'Three or more make the line traded and the stops dense.']
+- ['Entry?', 'In the fair value gap after the run, not at the touch.']
+- ['Invalidation?', 'A close below the protected low, not a wick below the line.']

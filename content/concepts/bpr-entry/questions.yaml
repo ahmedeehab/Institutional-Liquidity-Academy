@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is a balanced price range?
+  options:
+    - [a, The overlap of a breakdown's gap and the reclaim's gap]
+    - [b, Any two gaps, 'They must belong to one breakdown and reclaim.']
+    - [c, A failed order block, 'That is a breaker.']
+    - [d, The range midpoint, 'That is equilibrium.']
+  answer: a
+  explanation: The overlap of the two one-sided deliveries is the balanced range.
+  level: remember
+- type: single-choice
+  stem: Price closes two candles below the low, then closes back above it. Classify the take.
+  options:
+    - [a, A reclaim]
+    - [b, A sweep, 'There were closes beyond.']
+    - [c, A breakout, 'It did not hold.']
+    - [d, A grab, 'A grab has no close beyond.']
+  answer: a
+  explanation: Closes beyond then back inside is a reclaim.
+  level: apply
+  classification: reclaim
+- type: true-false
+  stem: The BPR entry rests at the overlap's midpoint.
+  answer: true
+  explanation: The midpoint is the line the overlap must hold.
+  level: remember
+- type: single-choice
+  stem: Where is the stop?
+  options:
+    - [a, "Below the breakdown's low"]
+    - [b, "At the overlap's far edge", 'Too tight.']
+    - [c, 'Above the reclaim', 'That is the wrong side.']
+    - [d, 'At the midpoint', 'That is the entry.']
+  answer: a
+  explanation: The breakdown's low is where the reclaim fails.
+  level: apply

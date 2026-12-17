@@ -1,0 +1,20 @@
+title: The London open runs the Asian low into the point of interest before the day's rally
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: leg, direction: up, strength: 2.4, break: external, label: "the prior day's leg" }
+  - build:
+      { id: asia, pattern: session-extreme, side: sell-side, touches: 1, bars: 16, idm: true, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.low,
+        resolution: sweep,
+        session: london+15,
+        penetration: [0.2, 0.6],
+        poi: any,
+        label: the London run into the POI,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: asia.high }

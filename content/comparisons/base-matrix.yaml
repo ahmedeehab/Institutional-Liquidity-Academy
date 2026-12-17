@@ -1,0 +1,147 @@
+# Global comparison engine: 6 pairs x 10 dimensions (Blueprint §13.4).
+# Authoring format: each class is described once per dimension (`classes`); each pair adds a summary that
+# names the decisive differences. The compiler expands this into the six matrices of the schema, fills
+# ruleRefs from the rulebook and links each cell to the canonical example of both classes.
+version: 1
+
+classes:
+  sweep:
+    smart-money-objective: >-
+      Fill size against resting stops and reverse. The run beyond an external high or low triggers buy or sell
+      stops, and that flow is the counterparty for a position in the opposite direction.
+    candle-behavior: >-
+      A wick through the level, 0.05 to 1.0 ATR deep, with **no close beyond** on the event timeframe. The body
+      closes back inside, and the rejection comes within three bars.
+    structure-behavior: >-
+      Takes **external** structure: the swing high or low that bounds the dealing range. A market structure shift
+      in the opposite direction usually follows.
+    liquidity-objective: >-
+      Takes one pool in order to reach the **opposite** pool. The swept side is fuel; the target is on the other
+      side of the range.
+    confirmation: >-
+      Rejection back inside the level, then displacement away from it that breaks the last internal swing and
+      leaves a fair value gap.
+    invalidation: >-
+      A candle **closes** beyond the swept extreme on the event timeframe, or price returns through the
+      displacement's origin.
+    entry: >-
+      On the retrace into the displacement's fair value gap or order block, after the shift. Not on the wick
+      itself.
+    stop-placement: >-
+      Beyond the extreme of the sweep wick, plus a buffer for spread. The pool level itself is not a stop
+      location: it was just taken.
+    target-logic: >-
+      The opposing pool: the other edge of the dealing range or the next external high or low. Internal pools on
+      the way are partial targets.
+    failure-conditions: >-
+      Becomes a breakout when the higher-timeframe draw is through the level: closes beyond follow and the
+      rejection never comes. Weak when there is no displacement after the wick.
+  grab:
+    smart-money-objective: >-
+      Pick up liquidity on the way. A brief move into a nearby internal pool fills orders for the **existing**
+      direction before the next leg.
+    candle-behavior: >-
+      A shallow wick, at most about 0.3 ATR beyond the level, into a minor pool, with no close beyond. Often a
+      single candle inside an otherwise orderly pullback.
+    structure-behavior: >-
+      Takes **internal** structure: a minor swing inside the leg. Higher-timeframe structure is untouched and the
+      prevailing trend stays in force.
+    liquidity-objective: >-
+      Continuation. The internal pool is taken so price can resume toward the external pool the trend was already
+      drawing to.
+    confirmation: >-
+      Resumption in the trend direction, ideally from a PD array, with the next candle closing back in the trend's
+      favor.
+    invalidation: >-
+      Price closes beyond the grabbed level and keeps going, which turns a pullback into a structure break against
+      the trend.
+    entry: >-
+      In the trend direction, on the first close back in favor or from the PD array that the grab reached.
+    stop-placement: >-
+      Beyond the grab's extreme. The stop is small because the grab is shallow, which is why grabs pair well with
+      trend entries.
+    target-logic: >-
+      The external pool the trend is drawing to: the old high in an uptrend or the old low in a downtrend.
+    failure-conditions: >-
+      Fails when the internal pool was really the edge of a larger range: the "grab" is followed by a shift and
+      becomes the start of a reversal.
+  reclaim:
+    smart-money-objective: >-
+      Trap breakout traders. Price accepts beyond the level just long enough to fill breakout orders, then returns
+      inside and uses them as trapped liquidity.
+    candle-behavior: >-
+      **One or more closes beyond** the level, then a close back inside. The retest of the level from the inside
+      holds.
+    structure-behavior: >-
+      A brief structure break that does not hold. The failed break often becomes a breaker for the move back
+      through the range.
+    liquidity-objective: >-
+      Takes the pool, then uses the trapped breakout positions as fuel toward the opposite side of the range.
+    confirmation: >-
+      The close back inside, then a retest of the level from the inside that holds without closing beyond again.
+    invalidation: >-
+      Price closes beyond the level again after the reclaim, which turns it into an accepted breakout.
+    entry: >-
+      On the retest of the reclaimed level from the inside, or on the breaker that the failed break left.
+    stop-placement: >-
+      Beyond the extreme reached while price was outside the level. Deeper than a sweep stop, so size down.
+    target-logic: >-
+      The opposite side of the range or the next opposing pool, with trapped breakout stops as an intermediate
+      target.
+    failure-conditions: >-
+      Fails when acceptance outside returns: a second set of closes beyond, often after news. Also weak when the
+      return inside is slow and overlapping.
+  breakout:
+    smart-money-objective: >-
+      Expand. The pool is taken and **accepted**: the stops beyond it start a new leg in the same direction.
+    candle-behavior: >-
+      Closes beyond the level with **displacement** (large bodies, small wicks) and no return inside within the
+      rulebook window.
+    structure-behavior: >-
+      A break of structure that holds. Old resistance becomes support, or old support becomes resistance, on the
+      retest from the far side.
+    liquidity-objective: >-
+      Takes the pool and continues toward the next external pool in the same direction.
+    confirmation: >-
+      Hold beyond the level for the window, then a retest from the far side that holds.
+    invalidation: >-
+      A close back inside the old range within the window, which turns the breakout into a reclaim or a false
+      breakout.
+    entry: >-
+      On the far-side retest of the broken level, or in the fair value gap the displacement left.
+    stop-placement: >-
+      Back inside the old range, beyond the retest's swing, not at the breakout level itself.
+    target-logic: >-
+      The next external pool in the breakout direction, or a measured extension of the range.
+    failure-conditions: >-
+      Fails as a false breakout when the higher-timeframe draw is the other way, when it happens into a
+      higher-timeframe PD array, or when the break comes without displacement.
+
+pairs:
+  sweep-vs-grab:
+    summary: >-
+      Both are wicks that close back inside, so candles alone cannot separate them. **Tier and intent** do: a sweep
+      takes an external pool and **reverses**; a grab takes an internal pool and **continues**. Decide by asking
+      which pool was taken and what the higher timeframe is drawing to.
+  sweep-vs-reclaim:
+    summary: >-
+      The decisive tell is the **close**. A sweep never closes beyond the level on the event timeframe; a reclaim
+      closes beyond, sits outside, then closes back inside and holds the retest. The reclaim's stop is deeper and its
+      trap is larger.
+  sweep-vs-breakout:
+    summary: >-
+      Opposite outcomes from the same start. Both take the pool; the sweep is **rejected** within three bars while
+      the breakout is **accepted** with displacement and closes beyond. Wait for the close before choosing a side.
+  grab-vs-reclaim:
+    summary: >-
+      A grab is a shallow wick into internal liquidity in the trend's favor. A reclaim closes beyond first and then
+      returns. If candles closed beyond the level, it is not a grab.
+  grab-vs-breakout:
+    summary: >-
+      Both serve continuation, in different places: a grab takes liquidity **against** the trend on the pullback,
+      while a breakout takes the pool **ahead** of the trend and is accepted beyond it.
+  reclaim-vs-breakout:
+    summary: >-
+      Both close beyond the level. The difference is **what happens next**: a breakout stays out and its far-side
+      retest holds; a reclaim returns inside within the window and its inside retest holds. The window is the
+      rulebook's W bars on the event timeframe.

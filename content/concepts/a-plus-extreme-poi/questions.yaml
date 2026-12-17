@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In this model, what is the decisional order block?
+  options:
+    - [a, The decoy that is traded through]
+    - [b, The entry zone, 'The extreme block is.']
+    - [c, The target, 'The external high is.']
+    - [d, The IDM, 'The IDM is a pool above it.']
+  answer: a
+  explanation: The obvious first block fails and stops its buyers; the extreme block is the trade.
+  level: understand
+- type: single-choice
+  stem: The IDM is wicked in London and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'It is the inducement the model is built on.']
+  answer: a
+  explanation: Through the IDM and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A failed decisional block makes the extreme block less likely to hold.
+  answer: false
+  explanation: The failure of the decisional block is what the model expects; the extreme block holds the real orders.
+  level: evaluate
+- type: single-choice
+  stem: Why is the reward large in this model?
+  options:
+    - [a, The stop is the M5 shift's low while the target is the external high]
+    - [b, The blocks are large, 'Large blocks mean wider stops.']
+    - [c, It never loses, 'Tight stops are hit more often.']
+    - [d, It trades news, 'News is not part of the model.']
+  answer: a
+  explanation: A lower-timeframe stop against a higher-timeframe target gives the ratio.
+  level: analyze

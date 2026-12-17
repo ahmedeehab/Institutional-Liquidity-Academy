@@ -1,0 +1,53 @@
+title: A+ CRT Reversal
+noun: A+ CRT reversal
+aliases: [A+ candle range theory, H1 range candle with daily bias, CRT reversal]
+domains: [ict-concepts, trade-execution, market-structure]
+summary: >-
+  Candle range theory with every A+ gate: in a rising daily market the next candle runs the H1 range candle's low in the
+  New York AM killzone, and the first M15 gap of the turn is bought deep, aiming past the range. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    A range candle's extremes hold its participants' stops: higher-timeframe liquidity. Running the low in the next
+    candle fills buying against them, and the daily trend says the range will be delivered upward and beyond.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.15, 0.5], resolution: [1, 2], expansion: [2, 3.5] }
+  failures:
+    - [Close below the range, "An H1 close below the range candle's low ends the model."]
+    - [Range too small, 'A small range candle leaves no room for 2 R.']
+    - [Take outside a killzone, 'A run in the dead hours misses the time gate.']
+candle: >-
+  The next H1 candle opens inside the range, wicks below its low and closes back inside.
+structure: >-
+  The range candle's low swept, a shift up inside the range on M15.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    H1: Mark the range candle's high and low.
+    M15: Enter deep in the first gap of the turn.
+model:
+  window: The New York AM killzone, 07:00 to 10:00 New York time.
+  timeframes: { bias: D1, setup: H1, entry: M15 }
+  entry: confirmation
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - Mark the H1 range candle's high and low.
+    - The next candle runs its low in the New York AM killzone and returns inside.
+    - On M15 a shift leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high past the range, at least 2 R away.
+  stop: Below the run of the range candle's low.
+  target: The external high past the range candle's high.
+  rr: [2, 5]
+grading:
+  upgrades: crt-entry-model
+  requires: []
+  windows: []
+prerequisites: [crt-entry-model, candle-range-theory]
+related: [crt-entry-model, candle-range-theory, a-plus-turtle-soup, a-plus-power-of-three]
+difficulty: 3
+minutes: 12

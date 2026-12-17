@@ -1,0 +1,32 @@
+title: External Range Liquidity (ERL)
+noun: external range liquidity
+aliases: [ERL, external liquidity, range-edge liquidity]
+domains: [ict-concepts, liquidity-engineering, institutional-order-flow]
+summary: 'The liquidity at the edges of a dealing range: the external high and low and the stops beyond them. From internal range liquidity, price is delivered to an external pool; running it decides the next leg. Classified as a sweep.'
+rulebookRefs: [detection.swings, classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: The stops beyond the range edges are the largest pools the range holds. Delivery from internal to external liquidity is how the algorithm reaches them; once one is taken, the range has served its purpose.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [The internal entry fails, 'If the gap is closed through, the delivery to the external edge is off.']
+    - [The opposite edge is run first, The draw was the other side.]
+    - [Stalls before the edge, An unfilled higher-timeframe array in the way can stop the delivery short.]
+candle: The delivery leg prints strong bodies toward the edge; at the edge, a wick through it.
+structure: The external swings that define the range; their run ends the range or reverses it.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the external high and low of the dealing range: they are the targets.'
+    M15: Join the delivery after an internal run and shift; hold for the external edge.
+prerequisites: [dealing-ranges, swing-points]
+related: [internal-range-liquidity, internal-to-external-transfers, engineered-external-liquidity, draw-on-liquidity]
+difficulty: 2
+minutes: 12

@@ -1,0 +1,16 @@
+id: multi-inducement
+title: Multi-inducement
+summary: Several minor pools near the main pool are grabbed one after another before the real take.
+description: |
+  Multi-inducement examples put a staircase of minor highs or lows in front of the main pool. Each is grabbed by a short wick, inducing early entries and moving stops, before price reaches the pool the concept is about.
+
+  The lesson is to tell inducement from the main event: grabs of internal, minor liquidity with no structure shift versus the take of the engineered pool followed by displacement.
+modifier:
+  archetype: multi-inducement
+  noise: { wickMultiplier: 1.1, bodyJitterAtr: 0.04 }
+  extraInducements: 3
+  extraLiquidityTargets: 0
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: false
+  timeframeDepth: 1

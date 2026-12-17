@@ -1,0 +1,40 @@
+- type: single-choice
+  stem: In a range, which edge is usually swept first?
+  options:
+    - [a, The edge opposite to the higher-timeframe draw]
+    - [
+        b,
+        The edge the higher timeframe is drawing to,
+        'That edge is usually the target, reached after the sweep of the other one.',
+      ]
+    - [c, Always the range high, 'There is no fixed side.']
+    - [d, The edge closest to equilibrium, 'Both edges are equally far from equilibrium.']
+  answer: a
+  explanation: The first sweep supplies the orders for the move toward the draw, so it usually happens on the opposite side.
+  level: understand
+- type: single-choice
+  stem: Where is the first profit target after a range-low sweep and shift?
+  options:
+    - [a, Equilibrium of the range]
+    - [b, The sweep's low, 'That is the stop.']
+    - [c, A new high above the range, 'Possible later, but not the first target.']
+    - [d, The middle of the sweep wick, 'Not a liquidity reference.']
+  answer: a
+  explanation: Equilibrium is halfway across the range; the opposite edge is the full target.
+  level: apply
+- type: true-false
+  stem: Two closes above the range high followed by a hold above it means the range high was swept.
+  answer: false
+  explanation: Closes beyond with a hold are acceptance. The range is expanding; the read is a breakout.
+  level: understand
+  classification: breakout
+- type: multi-select
+  stem: Which signs warn that a range is about to expand rather than rotate?
+  options:
+    - [a, Closes beyond an edge with displacement]
+    - [b, Shrinking pullbacks toward one edge]
+    - [c, A clean sweep of the opposite edge, 'That supports a rotation toward the target edge.']
+    - [d, Higher-timeframe draw pointing through the edge being tested]
+  answer: [a, b, d]
+  explanation: Acceptance, pressure building against one edge and a higher-timeframe draw through it all point to expansion.
+  level: analyze

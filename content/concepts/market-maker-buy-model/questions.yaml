@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the final target of the market maker buy model?
+  options:
+    - [a, The original consolidation]
+    - [b, The final low, 'That is the stop.']
+    - [c, The first lower high only, 'That is a partial target.']
+    - [d, The weekly open, 'A reference, not the target.']
+  answer: a
+  explanation: The buy program returns to where the sell program began.
+  level: remember
+- type: single-choice
+  stem: The lowest low of the sell program is wicked and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "The final low is the program's main pool."]
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The buy program retraces the sell program's steps on its way to the consolidation.
+  answer: true
+  explanation: Each lower high is a target and a likely pause.
+  level: understand
+- type: single-choice
+  stem: The turn at the final low is slow and overlapping. What do you do?
+  options:
+    - [a, Wait; it may be another step of the sell program]
+    - [b, Buy now, 'The model needs displacement.']
+    - [c, Sell, 'The sell program may be ending.']
+    - [d, Move the target, 'The target is not the problem.']
+  answer: a
+  explanation: Without displacement the reversal is unconfirmed.
+  level: evaluate

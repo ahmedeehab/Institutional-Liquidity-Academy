@@ -1,0 +1,10 @@
+title: A tight compression under the range high breaks in the London killzone with the daily trend, and the first breakout gap is bought deep
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build: { id: range, pattern: range, side: buy-side, touches: 3, tolerance: 0.08, bars: 40, label: the compression }
+  - take: { id: take, target: range.high, resolution: breakout, session: london+30, label: the breakout }
+  - displace: { id: expansion, direction: up, strength: 3.0, candles: 3, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first, label: the retest }
+  - deliver: { id: target, target: swing-high }

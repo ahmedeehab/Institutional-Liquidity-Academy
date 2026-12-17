@@ -1,0 +1,39 @@
+- type: single-choice
+  stem: In an uptrend, which swing is weak?
+  options:
+    - [a, 'The latest high, which has not produced a break of structure']
+    - [b, The low that broke structure, That low is strong (protected).]
+    - [c, The first high of the trend, It was already broken.]
+    - [d, Any swing on a lower timeframe, 'Weakness is about role, not timeframe.']
+  answer: a
+  explanation: The unprotected latest high is the weak high.
+  level: remember
+- type: true-false
+  stem: A weak high is unlikely to be reached because price is weak there.
+  answer: false
+  explanation: 'Weak means unprotected: it is the target the trend runs next.'
+  level: understand
+- type: single-choice
+  stem: Before the weak high is taken, the strong low breaks with a close. What is the read?
+  options:
+    - [a, The trend has changed; the weak high is no longer the target]
+    - [b, 'Buy: the weak high is still the target', The invalidation printed.]
+    - [c, Nothing changed, A strong low breaking is a structure change.]
+    - [d, The weak high becomes strong, It did not produce a break.]
+  answer: a
+  explanation: A strong swing breaking first changes the trend.
+  level: apply
+- type: single-choice
+  stem: Where is the stop for a pullback entry that targets the weak high?
+  options:
+    - [a, Below the strong low]
+    - [b, Below the weak high, That is the target.]
+    - [
+        c,
+        Below the first internal low only,
+        'That can work for a tighter stop, but the structural stop is the strong low.',
+      ]
+    - [d, No stop is needed, Every trade needs a stop.]
+  answer: a
+  explanation: The strong low is the invalidation.
+  level: apply

@@ -1,0 +1,8 @@
+- [
+    'Sweep: four tests?',
+    '0.05 to 1.0 ATR penetration, zero closes beyond, close back inside within 3 bars, then displacement the other way.',
+  ]
+- ['Sweep vs grab?', 'Sweep: external, reverses. Grab: shallow, internal, continues.']
+- ['Sweep vs reclaim?', 'A reclaim closes beyond first; a sweep never does.']
+- ['Where is the sweep stop?', "Beyond the sweep's extreme, plus spread."]
+- ['Best confirmation of a sweep?', 'SMT divergence with the correlated market.', condition]

@@ -1,0 +1,49 @@
+title: Equal-Level Inducement
+noun: equal-level inducement
+aliases: [EQL inducement, EQH inducement, equal lows as IDM, double-bottom bait]
+domains: [engineered-liquidity, market-manipulation, smart-money-concepts]
+summary: >-
+  Equal lows form just in front of a point of interest. They look like support, so buyers rest stops under them. Price
+  runs them into the zone below in one move, and the reversal comes from the zone, not from the equal lows. Classified
+  as a sweep.
+rulebookRefs: [classification.sweep, detection.equalLevels, detection.orderBlock]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Equal lows are the most visible support on a chart, so the stops under them are dense. Placed just in front of a
+    demand zone, they supply the sell orders a buyer needs to fill there; the zone, not the equal lows, is the real
+    level.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 1.2], resolution: [1, 3], expansion: [1.6, 3.2] }
+  failures:
+    - [
+        Closes below the zone,
+        'If the run through the equal lows keeps closing below the zone, the lows were a target, not bait.',
+      ]
+    - [Equal lows far from the zone, 'More than about 1.5 ATR away, the run cannot reach the zone in one move.']
+    - [
+        Reversal at the equal lows,
+        'A bounce from the equal lows themselves leaves the zone untested and the bait still to come.',
+      ]
+candle: >-
+  The run candle drives through both lows with a long lower wick reaching the zone and closes back above the equal
+  lows.
+structure: >-
+  After a break of structure, the pullback prints two or more lows at the same price above the zone the break left. The
+  sweep through them is the pullback's real low.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the zone the H1 break left; that is the real level.
+    M15: Mark the M15 equal lows in front of it and how far they sit from the zone.
+relationships:
+  stacking: >-
+    Equal lows stacked just above an order block make one target for the run: the closer they sit, the more likely one
+    candle takes both.
+prerequisites: [engineered-equal-lows, inducement-idm]
+related: [engineered-equal-lows, engineered-equal-highs, order-block-inducement, inducement-idm]
+difficulty: 3
+minutes: 12

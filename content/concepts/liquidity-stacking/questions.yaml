@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is a liquidity stack?
+  options:
+    - [a, Pools from several timeframes at the same price]
+    - [b, Pools in sequence toward a draw, That is a chain.]
+    - [c, A pool inside an array, That is nesting.]
+    - [d, A cascade, A cascade breaks pools in one run.]
+  answer: a
+  explanation: Same price, several timeframes.
+  level: remember
+- type: true-false
+  stem: A stack holds more stops than any one of its pools.
+  answer: true
+  explanation: Traders on every timeframe have stops there.
+  level: understand
+- type: single-choice
+  stem: A stack is run and bodies hold beyond it. What is it?
+  options:
+    - [a, A major breakout]
+    - [b, A sweep, It held beyond.]
+    - [c, Noise, Stacks are major levels.]
+    - [d, A reversal, It held.]
+  answer: a
+  explanation: Accepted stacks fuel large moves.
+  level: apply
+- type: single-choice
+  stem: 'Pools 3 ATR apart on M15 and H1: stack or not?'
+  options:
+    - [a, 'Not a stack: more like a chain']
+    - [b, A stack, They must coincide.]
+    - [c, Nesting, No array involved.]
+    - [d, A cascade, Not yet.]
+  answer: a
+  explanation: Stacked means the same price.
+  level: analyze

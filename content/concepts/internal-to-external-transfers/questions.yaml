@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In an internal-to-external transfer, what is the target?
+  options:
+    - [a, The external pool at the range edge]
+    - [b, The internal fair value gap, 'That is the launch point.']
+    - [c, Equilibrium, 'A waypoint at most.']
+    - [d, The previous internal swing, 'Behind the trade.']
+  answer: a
+  explanation: Internal is the entry; external is the destination.
+  level: remember
+- type: true-false
+  stem: Internal-to-external and external-to-internal transfers alternate.
+  answer: true
+  explanation: The end of one is the start of the other; that is the market's basic rhythm.
+  level: understand
+- type: single-choice
+  stem: What invalidates the launch from a fair value gap?
+  options:
+    - [a, A close through the gap]
+    - [b, A wick into the gap, 'That is the rebalance.']
+    - [c, A tap of the gap's midpoint, 'Normal.']
+    - [d, A slow approach, 'Not an invalidation.']
+  answer: a
+  explanation: A close through the gap means the internal launch point failed.
+  level: apply
+- type: single-choice
+  stem: How is the internal launch usually classified?
+  options:
+    - [a, Grab]
+    - [b, Sweep, 'The pool is internal and price continues.']
+    - [c, Breakout, 'Nothing accepted against the move.']
+    - [d, Reclaim, 'No close beyond.']
+  answer: a
+  explanation: A shallow take of internal liquidity with continuation.
+  level: apply
+  classification: grab

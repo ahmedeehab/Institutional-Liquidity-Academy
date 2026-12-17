@@ -1,0 +1,42 @@
+title: Displacement
+noun: displacement
+aliases: [energetic move, impulse leg, institutional candle, expansion candle]
+domains: [market-structure, ict-concepts, institutional-order-flow]
+summary: >-
+  Large-bodied candles that move price fast in one direction and leave fair value gaps. Displacement is the signature
+  of sponsorship: it carries breakouts and confirms shifts. Classified as a breakout.
+rulebookRefs: [detection.displacement, detection.fvg, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    Size that must move through a level quickly pays the spread on the way and does not wait for the other side. The
+    result is candles with large bodies and small wicks, and gaps that the move never traded back into.
+  probability: high
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.5, 2.0], resolution: [1, 3], expansion: [2, 5] }
+  failures:
+    - [
+        Bodies too small,
+        'Under detection.displacement the bodies must reach 1.2 ATR across the leg and close in the outer quarter; less is ordinary movement.',
+      ]
+    - [Gaps filled at once, 'If the next candles trade straight back through the gaps, the move had no follow-through.']
+    - [
+        Displacement into a higher-timeframe pool,
+        'A violent move that ends in an H4 premium array can be the last push before a reversal.',
+      ]
+candle: >-
+  Large bodies, small wicks and closes in the outer quarter of each range; consecutive candles leave a gap between the
+  first candle's wick and the third candle's wick.
+structure: >-
+  Displacement is how structure breaks with intent: it closes through swings and leaves fair value gaps and an order
+  block behind it.
+mtf:
+  band: intraday
+  notes:
+    H1: A displacement that shows on H1 is significant; one that shows only on M5 may be noise.
+    M15: Measure the bodies in ATR and mark the gaps; the nearest gap is the first retrace target.
+prerequisites: [break-of-structure]
+related: [delivery-imbalances, engineered-fair-value-gaps, market-structure-shift, liquidity-breakouts]
+difficulty: 2
+minutes: 11

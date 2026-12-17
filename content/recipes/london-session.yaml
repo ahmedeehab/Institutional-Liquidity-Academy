@@ -1,0 +1,19 @@
+title: London runs the previous day's low, sets the low of the day and trends from it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pdl,
+        pattern: swing-low,
+        side: sell-side,
+        tier: external,
+        touches: 1,
+        bars: 30,
+        label: "the previous day's low",
+      }
+  - take:
+      { id: take, target: pdl, resolution: sweep, session: london+45, penetration: [0.2, 0.6], label: the London run }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal, label: the London leg }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

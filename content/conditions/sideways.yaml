@@ -1,0 +1,21 @@
+id: sideways
+title: Sideways market (consolidation)
+summary: Price rotates inside a bounded range with low efficiency; both range extremes accumulate liquidity until one is taken.
+description: |
+  A sideways market has an efficiency ratio below 0.25: price travels a lot but gets nowhere, rotating between a range high and a range low. Every rotation adds resting orders above the high and below the low, so the range itself becomes engineered liquidity on both sides.
+
+  Inside a range, mean reversion pays and breakouts fail more often than they hold. The decisive event is usually a sweep of one extreme followed by displacement through the opposite one: the false move collects the liquidity that the real move needs.
+teachingNotes: |
+  - Mark the range high, range low and equilibrium before anything else; premium and discount are defined by the range.
+  - Treat the first break of a range extreme as a question, not an answer: a close back inside turns it into a reclaim.
+  - Liquidity cycling — alternate sweeps of both extremes — is the normal state until a displacement leg leaves the range with a fair value gap.
+overlay:
+  condition: sideways
+  regimeWeights: { range: 1 }
+  volatility: { multiplier: 0.85, clustering: 0.4, atrPercentile: [20, 55] }
+  trendEfficiency: [0.05, 0.22]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

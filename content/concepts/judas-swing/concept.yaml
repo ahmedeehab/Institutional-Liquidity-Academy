@@ -1,0 +1,32 @@
+title: Judas Swing
+noun: Judas swing
+aliases: [Judas, false move at the open, wrong-way move]
+domains: [session-behavior, ict-concepts, market-manipulation]
+summary: "The false move at a session open: price runs a nearby pool against the day's direction (often the Asian high or low, or across the midnight open), then reverses and delivers the real move. It is the manipulation leg of the session. Classified as a sweep."
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: The open brings volume and breakout traders. Price is pushed the wrong way first to trigger their entries and the stops beyond the nearest pool; that liquidity is used to fill the position for the real move.
+  probability: high
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [No daily bias, "A Judas swing is defined against the day's direction; without one, it is just a run."]
+    - [The swing keeps going, 'If the run holds beyond the pool, it was the real move.']
+    - [Too early or late, A run outside the open window is not a Judas swing.]
+candle: A quick run at the open beyond the Asian extreme with a wick, then large bodies the other way.
+structure: A false break of the session range, followed by a shift and a break the other way.
+mtf:
+  band: intraday
+  notes:
+    H1: Set the daily bias and mark the Asian range and the midnight open.
+    M15: At the open, wait for the run against the bias and the shift back.
+prerequisites: [asian-session, midnight-open]
+related: [a-plus-judas-swing, london-open-model, session-manipulation, stop-hunts]
+difficulty: 2
+minutes: 12

@@ -1,0 +1,62 @@
+# Starter template (Blueprint §18.5): London runs one side of the Asian range and reverses into it.
+id: asia-range-reclaim
+title: Asia range reclaim
+summary: >-
+  London opens by running the Asian session's high or low; when price comes back inside the range and shifts, the
+  trade aims at the other side.
+description: >-
+  The Asian session builds a range whose high and low hold the night's stops. London often opens with a run on one
+  side, the Judas swing, before the real move. The template takes the run only when it is a sweep or a reclaim of the
+  Asian high or low in the London killzone, with the daily bias, and enters on the fair value gap the shift back into
+  the range leaves.
+conceptIds: [london-open-model, a-plus-judas-swing]
+status: published
+definition:
+  meta:
+    name: Asia range reclaim
+    description: >-
+      London runs the Asian range's high or low, price comes back inside, and the shift's gap is the entry.
+    instruments: [EURUSD, GBPUSD, XAUUSD]
+    timeframes: [M15, M5]
+    conceptIds: [london-open-model, a-plus-judas-swing]
+    tags: [london, range]
+  context:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: htf.withBias, operator: is, value: true } }
+  time:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.windows, operator: in, value: [london] } }
+  liquidity:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.poolType, operator: in, value: [session-high, session-low] } }
+      - { op: leaf, leaf: { feature: take.class, operator: in, value: [sweep, reclaim] } }
+      - { op: leaf, leaf: { feature: take.stopSide, operator: is, value: true } }
+  trigger:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: shift.confirmed, operator: is, value: true } }
+  entry:
+    model: fvg-edge
+    orderType: limit
+    rule:
+      op: all
+      children: []
+  risk:
+    stop: { anchor: sweep-extreme, bufferTicks: 2, bufferAtr: null }
+    riskPercent: 1
+    maxTradesPerSession: 2
+    minPlannedR: 2
+  targets:
+    - { kind: opposing-pool, fraction: 1 }
+  management:
+    - { kind: break-even, atR: 1.5 }
+  invalidation:
+    op: any
+    children:
+      - { op: leaf, leaf: { feature: take.extremeHeld, operator: is, value: false } }
+      - { op: leaf, leaf: { feature: news.minutesAway, operator: lt, value: 15 } }
+  checklist: []
+  examples: []

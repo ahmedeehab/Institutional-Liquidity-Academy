@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What marks a liquidity reallocation?
+  options:
+    - [a, 'A break with closes beyond a level that is reclaimed, retargeting the opposite pool']
+    - [b, A wick beyond a level that closes back, That is a sweep; no closes beyond.]
+    - [c, A breakout that holds its retest, That keeps the original draw.]
+    - [d, A new range forming, Reallocation is about the draw changing sides.]
+  answer: a
+  explanation: 'Closes beyond, then a reclaim: the delivery is reallocated.'
+  level: remember
+- type: single-choice
+  stem: Why is the opposite pool stronger after a failed break?
+  options:
+    - [a, The trapped traders' stops now rest there too]
+    - [b, The spread widens, Irrelevant to the pool.]
+    - [c, It is closer, Distance does not change its size.]
+    - [d, The higher timeframe changed, The trap adds the fuel.]
+  answer: a
+  explanation: Trapped positions add stops to the new draw.
+  level: understand
+- type: true-false
+  stem: A reallocation needs a pool on the other side to deliver to.
+  answer: true
+  explanation: Without an opposite pool there is nothing to reallocate toward.
+  level: understand
+- type: single-choice
+  stem: After the reclaim, the retest from inside fails and price closes beyond again. What now?
+  options:
+    - [a, The original draw stands; the reallocation is invalid]
+    - [b, Add to the reallocation trade, The invalidation has printed.]
+    - [c, Move the stop wider, The setup failed.]
+    - [d, Wait for SMT, There is nothing to confirm.]
+  answer: a
+  explanation: Closes beyond again restore the original draw.
+  level: apply

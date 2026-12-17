@@ -1,0 +1,45 @@
+title: Inducement (IDM)
+noun: inducement
+aliases: [IDM, first pullback inducement, inducement point]
+domains: [smart-money-concepts, market-structure, market-manipulation]
+summary: >-
+  The first pullback after a break of structure leaves a minor low that early buyers trust. It is swept into the point
+  of interest beyond it before the trend resumes. Until the IDM is taken, the pullback is not finished.
+rulebookRefs: [classification.sweep, detection.swings, detection.orderBlock]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Early with-trend buyers enter on the first pullback and rest their stops under its low. Those stops are the
+    sell-side liquidity a large buyer needs at the point of interest below, so the pullback is extended through the IDM
+    before the trend continues.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 1.2], resolution: [1, 3], expansion: [1.8, 3.2] }
+  failures:
+    - [
+        The IDM is closed through,
+        'Closes below the IDM that keep going are a deeper retracement or a reversal, not a sweep.',
+      ]
+    - [The point of interest breaks, 'A close beyond the zone after the sweep means the leg that built it has failed.']
+    - [No break of structure first, 'Without a BOS there is no first pullback; a minor low is only internal liquidity.']
+candle: >-
+  The sweep candle wicks through the IDM low, often deep into the order block below, and closes back above the IDM: a
+  long lower wick on the entry timeframe.
+structure: >-
+  A break of structure, then the first pullback low: the IDM. The new high is only confirmed once the IDM is taken; the
+  next close above it after the sweep is the confirmed continuation.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the break of structure and the order block it left; that zone is the point of interest.
+    M15: Mark the first M15 pullback low after the break. That is the inducement; wait for it to be swept into the zone.
+relationships:
+  nesting: >-
+    The M15 IDM sits inside the H1 pullback. Its sweep is the H1 pullback's low, so the M15 entry is also the H1 higher
+    low.
+prerequisites: [break-of-structure, engineered-inducement]
+related: [inducement-shift, valid-pullback, decisional-poi, extreme-poi, engineered-order-blocks]
+difficulty: 3
+minutes: 14

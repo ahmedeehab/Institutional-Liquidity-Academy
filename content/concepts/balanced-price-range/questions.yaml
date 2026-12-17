@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is a balanced price range?
+  options:
+    - [a, The overlap of a bearish and a bullish fair value gap]
+    - [b, Any gap that has been filled, 'Filling is not overlap.']
+    - [c, The 50% of a range, 'That is equilibrium.']
+    - [d, A gap closed through, 'That is an inverse fair value gap.']
+  answer: a
+  explanation: Two opposite gaps over the same prices make the balanced range.
+  level: remember
+- type: single-choice
+  stem: Which event usually creates a BPR?
+  options:
+    - [a, 'A break of a level and its reclaim, both with displacement']
+    - [b, A slow drift, 'No gaps form.']
+    - [c, An inside bar, 'There is no displacement.']
+    - [d, A weekend gap, 'That is an opening gap.']
+  answer: a
+  explanation: Each impulsive leg leaves a gap; the reclaim puts the second gap over the first.
+  level: understand
+- type: true-false
+  stem: An inverse fair value gap and a balanced price range are the same thing.
+  answer: false
+  explanation: An IFVG is one gap closed through and flipped; a BPR is two opposite gaps that overlap.
+  level: understand
+- type: single-choice
+  stem: Price closes two M15 candles below a swing low, then closes back above it and the retest holds. How is the take classified?
+  options:
+    - [a, A reclaim]
+    - [b, A sweep, 'There were closes below.']
+    - [c, A breakout, 'Price closed back inside.']
+    - [d, A grab, 'There were closes beyond.']
+  answer: a
+  explanation: Closes beyond, then a close back inside with a holding retest, is the reclaim profile.
+  level: apply
+  classification: reclaim

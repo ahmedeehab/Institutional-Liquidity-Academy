@@ -1,0 +1,39 @@
+- type: single-choice
+  stem: Which three candles make a morning star?
+  options:
+    - [
+        a,
+        "A full bearish candle, a small candle that runs the low, and a full bullish candle closing beyond the first one's midpoint",
+      ]
+    - [b, Three bullish candles, 'That is a drive, not a star.']
+    - [c, A doji between two dojis, 'The bodies matter.']
+    - [d, Two bearish candles and a gap, 'The third must close beyond the midpoint.']
+  answer: a
+  explanation: Drive in, sweep, close beyond the first body's middle is the star sequence.
+  level: remember
+- type: single-choice
+  stem: Which candle of a star carries the sweep?
+  options:
+    - [a, The middle candle]
+    - [b, The first candle, 'It drives into the level.']
+    - [c, The third candle, 'It reverses.']
+    - [d, None of them, 'The middle candle runs the pool.']
+  answer: a
+  explanation: The small middle candle runs the pool and closes back.
+  level: understand
+- type: true-false
+  stem: A third candle that closes short of the first candle's midpoint still completes the star.
+  answer: false
+  explanation: The house rule needs a close beyond the midpoint; short of it, nothing reversed.
+  level: understand
+- type: single-choice
+  stem: The middle candle wicks 0.3 ATR under a swing low and closes back above it. How is the wick classified?
+  options:
+    - [a, A sweep]
+    - [b, A grab, 'The low is external and the move reverses.']
+    - [c, A breakout, 'There was no close below.']
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: External, wick only, back inside and reversing is the sweep profile.
+  level: apply
+  classification: sweep

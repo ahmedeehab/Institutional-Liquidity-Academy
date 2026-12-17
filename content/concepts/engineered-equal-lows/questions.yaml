@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Why do equal lows attract sell-side liquidity?
+  options:
+    - [a, 'Traders read them as support, buy above them and place stops just below']
+    - [b, Market makers are required to defend them, 'No such obligation exists; the orders come from traders.']
+    - [c, They always sit at round numbers, 'Sometimes, but that is not the reason.']
+    - [d, Volume is highest at the lows, 'Volume is not the pool; resting orders are.']
+  answer: a
+  explanation: Visible support invites buyers whose stops sit just below, plus breakdown sellers. Together they form the pool.
+  level: understand
+- type: true-false
+  stem: A sweep of equal lows should be bought on the first wick below the level.
+  answer: false
+  explanation: The run can continue until all stops are taken. Wait for the close back above and the displacement, then buy the retrace.
+  level: apply
+- type: single-choice
+  stem: Where does the stop belong on a long after an equal-lows sweep?
+  options:
+    - [a, Just under the equal-lows level, 'That level was just taken; it no longer protects.']
+    - [b, Below the low of the sweep wick plus spread]
+    - [c, Under the fair value gap, 'Too tight: normal retraces into the gap would stop you out.']
+    - [d, At the previous day's low, 'Only if that is the sweep extreme.']
+  answer: b
+  explanation: The extreme of the sweep is the invalidation; a close below it means the sell side was accepted.
+  level: apply
+- type: multi-select
+  stem: Which details make an equal-lows sweep more reliable?
+  options:
+    - [a, The lows sit in discount of the dealing range]
+    - [b, The sweep happens in a killzone]
+    - [c, A correlated market holds above its own lows]
+    - [d, Two candles have already closed below the lows, 'That is acceptance, not a sweep.']
+  answer: [a, b, c]
+  explanation: Location, time and SMT divergence all support the buy. Closes below turn the read into a breakdown.
+  level: analyze

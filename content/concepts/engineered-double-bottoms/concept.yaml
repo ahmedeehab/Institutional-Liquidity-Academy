@@ -1,0 +1,45 @@
+title: Engineered Double Bottoms
+noun: double bottom
+aliases: [double bottom liquidity, twin troughs]
+domains: [engineered-liquidity, pattern-recognition, market-manipulation]
+summary: >-
+  Two troughs at about the same price with a clear peak between them. Chartists buy the pattern with stops below
+  the troughs; the framework reads it as a sell-side pool that is usually run before the real rally.
+rulebookRefs: [detection.equalLevels, classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    The pattern recruits buyers early and parks their stops below the troughs. A run through the troughs fills a
+    larger buyer against those stops and shakes the early longs out before price rises.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.6], resolution: [1, 4], expansion: [2, 4] }
+  failures:
+    - [
+        Troughs too far apart,
+        'If the troughs differ by more than about 0.3 ATR, the run may stop at the higher one and never reach the real pool.',
+      ]
+    - [
+        Breakdown below the troughs,
+        'Closes below both troughs with displacement turn the pattern into a continuation lower.',
+      ]
+    - [Neckline holds after the run, 'If price cannot break the peak between the troughs, the rally lacks commitment.']
+candle: >-
+  The second bottom often prints a long lower wick; the sweep candle closes back above both bottoms.
+structure: >-
+  Two lows at about the same price with a reaction high between them; the sweep of the lows is the turn and the break of the reaction high confirms it.
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Daily double bottoms collect stops from position traders and are worth more than intraday ones.
+    H4: >-
+      The usual chart for the pattern. The peak between the troughs is the neckline and the first target.
+relationships:
+  nesting: >-
+    An H4 double bottom often holds M15 equal lows at its second trough; their M15 sweep triggers the H4 pattern.
+prerequisites: [engineered-equal-lows]
+related: [engineered-double-tops, engineered-sell-side-liquidity, liquidity-sweeps, accumulation-campaigns]
+difficulty: 2
+minutes: 12

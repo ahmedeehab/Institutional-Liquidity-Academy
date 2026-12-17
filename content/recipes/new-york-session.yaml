@@ -1,0 +1,20 @@
+title: New York runs the London low, then continues the day's move
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: ldn,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        session: london+30,
+        label: the London low,
+      }
+  - take:
+      { id: take, target: ldn, resolution: sweep, session: ny-am+100, penetration: [0.2, 0.6], label: the New York run }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

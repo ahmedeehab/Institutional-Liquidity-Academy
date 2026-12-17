@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which gate does this model add to the house rubric?
+  options:
+    - [a, 'Confluence: the entry in the OTE band']
+    - [b, SMT, 'SMT is an extra.']
+    - [c, A news release, 'Not part of the model.']
+    - [d, A second impulse, 'Not a rubric factor.']
+  answer: a
+  explanation: The OTE band at the entry is this model's own gate.
+  level: remember
+- type: single-choice
+  stem: The pullback's minor low is wicked into the gap and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A grab, 'It ran into a point of interest.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A breakout, 'No close below.']
+  answer: a
+  explanation: Through the minor low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A pullback that reaches the OTE band without taking any low is an A+ OTE continuation.
+  answer: false
+  explanation: The model is built on the IDM sweep; without it the setup is a plain OTE entry.
+  level: evaluate
+- type: single-choice
+  stem: The retracement closes below 79% of the shift. What do you do?
+  options:
+    - [a, Stand aside; the shift is at risk]
+    - [b, Add, 'Acceptance below the band is the warning.']
+    - [c, Move the stop lower, 'The premise is weakening.']
+    - [d, Nothing, 'It changes the trade.']
+  answer: a
+  explanation: Acceptance below the band means the shift may not hold.
+  level: evaluate

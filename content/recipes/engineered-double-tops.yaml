@@ -1,0 +1,19 @@
+title: Double top run above the peaks
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: double-top,
+        side: buy-side,
+        zone: premium,
+        touches: 2,
+        bars: 48,
+        tf: H1,
+        label: the double top,
+      }
+  - take: { id: take, target: pool, resolution: sweep, tf: H1, penetration: [0.2, 0.6], label: the run above the peaks }
+  - displace: { id: shift, direction: down, strength: 2.4, tf: H1 }
+  - retrace: { id: entry, into: fvg, depth: 0.5, tf: H1 }
+  - deliver: { id: target, target: swing-low, tf: H1 }

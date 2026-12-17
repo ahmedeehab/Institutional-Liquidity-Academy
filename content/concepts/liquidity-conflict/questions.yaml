@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is liquidity conflict?
+  options:
+    - [a, The lower-timeframe setup points against the higher-timeframe draw]
+    - [b, Two markets disagree, That is SMT.]
+    - [c, Two pools at one price, That is stacking.]
+    - [d, A range, Not specifically.]
+  answer: a
+  explanation: Timeframes disagree.
+  level: remember
+- type: single-choice
+  stem: How should a conflicting setup be traded?
+  options:
+    - [a, 'Smaller and only to the nearest pool, or skipped']
+    - [b, Full size to the far target, The higher timeframe usually wins.]
+    - [c, Without a stop, Never.]
+    - [d, Only with news, Not a rule.]
+  answer: a
+  explanation: Reduced size, near target.
+  level: apply
+- type: true-false
+  stem: Conflicts usually resolve in favour of the higher timeframe.
+  answer: true
+  explanation: The lower-timeframe move is often the pullback.
+  level: understand
+- type: single-choice
+  stem: Where does the aligned trade often begin after a conflicting trade?
+  options:
+    - [a, At the nearest pool where the conflicting trade ends]
+    - [b, At the session open only, 'Location, not time.']
+    - [c, At the far side of the range, Too far.]
+    - [d, Nowhere, The pool is the transition.]
+  answer: a
+  explanation: The end of the conflict is the start of alignment.
+  level: analyze

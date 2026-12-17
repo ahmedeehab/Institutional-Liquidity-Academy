@@ -1,0 +1,40 @@
+title: Distribution Campaigns
+noun: distribution range
+aliases: [distribution schematic, power of three distribution]
+domains: [market-manipulation, institutional-delivery-models, institutional-order-flow]
+summary: >-
+  A participant sells over time inside a range near the highs, sweeps the range high to fill the last of the size,
+  then breaks the range low and expands down. Classified as the hybrid sweep then breakout.
+rulebookRefs: [classification.hybrid, classification.sweep, classification.breakout]
+classification:
+  primary: hybrid
+  hybridSequence: [sweep, breakout]
+  intent: distribute
+  intentNote: >-
+    Selling a large position without collapsing price takes time and buyers. The range supplies both; the sweep of its
+    high supplies the last buyers at the best price; the break of its low starts the markdown once the selling is done.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.2, 0.8], resolution: [3, 24], expansion: [2.5, 5] }
+  failures:
+    - [
+        The low holds,
+        'If the range low is swept rather than broken, the range continues and the campaign is not finished.',
+      ]
+    - [Acceptance above the high, 'Closes above the range high with displacement turn the range into re-accumulation.']
+    - [Campaign against the higher-timeframe trend, 'A distribution range in a strong weekly uptrend is often a pause.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Locate the range in the daily premium; distribution happens high in the higher-timeframe range.
+    H1: >-
+      Map the range, the sweep of its high (the upthrust) and the break of its low with displacement.
+relationships:
+  chaining: >-
+    The H1 sweep of the range high is often an M15 false breakout; the M15 shift is the earliest entry for the H1
+    campaign.
+prerequisites: [liquidity-distribution, liquidity-sweeps, liquidity-breakouts]
+related: [accumulation-campaigns, liquidity-distribution, engineered-premium-liquidity, liquidity-cycling]
+difficulty: 4
+minutes: 18

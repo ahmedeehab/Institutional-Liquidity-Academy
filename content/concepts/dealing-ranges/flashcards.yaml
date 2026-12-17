@@ -1,0 +1,4 @@
+- ['Premium and discount?', "Above the dealing range's 50% is premium; below it is discount."]
+- ['House long location?', 'Discount, after a sweep of the range low.']
+- ['First target after an edge sweep?', 'Equilibrium, then the opposite edge.']
+- ['When is the range redrawn?', 'When an edge breaks with closes and displacement.']

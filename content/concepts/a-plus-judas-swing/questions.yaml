@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which window does this model add to the time gate?
+  options:
+    - [a, 'The London killzone, 02:00 to 05:00 New York time']
+    - [b, 'Any killzone', 'The model names London only.']
+    - [c, 'The silver bullet hour', 'That is another model.']
+    - [d, 'The Asian session', 'Asia builds the range.']
+  answer: a
+  explanation: The Judas swing is London's opening move; the model's window is London only.
+  level: remember
+- type: single-choice
+  stem: London wicks below the Asian low and closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "The Asian low is the session's main pool."]
+  answer: a
+  explanation: Through the low and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A London run in the direction of the daily bias is a Judas swing.
+  answer: false
+  explanation: The Judas goes against the bias; with the bias it is the move itself.
+  level: understand
+- type: single-choice
+  stem: The run comes at 05:40. What happens to the grade?
+  options:
+    - [a, 'The time gate is missed, so B at best']
+    - [b, Nothing, "The model's window is London."]
+    - [c, It becomes a C, 'One missed gate with enough points is a B.']
+    - [d, It becomes an A, 'A needs every gate.']
+  answer: a
+  explanation: Outside the model's window the time gate fails; one missed gate caps the grade at B.
+  level: evaluate

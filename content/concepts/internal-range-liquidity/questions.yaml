@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is internal range liquidity?
+  options:
+    - [a, 'The gaps, imbalances and internal swings inside a dealing range']
+    - [b, The stops beyond the range high and low, That is external range liquidity.]
+    - [c, The volume traded at the range midpoint, 'Equilibrium is a reference, not a pool.']
+    - [d, The liquidity of a lower timeframe, 'Internal refers to the range, not the timeframe.']
+  answer: a
+  explanation: IRL is what lies inside the range.
+  level: remember
+- type: single-choice
+  stem: Price has just run the range low and displaced higher. Where is the next objective?
+  options:
+    - [a, 'The gap the displacement left inside the range, then the range high']
+    - [b, The range low again, It was just run; returning there would fail the setup.]
+    - [c, A lower-timeframe sell-side pool, The delivery is now up.]
+    - [d, Nothing until the range high is broken, The gap is the entry on the way there.]
+  answer: a
+  explanation: External to internal, then internal to external.
+  level: apply
+- type: true-false
+  stem: Internal range liquidity is a good entry even when no edge of the range has been run.
+  answer: false
+  explanation: Without an external run, the gap has no direction; the run gives it one.
+  level: understand
+- type: single-choice
+  stem: A body closes through the whole gap the shift left. What does it mean?
+  options:
+    - [a, 'The rebalance failed: the setup is invalid']
+    - [b, The gap is now a better entry, A closed-through gap is no longer support.]
+    - [c, The target moved to the gap, Targets remain pools; the setup failed.]
+    - [d, 'Nothing: wicks matter, not bodies', Bodies decide; this body closed through.]
+  answer: a
+  explanation: A body through the gap invalidates the internal entry.
+  level: understand

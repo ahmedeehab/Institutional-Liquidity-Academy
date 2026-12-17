@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes two highs **equal** under the house rules?
+  options:
+    - [a, Within 0.1 ATR of each other and at least five bars apart]
+    - [b, Exactly the same price to the pip, Real equal highs are rarely identical; the rulebook uses an ATR tolerance.]
+    - [c, Any two highs on the same day, Time alone does not make a pool; the prices must match closely.]
+    - [d, Two highs touching a round number, A round number can add weight but is not the definition.]
+  answer: a
+  explanation: The rulebook's `detection.equalLevels` uses a 0.1 ATR tolerance and a minimum separation of five bars.
+  level: remember
+- type: true-false
+  stem: A candle that **closes** above equal highs on the event timeframe still counts as a sweep if price returns within three bars.
+  answer: false
+  explanation: A sweep never closes beyond the level. One close above and a return makes it a reclaim; sustained closes make it a breakout.
+  level: understand
+  classification: sweep
+- type: single-choice
+  stem: Where does the stop belong after selling a sweep of equal highs?
+  options:
+    - [a, Just above the equal-highs level, That level was just taken; it is no longer protection.]
+    - [b, Above the high of the sweep wick plus spread]
+    - [c, Below the fair value gap, That is on the wrong side for a short.]
+    - [d, At the opposite range edge, 'That is a target, not a stop.']
+  answer: b
+  explanation: The sweep's extreme is the invalidation. A close above it means the buy side was accepted.
+  level: apply
+- type: multi-select
+  stem: Which conditions **raise** the reliability of an equal-highs sweep?
+  options:
+    - [a, The highs sit in premium of the dealing range]
+    - [b, The higher-timeframe draw on liquidity is lower]
+    - [c, A correlated market fails to sweep its own highs]
+    - [d, Price has already closed above the highs twice, That is acceptance; the sweep read no longer applies.]
+  answer: [a, b, c]
+  explanation: Premium location, an aligned higher-timeframe draw and SMT divergence all support the sell. Closes above invalidate it.
+  level: analyze

@@ -1,0 +1,26 @@
+title: The low that broke structure holds while the pullback runs the internal low above it
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the break that makes its low strong }
+  - build:
+      {
+        id: internal,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        bars: 16,
+        label: the internal low above the strong low,
+      }
+  - take:
+      {
+        id: take,
+        target: internal,
+        resolution: sweep,
+        penetration: [0.2, 0.6],
+        label: the pullback that holds the strong low,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

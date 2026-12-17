@@ -1,0 +1,53 @@
+title: Power of Three (Daily)
+noun: daily power of three
+aliases: [AMD model, accumulation manipulation distribution, daily PO3]
+domains: [session-behavior, ict-concepts, institutional-delivery-models]
+summary: >-
+  The day opens and ranges near the open (accumulation), London runs a low below it (manipulation), and the day expands
+  the other way (distribution). The entry is the gap of the expansion; the target is the day's buy-side. Classified as
+  a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    A bullish day needs sellers to buy from. Running below the open fills the day's buying against early sellers and
+    their stops; the expansion away from the open is the delivery of that position.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [
+        Manipulation with the bias,
+        'A run above the open on a bullish day is the expansion starting early, not the trap.',
+      ]
+    - [Acceptance below the open, 'Closes below the early low that hold through London turn the day bearish.']
+    - [No expansion by New York, 'If New York cannot leave the open, the day is a range day.']
+candle: >-
+  The daily candle forms a lower wick below the open and a large body above it; on M15 the run below the open closes
+  back above the early low.
+structure: >-
+  Early low near the open, swept in London, then a shift up through the early high: the run is the low of the day.
+mtf:
+  band: intraday
+  notes:
+    D1: Read the bias; a bullish daily candle opens near its low.
+    M15: Mark the midnight open and the early low; trade the gap after the run below them.
+model:
+  window: The London killzone for the manipulation, New York AM for the distribution.
+  timeframes: { bias: D1, setup: H1, entry: M15 }
+  entry: limit
+  checklist:
+    - The daily bias is bullish (bearish in the mirror).
+    - Mark the midnight open and the early range around it.
+    - London runs below the open and closes back above the early low.
+    - Displacement up leaves a gap above the open.
+    - A limit at the gap's midpoint, the stop below the run.
+  stop: Below the manipulation low.
+  target: The day's buy-side pool, then the prior day's high.
+  rr: [2, 5]
+prerequisites: [london-open-model, dealing-ranges]
+related: [london-open-model, ny-open-model, market-maker-buy-model, session-inducement]
+difficulty: 3
+minutes: 12

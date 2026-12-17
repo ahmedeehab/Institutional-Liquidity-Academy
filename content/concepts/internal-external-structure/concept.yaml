@@ -1,0 +1,46 @@
+title: Internal and External Structure
+noun: internal swing
+aliases: [internal range liquidity, external range liquidity, IRL, ERL, sub-structure]
+domains: [market-structure, ict-concepts, multi-timeframe-analysis]
+summary: >-
+  External structure is the swing high and low that bound the dealing range; internal structure is every swing inside
+  it. Internal swings are grabbed on the way; external swings are what the move is for. Classified as a grab.
+rulebookRefs: [classification.grab]
+classification:
+  primary: grab
+  intent: induce
+  intentNote: >-
+    Inside a leg, small swings attract early traders and their stops. Taking those internal stops costs the participant
+    little and refuels the move toward the external pool, where the real liquidity rests.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 2], expansion: [1, 2.5] }
+  failures:
+    - [
+        Internal swing closed through,
+        'A close beyond the internal swing against the move is a change of character, not a grab.',
+      ]
+    - [
+        Internal mistaken for external,
+        "Fading a move at an internal swing because it looks like a high is the commonest error; the dealing range's extreme is what matters.",
+      ]
+    - [Grab too deep, 'More than 0.3 ATR into the internal pool is past the grab profile; the move may be turning.']
+candle: >-
+  The grab is a short wick through the internal swing on a small candle that closes back inside, followed by candles in
+  the leg's direction.
+structure: >-
+  Internal swings break and re-form inside the leg without changing the trend; the external swings of the dealing range
+  decide the structure.
+mtf:
+  band: intraday
+  notes:
+    H4: The H4 dealing range defines what is external, its swing high and swing low.
+    M15: Everything inside the H4 range is internal on M15; a grab of it is fuel, not a reversal.
+relationships:
+  nesting: >-
+    Internal structure on one timeframe is the external structure of the next timeframe down: an M15 internal swing is
+    an M5 external swing.
+prerequisites: [swing-points, dealing-ranges]
+related: [engineered-internal-liquidity, engineered-external-liquidity, internal-to-external-transfers, liquidity-grabs]
+difficulty: 2
+minutes: 12

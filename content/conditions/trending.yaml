@@ -1,0 +1,21 @@
+id: trending
+title: Trending market
+summary: Efficiency above 0.5 in either direction; pullbacks are shallow, internal liquidity is taken quickly and external pools are run.
+description: |
+  A trending market is measured by efficiency, not direction: net movement divided by the sum of bar movements stays above 0.5. Pullbacks are shallow — often only to the first fair value gap or the 50% of the last leg — and internal liquidity on the pullback side is grabbed and left behind quickly.
+
+  In strong trends, engineered liquidity is consumed in stride. Equal lows in an uptrend rarely last a session; buy-side pools above are broken with displacement and retested from the other side. The risk is the late entry: by the time a trend is obvious, its external target may already be close.
+teachingNotes: |
+  - Favour breakouts with far-side retests and grabs of internal liquidity in the trend direction.
+  - Reversal ideas need an external sweep plus a higher-timeframe market structure shift, not just a wick.
+  - Measure how far the next external pool is before entering; a trend with no liquidity left ahead tends to stall.
+overlay:
+  condition: trending
+  regimeWeights: { trend-up: 1, trend-down: 1 }
+  volatility: { multiplier: 1.05, clustering: 0.5, atrPercentile: [40, 80] }
+  trendEfficiency: [0.55, 0.8]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

@@ -1,0 +1,28 @@
+title: One market makes a lower low and its correlated twin does not
+orientation: follow-condition
+instrument: fx-major
+correlated: true
+events:
+  - build:
+      {
+        id: low,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: external,
+        touches: 2,
+        bars: 36,
+        label: the lows both markets share,
+      }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: london+30,
+        penetration: [0.2, 0.6],
+        label: the lower low only one market makes,
+      }
+  - smt: { id: smt, extreme: low, leader: primary, label: the SMT divergence }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

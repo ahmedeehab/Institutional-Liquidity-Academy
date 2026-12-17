@@ -1,0 +1,40 @@
+title: Head and Shoulders
+noun: head and shoulders
+aliases: [H&S, inverse head and shoulders, head-and-shoulders top, neckline break]
+domains: [pattern-recognition, market-manipulation, liquidity-engineering]
+summary: >-
+  A left shoulder, a higher head that runs it, and a lower right shoulder, with a neckline under the troughs. The head
+  is a sweep; the close through the neckline is the decision. Classified as the breakout of the neckline.
+rulebookRefs: [detection.zigzagAtr, classification.breakout]
+classification:
+  primary: breakout
+  intent: distribute
+  intentNote: >-
+    The head runs the buy stops above the left shoulder and fills selling against them. The lower right shoulder shows
+    buyers can no longer reach the high, and the close through the neckline releases the stops under the troughs, which
+    extend the distribution.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 1.2], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Neckline break closes back,
+        'A close through the neckline that is reclaimed within a few candles is a trap; the stops under it were the target.',
+      ]
+    - [Right shoulder runs the head, 'If the right shoulder takes the head, the market made a higher high, not a top.']
+    - [Against the higher-timeframe draw, 'A top under a higher-timeframe buy-side draw usually fails at the neckline.']
+candle: >-
+  The head is often a pin bar or an engulfing candle at the high; the neckline break is a displacement candle that
+  closes through it.
+structure: >-
+  The head is a higher high that fails, the right shoulder a lower high, and the close through the neckline a change of
+  character.
+mtf:
+  band: swing
+  notes:
+    H4: Mark the shoulders, the head and the neckline on H4.
+    M15: Trade the M15 close through the neckline and the return into its gap.
+prerequisites: [swing-points, change-of-character]
+related: [quasimodo, engineered-double-tops, change-of-character, triple-tops-bottoms]
+difficulty: 2
+minutes: 12

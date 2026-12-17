@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: When are equal lows inducement rather than a target?
+  options:
+    - [a, When they sit just in front of a point of interest]
+    - [b, When they have three touches, 'Touches make them obvious, not bait.']
+    - [c, When they form in Asia, 'Session does not decide it.']
+    - [d, When they are in premium, 'Premium equal lows are usually targets.']
+  answer: a
+  explanation: The zone behind them is the real level; the equal lows supply its liquidity.
+  level: understand
+- type: true-false
+  stem: In an equal-level inducement, the reversal comes from the equal lows themselves.
+  answer: false
+  explanation: The run goes through the equal lows; the reversal comes from the zone behind them.
+  level: understand
+- type: single-choice
+  stem: Price runs through equal lows, wicks into the order block below and closes back above the lows. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The run reached the zone; it was not shallow.']
+  answer: a
+  explanation: A run through the level that closes back above it is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: Equal lows sit 2.5 ATR above the order block. What is most likely?
+  options:
+    - [a, They are taken separately; the zone is not reached in the same move]
+    - [b, One wick takes both, 'Too far for one move.']
+    - [c, The zone is irrelevant, 'It is still the level; it is just further away.']
+    - [d, The equal lows will hold, 'Distance does not make them hold.']
+  answer: a
+  explanation: Bait works best within about 1.5 ATR of the zone it guards.
+  level: analyze

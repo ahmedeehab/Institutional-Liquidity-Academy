@@ -1,0 +1,40 @@
+- type: single-choice
+  stem: In this framework, what is a double top first?
+  options:
+    - [a, A buy-side pool above the two peaks]
+    - [
+        b,
+        A sell signal at the second peak,
+        'That is the classic reading, which puts the stop exactly where the pool is.',
+      ]
+    - [c, A support level at the neckline, 'The neckline is a target, not the pool.']
+    - [d, Proof that buyers are exhausted, 'The pattern alone proves nothing about order flow.']
+  answer: a
+  explanation: The stops of everyone who sold the pattern sit above the peaks, which makes them a buy-side pool.
+  level: understand
+- type: true-false
+  stem: A run above both peaks that closes back below and then breaks the neckline is consistent with an engineered double top.
+  answer: true
+  explanation: The run takes the pattern's stops; the neckline break confirms the decline.
+  level: understand
+  classification: sweep
+- type: single-choice
+  stem: What is the first target after selling the sweep of a double top?
+  options:
+    - [a, The neckline between the peaks]
+    - [b, The high of the run, 'That is the stop.']
+    - [c, The next equal highs above, 'That is the wrong direction.']
+    - [d, Any round number, 'Round numbers matter, but the pattern gives a structural target.']
+  answer: a
+  explanation: The trough between the peaks holds the nearest sell-side liquidity and confirms the move when it breaks.
+  level: apply
+- type: single-choice
+  stem: Which divergence strengthens a double-top sweep?
+  options:
+    - [a, The correlated market prints a lower second peak]
+    - [b, The correlated market prints a higher second peak too, 'Agreement is not divergence.']
+    - [c, Volume rises on the first peak, 'Not a divergence between markets.']
+    - [d, The RSI makes a higher high, 'Indicators are outside this framework.']
+  answer: a
+  explanation: When one market runs its peaks and the other cannot, the strength behind the run is not real. That is SMT divergence.
+  level: analyze

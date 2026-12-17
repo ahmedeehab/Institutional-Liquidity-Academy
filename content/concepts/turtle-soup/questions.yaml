@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What kind of level does turtle soup fade?
+  options:
+    - [a, 'An old, obvious high or low']
+    - [b, A fresh high from a few bars ago, 'Fresh levels hold few orders.']
+    - [c, A fair value gap, 'That is an array, not a level.']
+    - [d, The midnight open, 'That is a reference price.']
+  answer: a
+  explanation: Old levels hold the most stops and breakout orders.
+  level: remember
+- type: single-choice
+  stem: One candle trades 0.3 ATR above the old high and closes back below it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'A grab is shallower and minor.']
+  answer: a
+  explanation: Through the high and closed back below is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A body that closes above the old high still allows a turtle soup entry on the next candle.
+  answer: false
+  explanation: A close above is a breakout; the fade is invalid.
+  level: understand
+- type: single-choice
+  stem: Where does the turtle soup stop go?
+  options:
+    - [a, "Above the run candle's wick"]
+    - [b, 'Below the old high', 'That is inside the trade.']
+    - [c, 'Above the next higher high', 'Too wide for the model.']
+    - [d, 'At the target', 'That is the exit.']
+  answer: a
+  explanation: The wick high is where the fade is wrong.
+  level: apply

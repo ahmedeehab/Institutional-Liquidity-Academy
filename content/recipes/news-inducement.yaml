@@ -1,0 +1,20 @@
+title: Price drifts into the pre-release highs and the release spike sweeps them before the real move
+orientation: follow-condition
+instrument: fx-major
+news: { clock: '08:30', title: US CPI, jump: 2.5 }
+events:
+  - build:
+      {
+        id: pre,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: internal,
+        touches: 2,
+        bars: 24,
+        label: the pre-release highs,
+      }
+  - take:
+      { id: take, target: pre, resolution: sweep, clock: '08:30', penetration: [0.3, 0.8], label: the release spike }
+  - displace: { id: shift, direction: down, strength: 2.6 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

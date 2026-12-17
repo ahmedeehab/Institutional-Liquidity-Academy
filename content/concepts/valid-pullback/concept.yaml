@@ -1,0 +1,37 @@
+title: Valid Pullback
+noun: valid pullback
+aliases: [pullback validation, candle liquidity sweep, confirmed pullback]
+domains: [smart-money-concepts, market-structure, pattern-recognition]
+summary: >-
+  A pullback counts only when it takes the liquidity of the candle before it: that candle's low in an uptrend. Until
+  then the new high is not a confirmed swing, and a break above it is not a BOS. It is the smallest form of inducement.
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Traders chasing the push to a new high rest stops under the last candle's low. Taking that low collects their exits
+    and lets new buyers enter at a discount to the high, so the high becomes a level the market has accepted.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.5], resolution: [1, 2], expansion: [1.5, 3] }
+  failures:
+    - [Inside pullback, 'A pullback that never trades below the prior candle leaves the high unconfirmed.']
+    - [Close below the candle low, 'Acceptance below it turns the pullback into a deeper retracement.']
+    - [Opposite break, 'A close below the leg origin means the push to the high was the inducement instead.']
+candle: >-
+  The pullback candle trades below the low of the candle that made the high and closes back above it; one to three
+  candles, often an inside bar first.
+structure: >-
+  A push to a new high, then a pullback that takes the prior candle's low. Only then is the high a swing high, and only
+  a close above a confirmed high is a break of structure.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the candle that made the high and its low.
+    M5: Watch the pullback take that low and close back above it before treating the high as a swing.
+prerequisites: [swing-points, break-of-structure]
+related: [inducement-idm, inside-bars, swing-points, displacement]
+difficulty: 2
+minutes: 10

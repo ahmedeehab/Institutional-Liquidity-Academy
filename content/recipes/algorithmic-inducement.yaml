@@ -1,0 +1,26 @@
+title: Minor equal lows are run in the 09:50 macro window before the New York delivery
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 24,
+        label: the minor equal lows,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        clock: '09:52',
+        penetration: [0.15, 0.5],
+        label: the macro-window run,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

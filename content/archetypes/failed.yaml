@@ -1,0 +1,16 @@
+id: failed
+title: Failed
+summary: The setup forms and triggers, but confirmation fails — the array breaks, price accepts beyond the take and the stop is hit.
+description: |
+  Failed examples show the concept forming correctly and then not working. The take happens, the reaction is shallow and breaks no structure, the retracement trades through the array, and price closes beyond the swept extreme. The take was acceptance, not manipulation.
+
+  Studying failures teaches the invalidation signals: no displacement, no market structure shift, closes beyond the extreme, and liquidity on the other side that was the real draw.
+modifier:
+  archetype: failed
+  noise: { wickMultiplier: 1.1, bodyJitterAtr: 0.04 }
+  extraInducements: 0
+  extraLiquidityTargets: 0
+  failConfirmation: true
+  trapOppositeSide: false
+  overlappingZones: false
+  timeframeDepth: 1

@@ -1,0 +1,33 @@
+title: Algorithmic Inducement
+noun: algorithmic inducement
+aliases: [time-based inducement, macro inducement, algorithm run]
+domains: [ict-concepts, market-manipulation, session-behavior]
+summary: "Inducement timed by the delivery algorithm: in the short macro windows (such as 09:50 to 10:10 New York time) price runs a minor pool against the day's direction, then delivers the real move. Time, not just structure, marks the trap. Classified as a sweep."
+rulebookRefs: [classification.sweep, detection.equalLevels]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: The algorithm seeks liquidity at set times. In each macro window it runs the nearest small pool to collect the orders it needs, then delivers toward the draw; the timing is the fingerprint of the run.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.5]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Outside the window, A run outside the macro windows lacks the timing that defines it.]
+    - [Against the draw, 'A run in the direction of the draw is delivery, not inducement.']
+    - [No shift after the window, 'If price keeps going after the window closes, the run was real.']
+candle: A sharp run in the minutes before or after the hour, then a shift with displacement as the window ends.
+structure: A minor pool against the draw is run inside the window; the shift points back at the draw.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the draw of the session and the small pools against it.
+    M5: 'Watch the macro windows: 08:50 to 09:10, 09:50 to 10:10, 10:50 to 11:10.'
+    M1: Enter after the run inside the window and the shift.
+prerequisites: [killzones, engineered-inducement]
+related: [news-inducement, session-inducement, silver-bullet, killzones]
+difficulty: 3
+minutes: 12

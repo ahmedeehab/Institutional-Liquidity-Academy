@@ -1,0 +1,27 @@
+title: The New York open runs the London low, then the morning trend is entered in its gap
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: ldn,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        session: london+30,
+        label: the London low,
+      }
+  - take:
+      {
+        id: take,
+        target: ldn,
+        resolution: sweep,
+        session: ny-am+95,
+        penetration: [0.2, 0.6],
+        label: the New York open run,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: swing-high }

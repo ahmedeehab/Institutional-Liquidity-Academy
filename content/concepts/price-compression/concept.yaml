@@ -1,0 +1,32 @@
+title: Compression
+noun: compression
+aliases: [price compression, volatility contraction, coiling]
+domains: [institutional-order-flow, pattern-recognition, liquidity-engineering]
+summary: 'A market state in which the range of each swing shrinks: lower highs and higher lows, smaller candles, liquidity piling up on both sides. It stores the energy for the expansion that follows, usually after one side is run. Classified as a sweep.'
+rulebookRefs: [detection.range, detection.trendline, classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: While price coils, both sides fill with stops and breakout orders. The participant building a position lets the range tighten, then runs one side to complete the position before the expansion.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: low
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [2, 4]
+  failures:
+    - [Breakout without a run, The first clean break out of compression is often false.]
+    - [Both sides run, 'When both sides are run, wait for the next structure.']
+    - [Compression at the draw, Compression into a higher-timeframe array can resolve against you.]
+candle: Shrinking bodies and wicks, inside bars, few closes beyond the converging lines.
+structure: Lower highs and higher lows converging; internal breaks fail until one side is run.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the converging lines and the pools beyond them.
+    M15: Wait for the run of one side and a shift the other way.
+prerequisites: [dealing-ranges, engineered-trendline-liquidity]
+related: [price-expansion, compression-inducement, triangles, wedges]
+difficulty: 2
+minutes: 10

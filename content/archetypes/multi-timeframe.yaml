@@ -1,0 +1,16 @@
+id: multi-timeframe
+title: Multi-timeframe
+summary: The pool and its take live on the higher timeframe while the trigger and entry form on the lower one.
+description: |
+  Multi-timeframe examples split the concept across timeframes: liquidity is built and taken on the higher timeframe, while displacement, the fair value gap and the entry form on the lower one inside the higher-timeframe candle. On the lower timeframe the take can look like a breakout; on the higher one it is a sweep.
+
+  Switch between the timeframes the example lists. The same bars tell a different story at each scale, and the conflict between them is part of the lesson.
+modifier:
+  archetype: multi-timeframe
+  noise: { wickMultiplier: 1, bodyJitterAtr: 0.03 }
+  extraInducements: 0
+  extraLiquidityTargets: 0
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: false
+  timeframeDepth: 3

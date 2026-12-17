@@ -1,0 +1,33 @@
+title: Liquidity Alignment
+noun: liquidity alignment
+aliases: [timeframe alignment, aligned draw, top-down alignment]
+domains: [multi-timeframe-analysis, trade-execution, institutional-delivery-models]
+summary: The higher-timeframe draw, the intermediate structure and the lower-timeframe setup all point the same way. With alignment, a run against the draw on the low timeframe is an entry with every timeframe behind it. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: expand
+  intentNote: When the daily draw, the H1 structure and the M15 delivery agree, participants on every timeframe push the same way. A lower-timeframe run against that flow is the cheapest place to join it.
+  probability: high
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [One timeframe disagrees, 'Without full alignment, it is a conflict: trade it smaller or to the nearest pool.']
+    - [The draw is reached, 'Once the higher-timeframe draw is taken, alignment ends.']
+    - [Alignment late in the move, Alignment after a long run leaves little room to the draw.]
+candle: 'With the flow: large bodies; against it: small overlapping candles.'
+structure: Breaks of structure on every timeframe point the same way.
+mtf:
+  band: swing
+  notes:
+    H4: Set the draw.
+    H1: Confirm the structure points at it.
+    M15: Trade the run against the draw and the shift toward it.
+prerequisites: [draw-on-liquidity, external-bos]
+related: [liquidity-conflict, liquidity-nesting, draw-on-liquidity, a-plus-ote-continuation]
+difficulty: 2
+minutes: 12

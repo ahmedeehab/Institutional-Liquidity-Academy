@@ -1,0 +1,10 @@
+title: A head that sweeps the left shoulder, then the neckline breaks
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: hs, pattern: head-and-shoulders, side: buy-side, bars: 48, label: the head and shoulders }
+  - take: { id: neck, target: hs.neckline, resolution: breakout, label: the neckline break }
+  - displace: { id: leg, direction: down, strength: 1.8, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What are the three phases of the daily power of three?
+  options:
+    - ['a', 'Accumulation, manipulation, distribution']
+    - ['b', 'Breakout, retest, continuation', 'That is a breakout model.']
+    - ['c', 'Sweep, grab, reclaim', 'Those are take classes.']
+    - ['d', 'Asia, London, New York', 'Sessions, not phases.']
+  answer: a
+  explanation: The day accumulates near the open, manipulates past it and distributes away.
+  level: remember
+- type: single-choice
+  stem: On a bullish day, London wicks below the early low and closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "The early low is the day's main pool."]
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: On a bullish day, the model buys above the midnight open.
+  answer: false
+  explanation: It buys after the run below the open; above the open is premium for the day.
+  level: understand
+- type: single-choice
+  stem: Closes below the early low hold through London. What does that mean?
+  options:
+    - [a, The day may be bearish; the model is invalid]
+    - [b, A deeper manipulation, 'Held closes are acceptance.']
+    - [c, Buy more, 'The premise failed.']
+    - [d, Nothing, 'It is the invalidation.']
+  answer: a
+  explanation: Acceptance below the early low ends the bullish read.
+  level: evaluate

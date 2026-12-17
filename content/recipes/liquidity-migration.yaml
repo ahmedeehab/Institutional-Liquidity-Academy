@@ -1,0 +1,19 @@
+title: Latest higher low closed through and reclaimed
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 30, label: the migrated low }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: reclaim,
+        penetration: [0.3, 0.7],
+        closes: [1, 2],
+        within: 5,
+        label: the reclaim,
+      }
+  - displace: { id: resume, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: order-block, depth: 0.6 }
+  - deliver: { id: target, target: swing-high }

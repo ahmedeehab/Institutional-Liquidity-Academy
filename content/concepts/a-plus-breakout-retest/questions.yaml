@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Bodies close beyond the compression with displacement and do not return within the window. Classify the take.
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'Bodies closed beyond and held.']
+    - [c, A reclaim, 'Price did not return inside.']
+    - [d, A grab, 'A grab has no closes beyond.']
+  answer: a
+  explanation: Closes beyond that are accepted make a breakout.
+  level: apply
+  classification: breakout
+- type: single-choice
+  stem: Why does a tight compression matter for the A+ grade?
+  options:
+    - [a, The retest can be deep in the breakout leg without closing back inside]
+    - [b, It guarantees a breakout, 'Nothing guarantees it.']
+    - [c, It adds a gate, 'It helps the location gate.']
+    - [d, It replaces the daily bias, 'The daily bias is still a gate.']
+  answer: a
+  explanation: With a tight range the old high sits low in the breakout leg, so a deep retest stays above it.
+  level: analyze
+- type: true-false
+  stem: Most breakout retests grade A+.
+  answer: false
+  explanation: Most retests are shallow and miss the location gate, so they grade B.
+  level: understand
+- type: single-choice
+  stem: Where is the stop?
+  options:
+    - [a, Back inside the compression]
+    - [b, At the breakout high, 'That is above the entry.']
+    - [c, At the external high, 'That is the target area.']
+    - [d, At the retest's wick only, 'Too tight for a breakout.']
+  answer: a
+  explanation: A close back inside the compression is where the breakout is wrong.
+  level: remember

@@ -1,0 +1,119 @@
+# The house A+ rubric (grading v1). The grader reads a scenario's trade plan at the moment of entry and scores it on
+# twelve factors in six groups; weights add up to 13 and seven factors are gates. The same rubric drives the
+# scorecard under every A+ example, the grading questions and the pre-trade checklist.
+version: 1.0.0
+factors:
+  - id: htf-bias
+    group: narrative
+    label: Trades with the daily bias
+    weight: 2
+    gate: true
+    rule: >-
+      The completed daily closes moved at least **1 daily ATR** in the trade's direction over the **ten days** before
+      the entry.
+  - id: draw
+    group: narrative
+    label: Aims at a real draw
+    weight: 1
+    gate: true
+    rule: >-
+      The target is an **external** pool, a session or prior-day extreme, a pool with session or higher-timeframe
+      significance of **60** or more, or a level touched **twice** or more with a liquidity score of **50** or more.
+  - id: time
+    group: time
+    label: Takes liquidity in a killzone
+    weight: 1
+    gate: true
+    rule: >-
+      The take happens in the **London** (02:00–05:00), **New York AM** (07:00–10:00) or **London close**
+      (10:00–12:00) killzone, New York time, or in the window the model names.
+  - id: liquidity
+    group: liquidity
+    label: Takes meaningful liquidity
+    weight: 1
+    gate: true
+    rule: >-
+      The pool taken is **external**, comes from a higher timeframe than the chart it is taken on, has a liquidity
+      score of **50** or more or session significance of 60 or more, or is the IDM run into a point of interest.
+  - id: inducement
+    group: liquidity
+    label: Clears the inducement first
+    weight: 1
+    gate: false
+    rule: The take runs the IDM, or other pools on the same side are taken in the **24 hours** before it.
+  - id: shift
+    group: structure
+    label: Displacement confirms the turn
+    weight: 1
+    gate: true
+    rule: >-
+      After the take, a structure break with displacement in the trade's direction, or at least **2 ATR** of
+      displacement bodies.
+  - id: smt
+    group: structure
+    label: SMT confirms the take
+    weight: 1
+    gate: false
+    rule: A correlated market refused to make the same extreme.
+  - id: location
+    group: location
+    label: Enters in discount (premium for shorts)
+    weight: 1
+    gate: true
+    rule: >-
+      The entry is at least **50%** back into the leg from the take's extreme to the displacement's: below the leg's
+      equilibrium for a long, above it for a short.
+  - id: confluence
+    group: location
+    label: Two reasons at the entry
+    weight: 1
+    gate: false
+    rule: >-
+      The entry zone overlaps another array or sits inside a higher-timeframe array or the **62–79%** OTE band, or the
+      take tapped a point of interest.
+  - id: reward
+    group: risk
+    label: Pays at least 2 R
+    weight: 1
+    gate: true
+    rule: The planned target is at least **twice** the distance from the entry to the stop.
+  - id: reward-3
+    group: risk
+    label: Pays 3 R or more
+    weight: 1
+    gate: false
+    rule: The planned target is at least **three times** the distance from the entry to the stop.
+  - id: calendar
+    group: risk
+    label: No release while the trade is open
+    weight: 1
+    gate: false
+    rule: No high-impact release falls between the entry and the exit.
+grades:
+  - grade: A+
+    minScore: 11
+    maxMissedGates: 0
+    meaning: Every gate and at least three of the five extras. Take it at the full planned risk.
+  - grade: A
+    minScore: 9
+    maxMissedGates: 0
+    meaning: Every gate and one or two extras. Take it at the planned risk, or a little less.
+  - grade: B
+    minScore: 7
+    maxMissedGates: 1
+    meaning: >-
+      Every gate with no extras, or one gate missing. Wait for the missing piece, or take it at reduced risk.
+  - grade: C
+    minScore: 0
+    maxMissedGates: 12
+    meaning: Two or more gates missing, or too few points. No trade.
+params:
+  htfLookbackDays: 10
+  htfMinMoveAtr: 1
+  liquidityMinScore: 50
+  significanceMin: 60
+  shiftMinBodyAtr: 2
+  locationMinRetracement: 0.5
+  ote: [0.62, 0.79]
+  minReward: 2
+  bonusReward: 3

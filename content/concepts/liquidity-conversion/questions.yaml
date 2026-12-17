@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What proves a level has converted?
+  options:
+    - [a, A far-side retest that holds without a close back through]
+    - [b, The first close beyond, 'That starts the breakout; it does not prove conversion.']
+    - [c, Three touches before the break, 'That builds the pool.']
+    - [d, A gap away from the level, 'Not required.']
+  answer: a
+  explanation: The defence on the retest is the conversion.
+  level: understand
+- type: true-false
+  stem: A converted level becomes stronger with every retest.
+  answer: false
+  explanation: Each retest uses up the defence; first retests are strongest.
+  level: understand
+- type: single-choice
+  stem: Where does the stop go on a conversion retest long?
+  options:
+    - [a, "Below the level, beyond the retest's extreme"]
+    - [b, Above the level, 'Wrong side for a long.']
+    - [c, At the next pool, 'That is the target.']
+    - [d, At the start of the breakout, 'Too far; the retest defines the risk.']
+  answer: a
+  explanation: A close back through the level beyond the retest extreme ends the trade.
+  level: apply
+- type: single-choice
+  stem: Which event starts a conversion?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'A sweep returns inside; nothing converts.']
+    - [c, A grab, 'Grabs continue without breaking the level.']
+    - [d, A reclaim, 'A reclaim returns inside.']
+  answer: a
+  explanation: Only an accepted break converts the level.
+  level: remember
+  classification: breakout

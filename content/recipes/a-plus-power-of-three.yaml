@@ -1,0 +1,37 @@
+title: Accumulation at the open, manipulation below its equal lows in London, distribution with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      {
+        id: pullback,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 30,
+        label: the pullback into discount,
+      }
+  - build:
+      {
+        id: low,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 20,
+        label: the equal lows near the open,
+      }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: london+20,
+        candle: power-of-three,
+        label: the manipulation below the open,
+      }
+  - displace: { id: expansion, direction: up, strength: 2.0, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high, label: the distribution }

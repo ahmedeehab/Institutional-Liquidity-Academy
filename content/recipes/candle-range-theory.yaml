@@ -1,0 +1,9 @@
+title: The low of an H1 range candle run on M15, then its high
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: crt, pattern: candle-range, side: sell-side, tf: H1, label: the H1 range candle }
+  - take: { id: take, target: crt.low, resolution: sweep, tf: M15, label: the run below the range }
+  - displace: { id: expansion, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: crt.high, label: the other end of the range }

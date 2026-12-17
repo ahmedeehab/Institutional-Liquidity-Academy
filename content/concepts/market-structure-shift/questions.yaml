@@ -1,0 +1,36 @@
+- type: multi-select
+  stem: Which conditions define a market structure shift under the house rules?
+  options:
+    - [a, A sweep of external liquidity]
+    - [b, A close through the opposite internal swing within ten bars]
+    - [c, Displacement that leaves a fair value gap]
+    - [d, A close beyond the swept swing, 'That makes the take a breakout, not a sweep.']
+  answer: [a, b, c]
+  explanation: The sweep, the break within the window and the displacement together make the shift.
+  level: remember
+- type: single-choice
+  stem: Where does the stop go on an MSS trade?
+  options:
+    - [a, 'Beyond the swept extreme, plus spread']
+    - [b, At the broken internal swing, 'That is where price retests.']
+    - [c, At the fair value gap, 'That is the entry.']
+    - [d, Beyond the target, 'Stops go behind the trade.']
+  answer: a
+  explanation: The swept extreme is the invalidation; beyond it the sweep was a breakout.
+  level: apply
+- type: true-false
+  stem: A break of the internal swing thirty bars after the sweep is a market structure shift.
+  answer: false
+  explanation: The house window is ten bars; later breaks are ordinary structure.
+  level: understand
+- type: single-choice
+  stem: A sell-side sweep is followed by displacement up through the internal high. How is the sequence classified?
+  options:
+    - [a, Hybrid sweep → breakout]
+    - [b, A sweep only, 'The internal swing was broken as well.']
+    - [c, A breakout only, 'The take at the low was a sweep.']
+    - [d, A reclaim, 'Nothing closed beyond the low.']
+  answer: a
+  explanation: Sweep at the extreme, then a breakout of the internal swing, is the hybrid sequence.
+  level: apply
+  classification: hybrid

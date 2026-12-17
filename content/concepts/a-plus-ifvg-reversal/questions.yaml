@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What inverts the rally's gap?
+  options:
+    - [a, A body closing through it]
+    - [b, A wick through it, 'A wick does not invert it.']
+    - [c, The sweep of the high, 'That comes before the inversion.']
+    - [d, Time, 'Price action inverts it.']
+  answer: a
+  explanation: A body through the gap traps its buyers and flips it.
+  level: remember
+- type: single-choice
+  stem: The external high is wicked in the New York AM killzone and the candle closes back below it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'The external high is the main pool.']
+  answer: a
+  explanation: Through the high and closed back below is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: In a rising daily market, this short can still grade A+.
+  answer: false
+  explanation: The daily bias is a gate; against it the setup is a B at best.
+  level: evaluate
+- type: single-choice
+  stem: Why is the A+ entry deep in the inverted gap rather than at its near edge?
+  options:
+    - [a, Deep entries sit higher in the leg and closer to the stop]
+    - [b, The near edge is never reached, 'It usually is.']
+    - [c, The rubric forbids edges, 'The rubric measures location.']
+    - [d, To avoid the release, 'News is separate.']
+  answer: a
+  explanation: Deeper is further back into the leg (premium for a short) and nearer the stop, so location and reward improve.
+  level: analyze

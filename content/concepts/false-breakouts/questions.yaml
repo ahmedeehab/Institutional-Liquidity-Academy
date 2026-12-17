@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: How does the rulebook classify a false breakout?
+  options:
+    - [a, Hybrid breakout then reclaim]
+    - [b, Sweep, 'A sweep never closes beyond.']
+    - [c, Grab, 'Grabs have no closes beyond.']
+    - [d, Breakout, 'The return inside cancels the breakout.']
+  answer: a
+  explanation: Closes beyond, then a close back inside within the window, inside 24 bars, is the hybrid breakout → reclaim.
+  level: remember
+  classification: hybrid
+- type: true-false
+  stem: False breakouts are most common when the break points the same way as the higher-timeframe draw.
+  answer: false
+  explanation: They are most common against the draw; breaks with the draw tend to hold.
+  level: understand
+- type: single-choice
+  stem: What fuels the move after a false breakout?
+  options:
+    - [a, Trapped breakout traders exiting and their stops being taken]
+    - [b, New retail buyers, 'The trapped side is the fuel.']
+    - [c, Central bank intervention, 'Unrelated.']
+    - [d, Indicator signals, 'Not an order-flow source.']
+  answer: a
+  explanation: The traders who entered on the break are trapped once price returns inside.
+  level: understand
+- type: single-choice
+  stem: What invalidates a false-breakout short at a range high?
+  options:
+    - [a, A new close above the range high after the return inside]
+    - [b, A retest of the level from below that holds, 'That confirms the trade.']
+    - [c, Price reaching equilibrium, 'That is a target.']
+    - [d, A wick above the range high without a close, 'A wick does not show acceptance.']
+  answer: a
+  explanation: A second close beyond shows the level is being accepted after all.
+  level: apply

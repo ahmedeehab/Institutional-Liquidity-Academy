@@ -1,0 +1,47 @@
+title: Engineered Buy-Side Liquidity
+noun: buy-side pool
+aliases: [BSL pool, liquidity above highs]
+domains: [engineered-liquidity, liquidity-engineering, institutional-order-flow]
+summary: >-
+  Resting buy orders above highs: the stops of short sellers and the entries of breakout buyers. Price makes the
+  highs obvious, then runs them so a seller can fill against that demand.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    Selling size needs buyers. Above an obvious high the buyers are already waiting as stops and breakout entries,
+    and a run through the level turns them into market buy orders at once.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [
+        Acceptance above the high,
+        'Two or more closes above with displacement mean the buy side fuelled a breakout, not a reversal.',
+      ]
+    - [
+        No higher-timeframe reason,
+        'A run against a bullish daily draw usually produces only a pullback; the high is taken again later.',
+      ]
+    - [
+        The shift never comes,
+        'If no internal low breaks soon after the wick, the buyers who were stopped in still control price.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    D1: >-
+      Mark the previous day's high and the swing highs of the daily range: they hold the largest buy-side pools
+      and set the draw for the day.
+    M15: >-
+      Most buy-side takes are read here: the wick above the high, the close back below and the displacement that
+      follows.
+relationships:
+  chaining: >-
+    A daily buy-side run during London often appears on M15 as a sweep and a shift lower. The M15 shift is the
+    entry signal for the daily reversal.
+prerequisites: []
+related: [engineered-sell-side-liquidity, engineered-equal-highs, stop-hunts, liquidity-sweeps]
+difficulty: 1
+minutes: 10

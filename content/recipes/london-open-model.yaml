@@ -1,0 +1,17 @@
+title: London runs the Asian low, shifts, and the entry is the gap of the shift
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: asia, pattern: session-extreme, side: sell-side, touches: 1, bars: 16, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.low,
+        resolution: sweep,
+        session: london+10,
+        penetration: [0.2, 0.6],
+        label: the London Judas swing,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: asia.high }

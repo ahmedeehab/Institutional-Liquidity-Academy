@@ -1,0 +1,40 @@
+title: Inside Bars
+noun: inside bar
+aliases: [mother bar, harami, compression bar, narrow range bar]
+domains: [pattern-recognition, liquidity-engineering, smart-money-concepts]
+summary: >-
+  One or more candles that trade entirely within the range of the candle before them, the mother bar. Range contracts
+  while orders build above and below it, and the close beyond the mother bar decides. Classified as a breakout.
+rulebookRefs: [classification.breakout]
+classification:
+  primary: breakout
+  intent: accumulate
+  intentNote: >-
+    While price trades inside the mother bar, both sides place orders at its edges: breakout entries beyond, stops on
+    the other side. The participant who controls the next move lets those orders build, then takes one side with a
+    close beyond.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.3, 1.2], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        False break of the mother bar,
+        'A wick beyond the mother bar that closes back inside is a sweep, often followed by the break the other way.',
+      ]
+    - [Mother bar too small, 'Inside bars within a tiny candle hold few orders, and the break goes nowhere.']
+    - [Break against the draw, 'A break toward the side opposite the higher-timeframe draw is often the false one.']
+candle: >-
+  A mother bar, then one to three smaller candles whose highs and lows stay inside it, then a candle that closes beyond
+  the mother bar's high or low.
+structure: >-
+  Compression inside one candle's range: the mother bar's high and low become the local external swings, and the close
+  beyond one of them is the break.
+mtf:
+  band: intraday
+  notes:
+    H1: An H1 inside bar is a range on M15; trade the M15 break of its edge.
+    M15: Mark the mother bar's high and low as levels; inside bars on M15 are small ranges on M5.
+prerequisites: [candle-anatomy]
+related: [doji-indecision, outside-bars, engineered-consolidation-liquidity, liquidity-breakouts]
+difficulty: 1
+minutes: 10

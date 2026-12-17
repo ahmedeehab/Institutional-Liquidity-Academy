@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does the twin market do in an SMT inducement?
+  options:
+    - [a, It makes a higher low while the leader sweeps its IDM]
+    - [b, It makes the same low, 'Then there is no divergence.']
+    - [c, It breaks down, 'That cancels the setup.']
+    - [d, It gaps, 'Gaps are unrelated.']
+  answer: a
+  explanation: The refusal to make the low is the divergence.
+  level: remember
+- type: true-false
+  stem: SMT divergence replaces the need for a level or a zone.
+  answer: false
+  explanation: It confirms a sweep at a level; it is not a level.
+  level: understand
+- type: single-choice
+  stem: The leader wicks through its IDM into its order block and the M15 candle closes back above. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The run reached the zone.']
+  answer: a
+  explanation: Through the IDM and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: After the sweep, the twin closes below its own low. What do you do?
+  options:
+    - [a, Exit; the divergence is gone]
+    - [b, Add, 'The confirmation has failed.']
+    - [c, Nothing, 'The setup changed.']
+    - [d, Move the stop wider, 'The premise is invalid.']
+  answer: a
+  explanation: Both markets making the low means real selling.
+  level: evaluate

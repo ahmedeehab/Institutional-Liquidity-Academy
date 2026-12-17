@@ -1,0 +1,29 @@
+title: The minor low left by the pullback induces early buyers and is run into the point of interest
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the external break }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: any,
+        bars: 18,
+        idm: true,
+        label: the structural inducement,
+      }
+  - take:
+      {
+        id: take,
+        target: idm,
+        resolution: sweep,
+        penetration: [0.2, 0.6],
+        poi: any,
+        label: the inducement run into the POI,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

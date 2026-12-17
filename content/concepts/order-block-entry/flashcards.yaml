@@ -1,0 +1,4 @@
+- ['Order block entry?', 'A limit at the mean threshold of the last opposite candle before displacement.']
+- ['Mean threshold?', "50% of the block's body."]
+- ['Stop?', 'Below the block, or below the sweep.']
+- ['Warning?', 'A pool resting just behind the block.']

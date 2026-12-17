@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is consequent encroachment?
+  options:
+    - [a, 'The exact midpoint of the gap']
+    - [b, "The gap's near edge", 'That is the silver bullet entry.']
+    - [c, 'The 70.5% level', 'That is the OTE.']
+    - [d, "The gap's far edge", 'That is near the stop.']
+  answer: a
+  explanation: CE is the gap's 50% level.
+  level: remember
+- type: true-false
+  stem: A wick through the midpoint that closes back above it keeps the CE entry valid.
+  answer: true
+  explanation: Wicks may cross; bodies closing beyond invalidate.
+  level: understand
+- type: single-choice
+  stem: Which take comes before the displacement in this model?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'The model starts from a sweep.']
+    - [c, A reclaim, 'Nothing closed beyond first.']
+    - [d, A grab, 'A grab is internal.']
+  answer: a
+  explanation: The sweep fills the first orders; the displacement leaves the gap.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: The gap is only 0.05 ATR tall. What is the problem?
+  options:
+    - [a, 'There is no room between the entry and a sensible stop']
+    - [b, 'None', 'Size matters for the stop.']
+    - [c, 'It will always fill', 'Size does not decide that.']
+    - [d, 'It is a breaker', 'It is still a gap.']
+  answer: a
+  explanation: A tiny gap forces the stop to the sweep, which may be too far for the target.
+  level: analyze

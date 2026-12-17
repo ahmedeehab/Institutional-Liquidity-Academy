@@ -1,0 +1,46 @@
+title: Engineered Double Tops
+noun: double top
+aliases: [double top liquidity, twin peaks]
+domains: [engineered-liquidity, pattern-recognition, market-manipulation]
+summary: >-
+  Two peaks at about the same price with a clear trough between them. Chartists sell the pattern with stops above
+  the peaks; the framework reads it as a buy-side pool that is usually run before the real decline.
+rulebookRefs: [detection.equalLevels, classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    The pattern recruits sellers early and parks their stops above the peaks. A run through the peaks fills a larger
+    seller against those stops and squeezes the early shorts out before price falls.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.6], resolution: [1, 4], expansion: [2, 4] }
+  failures:
+    - [
+        Peaks too far apart,
+        'If the peaks differ by more than about 0.3 ATR, there is no single pool and the run may stop at the lower peak.',
+      ]
+    - [Breakout above the peaks, 'Closes above both peaks with displacement turn the pattern into a continuation.']
+    - [Neckline holds after the run, 'If price cannot break the trough after the sweep, the decline lacks commitment.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Daily double tops collect stops from position traders; they are worth more than intraday ones.
+    H4: >-
+      The usual chart for the pattern. The trough between the peaks is the neckline and the first target after the
+      sweep.
+relationships:
+  nesting: >-
+    An H4 double top often holds M15 equal highs at its second peak; the M15 sweep of those highs is the trigger for
+    the H4 pattern.
+prerequisites: [engineered-equal-highs]
+related: [engineered-double-bottoms, engineered-buy-side-liquidity, liquidity-sweeps, false-breakouts]
+difficulty: 2
+minutes: 12
+candle: >-
+  The second peak's candle fails without closing above the first; the run above both peaks is a wick, and the shift
+  down is a displacement candle.
+structure: >-
+  Two equal highs with a trough between them, the neckline: the run above the peaks is a failed higher high, and the
+  neckline break is the change of character.

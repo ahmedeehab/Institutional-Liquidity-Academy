@@ -1,0 +1,17 @@
+title: The open runs the Asian high against the day's direction, then the real move lower
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: asia, pattern: session-extreme, side: buy-side, touches: 1, bars: 16, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.high,
+        resolution: sweep,
+        session: london+15,
+        penetration: [0.2, 0.6],
+        label: the Judas swing,
+      }
+  - displace: { id: shift, direction: down, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: asia.low }

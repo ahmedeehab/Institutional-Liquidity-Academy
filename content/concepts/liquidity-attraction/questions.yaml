@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is the draw on liquidity?
+  options:
+    - [a, The pool the next timeframe up is most likely to reach]
+    - [b, The nearest swing on the current chart, 'Nearest is not the same as most likely.']
+    - [c, The level with the highest volume, 'Volume is not resting liquidity.']
+    - [d, Any round number, 'Round numbers add weight; they do not define the draw.']
+  answer: a
+  explanation: The draw is read top down, from the timeframe above the one you trade.
+  level: remember
+- type: true-false
+  stem: The draw on liquidity is a good entry level.
+  answer: false
+  explanation: It is the target. Entries come from grabs on the way to it.
+  level: apply
+- type: single-choice
+  stem: Which pool is the strongest draw?
+  options:
+    - [a, An untouched weekly high with several touches]
+    - [b, A fresh M5 swing, 'Young and small.']
+    - [c, A pool already swept today, 'Taken pools no longer attract.']
+    - [d, The middle of the range, 'Equilibrium is not a pool.']
+  answer: a
+  explanation: Size, age and untouched status make a pool attractive.
+  level: analyze
+- type: single-choice
+  stem: What happens to attraction once the pool is reached?
+  options:
+    - [a, It ends; a new draw must be found]
+    - [b, It doubles, 'Attraction is used up when the pool is taken.']
+    - [c, Price must continue another range, 'Not necessarily.']
+    - [d, The pool becomes the next draw, 'A taken pool no longer holds the orders.']
+  answer: a
+  explanation: The orders were used; reassess at the pool.
+  level: understand

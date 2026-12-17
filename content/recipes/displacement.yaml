@@ -1,0 +1,11 @@
+title: Compression broken by a displacement that leaves gaps
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build:
+      { id: base, pattern: consolidation, side: buy-side, tier: internal, touches: 3, bars: 32, label: the compression }
+  - take: { id: break, target: base.high, resolution: breakout, label: the breakout }
+  - displace: { id: displacement, direction: up, strength: 3.0, candles: 3, break: external, label: the displacement }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

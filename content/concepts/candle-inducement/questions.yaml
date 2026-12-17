@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is candle inducement?
+  options:
+    - [a, "Stops beyond an obvious candle's extreme, run before the move"]
+    - [b, A candle pattern that signals reversal, Patterns are not the point; the stops are.]
+    - [c, A large candle with no wick, Shape alone is not inducement.]
+    - [d, A gap between candles, That is an imbalance.]
+  answer: a
+  explanation: Obvious candle extremes collect stops.
+  level: remember
+- type: single-choice
+  stem: Price breaks the low of a mother bar by a few pips and closes back inside, then shifts up. What happened?
+  options:
+    - [a, 'Candle inducement: the low was run before the move up']
+    - [b, A breakdown, It closed back inside.]
+    - [c, A failed buy, The shift is up.]
+    - [d, Nothing, The run and shift are the signal.]
+  answer: a
+  explanation: A quick run and close back inside is the inducement.
+  level: apply
+- type: true-false
+  stem: A slow grind through a candle extreme that holds is candle inducement.
+  answer: false
+  explanation: A grind that holds is a breakout; inducement is a quick run and rejection.
+  level: understand
+- type: single-choice
+  stem: Which candle extreme is the strongest inducement?
+  options:
+    - [a, An obvious one at a pool or in front of an array]
+    - [b, The smallest candle on the chart, Few stops gather there.]
+    - [c, Any candle in a range, Context decides.]
+    - [d, A candle formed at midnight, Time alone does not make it.]
+  answer: a
+  explanation: Obvious and in context.
+  level: evaluate

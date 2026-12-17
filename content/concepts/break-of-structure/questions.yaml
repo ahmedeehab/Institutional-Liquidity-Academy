@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does a break of structure require under the house rules?
+  options:
+    - [a, A body close beyond the swing and a retest that holds]
+    - [b, A wick beyond the swing, 'A wick that closes back inside is a sweep.']
+    - [c, Two touches of the swing, 'Touches build liquidity; they do not break it.']
+    - [d, A doji at the swing, 'A doji is indecision, not a break.']
+  answer: a
+  explanation: Closes decide breaks, and the retest shows acceptance.
+  level: remember
+- type: single-choice
+  stem: In a downtrend, price closes above the last lower high with no sweep before it. Which break is it?
+  options:
+    - [a, A change of character]
+    - [b, A break of structure, 'A BOS goes with the prevailing structure.']
+    - [c, A market structure shift, 'An MSS follows a liquidity sweep.']
+    - [d, Not a break, 'A close beyond a swing is a break.']
+  answer: a
+  explanation: The first close against the prevailing structure, without a sweep, is a change of character.
+  level: understand
+- type: true-false
+  stem: The best entry on a break of structure is the breakout candle itself.
+  answer: false
+  explanation: The house entry is the retest of the broken level or the gap the breaking leg leaves; chasing the candle risks the worst price.
+  level: apply
+- type: single-choice
+  stem: After a BOS higher, price closes back below the broken level. What did the break become?
+  options:
+    - [a, A reclaim (a failed break)]
+    - [b, A sweep, 'There was a close beyond first.']
+    - [c, A grab, 'A grab never closes beyond.']
+    - [d, A stronger breakout, 'Closing back inside is failure.']
+  answer: a
+  explanation: Closes beyond followed by a close back inside is the reclaim profile.
+  level: apply
+  classification: reclaim

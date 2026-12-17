@@ -1,0 +1,7 @@
+- ['Where does sell-side liquidity rest?', 'Below lows: the sell stops of longs and sell-stop breakdown entries.']
+- ['Who needs sell-side liquidity?', 'A buyer who needs sellers to fill size.']
+- [
+    'What confirms a sell-side sweep?',
+    'No close below, a return above within three bars, then displacement higher that breaks an internal high.',
+  ]
+- ['Stop placement after a sell-side sweep long?', 'Below the low of the run, plus spread.']

@@ -1,0 +1,17 @@
+title: Price compresses into the point of interest and the last low is run into it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: bos, direction: up, strength: 2.8, break: external, label: the leg that leaves the POI }
+  - build: { id: cp, pattern: wedge, side: sell-side, bars: 40, label: the compression }
+  - take:
+      {
+        id: take,
+        target: cp.lower,
+        resolution: sweep,
+        poi: any,
+        label: "the compression's lower line run into the POI",
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: cp.upper, label: the compression highs }

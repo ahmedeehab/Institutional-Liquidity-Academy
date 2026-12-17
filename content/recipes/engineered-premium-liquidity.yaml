@@ -1,0 +1,29 @@
+title: Premium high swept and sold to discount
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-high,
+        side: buy-side,
+        tier: internal,
+        zone: premium,
+        touches: 1,
+        bars: 48,
+        tf: H1,
+        label: the premium high,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        tf: H1,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the premium sweep,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4, tf: H1 }
+  - retrace: { id: entry, into: ote, depth: 0.7, tf: H1 }
+  - deliver: { id: target, target: swing-low, tf: H1 }

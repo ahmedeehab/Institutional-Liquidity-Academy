@@ -1,0 +1,35 @@
+title: The IDM is run past the decisional order block into the extreme one, M5 shifts in London, and the trend resumes
+orientation: follow-condition
+instrument: fx-major
+htf: with
+structure: true
+events:
+  - build:
+      {
+        id: pullback,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 30,
+        label: the pullback into discount,
+      }
+  - displace: { id: leg1, direction: up, strength: 2.0, break: internal, label: the leg's origin }
+  - displace: { id: leg2, direction: up, strength: 1.8, wait: 6, break: none, label: the second push }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 14,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take: { id: take, target: idm, resolution: sweep, session: london+30, label: the IDM sweep }
+  - retrace: { id: decoy, into: order-block, decoy: true, depth: 0.5, label: the decisional order block }
+  - retrace: { id: poi, into: order-block, depth: 0.5, label: the extreme order block }
+  - displace: { id: ltf, direction: up, strength: 2.0, tf: M5, break: internal, label: the M5 shift }
+  - retrace: { id: entry, into: fvg, tf: M5, depth: 0.85, entry: deep, pick: first, label: the M5 gap entry }
+  - deliver: { id: target, target: swing-high }

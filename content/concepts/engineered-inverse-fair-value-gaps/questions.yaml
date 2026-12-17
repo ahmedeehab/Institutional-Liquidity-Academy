@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What turns a fair value gap into an inverse fair value gap?
+  options:
+    - [a, A candle body closing through the gap]
+    - [b, A wick through the gap, 'A wick is a deep fill.']
+    - [c, A return to the 50 percent level, 'That is a normal fill.']
+    - [d, Time passing, 'Time alone changes nothing.']
+  answer: a
+  explanation: Only a body close through the gap flips its role.
+  level: remember
+- type: true-false
+  stem: After a bullish gap is inverted, it acts as resistance on the retest.
+  answer: true
+  explanation: The trapped buyers' exits and the defending seller act there.
+  level: understand
+- type: single-choice
+  stem: Where is the stop on an inverse gap short after a sweep of the high?
+  options:
+    - [a, Above the sweep's high]
+    - [b, Just above the inverted gap, 'Too tight; retests overshoot.']
+    - [c, Below the leg's low, 'That is the target side.']
+    - [d, At the gap's midpoint, 'Inside the entry zone.']
+  answer: a
+  explanation: The sweep's extreme is the structural invalidation.
+  level: apply
+- type: single-choice
+  stem: Which liquidity event precedes the engineered inversion?
+  options:
+    - [a, A sweep of the high the gap's move reached]
+    - [b, A breakout of the high, 'Then the gap would hold.']
+    - [c, A grab of an internal low, 'Not the engineered origin.']
+    - [d, A reclaim of the gap, 'The gap is closed through, not reclaimed.']
+  answer: a
+  explanation: The sweep fills the seller; the displacement through the gap inverts it.
+  level: understand
+  classification: sweep

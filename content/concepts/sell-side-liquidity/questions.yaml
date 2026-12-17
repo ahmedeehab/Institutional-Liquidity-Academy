@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Where does sell-side liquidity rest?
+  options:
+    - [a, 'Below lows: the stops of buyers and the sell stops of breakdown traders']
+    - [b, Above highs, Orders above highs are buy-side liquidity.]
+    - [c, Inside fair value gaps, 'Gaps are internal range liquidity, not a pool of stops.']
+    - [d, At the midpoint of the range, 'The midpoint is equilibrium, not a pool.']
+  answer: a
+  explanation: Sell stops sit below obvious lows.
+  level: remember
+- type: single-choice
+  stem: Why does a buyer of size want price to run sell-side liquidity first?
+  options:
+    - [a, 'The triggered stops become sell orders to buy from, at the lowest prices']
+    - [b, It proves the trend is down, A run and recovery says the opposite.]
+    - [c, It removes the need for a stop, Every trade still needs a stop.]
+    - [d, It lowers the spread, The spread is not the point; the counterparty is.]
+  answer: a
+  explanation: Size needs a counterparty; stops below a low supply sellers.
+  level: understand
+- type: true-false
+  stem: Equal lows are strong support that buyers will defend.
+  answer: false
+  explanation: Equal lows are a pool of sell stops; they attract price rather than repel it.
+  level: understand
+- type: single-choice
+  stem: Price runs the session low and keeps closing below it, and the retest from below holds. What now?
+  options:
+    - [a, 'Treat it as a breakdown: the draw is lower']
+    - [b, Buy the next touch of the low, Acceptance below invalidates the reversal read.]
+    - [c, Wait for SMT to confirm the long, 'There is nothing to confirm: the run was accepted.']
+    - [d, Mark a new sell-side pool above, Pools above highs are buy-side.]
+  answer: a
+  explanation: Acceptance below means the pool fuelled continuation.
+  level: apply

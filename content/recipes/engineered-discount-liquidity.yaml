@@ -1,0 +1,29 @@
+title: Discount low swept and bought to premium
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        zone: discount,
+        touches: 1,
+        bars: 48,
+        tf: H1,
+        label: the discount low,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        tf: H1,
+        session: london+30,
+        penetration: [0.2, 0.6],
+        label: the discount sweep,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, tf: H1 }
+  - retrace: { id: entry, into: ote, depth: 0.7, tf: H1 }
+  - deliver: { id: target, target: swing-high, tf: H1 }

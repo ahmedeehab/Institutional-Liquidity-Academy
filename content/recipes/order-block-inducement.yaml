@@ -1,0 +1,20 @@
+title: Equal lows behind the order block make it a decoy
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: eql,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 30,
+        label: the equal lows under the base,
+      }
+  - displace: { id: bos, direction: up, strength: 2.4, break: external, label: the break that leaves the order block }
+  - retrace: { id: decoy, into: order-block, decoy: true, depth: 0.4, label: the order block in front of them }
+  - take: { id: take, target: eql, resolution: sweep, label: the sweep of the equal lows behind it }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

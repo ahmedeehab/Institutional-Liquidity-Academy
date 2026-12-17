@@ -1,0 +1,44 @@
+title: Engineered Order Blocks
+noun: order block
+aliases: [OB, institutional candle]
+domains: [smart-money-concepts, ict-concepts, institutional-order-flow]
+summary: >-
+  The last opposite candle before a displacement that breaks structure. When the displacement follows a liquidity take,
+  the order block marks where the position was built, and price is defended there on the return.
+rulebookRefs: [detection.orderBlock, classification.sweep]
+classification:
+  primary: sweep
+  intent: defend
+  intentNote: >-
+    The last down-candle before a bullish displacement is where the participant bought into the sweep. On the return,
+    the participant defends the position's origin, adding there.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [No structure break, 'An order block whose displacement breaks nothing has no confirmed origin.']
+    - [
+        Body close through,
+        "A close through the block's far edge invalidates it; it may become a breaker or mitigation block.",
+      ]
+    - [Third visit, 'Each return weakens the defence.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the order block at the origin of the displacement that broke structure after the sweep.
+    M5: >-
+      Refine: the block's body is the zone; the first M5 close back in the displacement's direction is the trigger.
+relationships:
+  nesting: >-
+    An H1 order block usually contains an M15 one at its open; the lower-timeframe block gives the tighter entry.
+prerequisites: [liquidity-sweeps]
+related: [engineered-breakers, engineered-mitigation-blocks, engineered-reaction-points, engineered-fair-value-gaps]
+difficulty: 3
+minutes: 12
+candle: >-
+  The last opposite candle before the displacement, often the candle that made the sweep; its body is the zone. On the
+  return, candles wick into the body and close back out of it.
+structure: >-
+  The displacement from the block breaks an internal swing; the block sits at the origin of that break, and a close
+  through its far edge undoes it.

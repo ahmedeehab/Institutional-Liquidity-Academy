@@ -1,0 +1,39 @@
+title: Engineered Discount Liquidity
+noun: discount pool
+aliases: [liquidity in discount, discount sell-side]
+domains: [engineered-liquidity, smart-money-concepts, market-structure]
+summary: >-
+  Sell-side pools that sit in the lower half of the dealing range, below equilibrium. Buying a sweep there buys at a
+  cheap price; the same sweep in premium would be fighting the location.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    Buyers prefer to buy cheap. A sell-side pool in discount lets a buyer fill against stops at a price that is already
+    low in the range, so the reward to the opposite side of the range is largest.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Range redrawn lower,
+        "A close below the dealing range low resets the range; yesterday's discount is today's premium.",
+      ]
+    - [Discount of the wrong timeframe, 'A pool in M15 discount can sit in H4 premium; the higher range wins.']
+    - [Sweep without a shift, 'Location alone is not confirmation; without displacement the buy has no proof.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Draw the daily dealing range and its equilibrium; only pools below it count as discount for swing trades.
+    H1: >-
+      Find the sell-side pools in that discount half and wait for one to be swept in a killzone.
+relationships:
+  conflict: >-
+    A pool can be in discount on H1 but in premium on D1. The higher timeframe's location decides; a discount buy inside
+    daily premium is a short-term trade only.
+prerequisites: [engineered-sell-side-liquidity]
+related: [engineered-premium-liquidity, engineered-equal-lows, liquidity-accumulation, accumulation-campaigns]
+difficulty: 3
+minutes: 12

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In which phase does the A+ entry come?
+  options:
+    - [a, Early in the distribution after the manipulation]
+    - [b, During accumulation, 'Nothing has been taken yet.']
+    - [c, During the manipulation, 'The turn is not confirmed.']
+    - [d, At the end of the distribution, 'That is the target.']
+  answer: a
+  explanation: The manipulation takes the liquidity; the distribution's first gap is the entry.
+  level: understand
+- type: single-choice
+  stem: London wicks through the equal lows near the open and closes back above them. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, "Equal lows are the day's main pool."]
+  answer: a
+  explanation: Through the lows and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: An expansion that runs through the external high before the entry helps the reward gate.
+  answer: false
+  explanation: It removes the draw ahead; the target falls back to a nearer level and the reward shrinks.
+  level: analyze
+- type: single-choice
+  stem: What is this model's window?
+  options:
+    - [a, The London killzone]
+    - [b, The Asian session, 'Asia accumulates.']
+    - [c, The PM session, 'Too late for the manipulation.']
+    - [d, Any time, 'The model names London.']
+  answer: a
+  explanation: The manipulation belongs to London.
+  level: remember

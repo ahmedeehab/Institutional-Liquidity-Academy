@@ -1,0 +1,6 @@
+id: liquidity-engineering
+title: Liquidity engineering
+order: 4
+icon: library
+description: >-
+  How price builds pools of resting orders on purpose: repeated tests, tidy ranges and obvious levels that collect stops and breakout orders for a later move to use.

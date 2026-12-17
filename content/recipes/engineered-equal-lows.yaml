@@ -1,0 +1,10 @@
+title: Equal lows swept at the New York open
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: equal-lows, side: sell-side, zone: discount, touches: 3, bars: 40, label: the equal lows }
+  - take: { id: take, target: pool, resolution: sweep, session: ny-am+30, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: up, strength: 2.6 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

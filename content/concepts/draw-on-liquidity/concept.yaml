@@ -1,0 +1,33 @@
+title: Draw on Liquidity (DOL)
+noun: draw on liquidity
+aliases: [DOL, the draw, target liquidity]
+domains: [ict-concepts, liquidity-engineering, multi-timeframe-analysis]
+summary: 'The pool price is moving toward: an old high or low, equal levels or an unfilled higher-timeframe gap. Every trade is framed by the draw: entries go its way and targets sit at it. Classified as a sweep.'
+rulebookRefs: [liquidityScore, classification.sweep, detection.equalLevels]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: Delivery has a destination. Once the opposite pool has been run, the algorithm moves price to the liquidity it is drawn to and pauses only at arrays along the way.
+  probability: high
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3.5]
+  failures:
+    - [Wrong draw, 'If the pool you chose is not the nearest higher-timeframe objective, price may turn before it.']
+    - [Draw already taken, A pool that was run earlier is no longer a draw.]
+    - [Opposite pool runs instead, A run and acceptance of the other side means the draw changed.]
+candle: 'Toward the draw: strong bodies and shallow pullbacks; at the draw: wicks and slowing candles.'
+structure: Breaks of structure point toward the draw; pullbacks hold above (or below) the last protected swing.
+mtf:
+  band: swing
+  notes:
+    H4: 'Choose the draw: the old high or low, equal levels or gap the daily and H4 have not reached.'
+    H1: Trade only setups that point at the draw; ignore the others.
+    M15: Enter after a run against the draw and a shift toward it.
+prerequisites: [buy-side-liquidity, sell-side-liquidity]
+related: [liquidity-attraction, liquidity-delivery, external-range-liquidity, liquidity-alignment]
+difficulty: 2
+minutes: 12

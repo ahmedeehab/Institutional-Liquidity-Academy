@@ -1,0 +1,45 @@
+title: News Inducement
+noun: news inducement
+aliases: [release spike trap, pre-news drift, news Judas]
+domains: [market-manipulation, session-behavior, trade-execution]
+summary: >-
+  Before a scheduled release, price drifts into a level and builds equal highs. The release spikes through them,
+  filling breakout buyers and stops at the worst prices, then reverses. The drift was the inducement; the spike is a
+  sweep.
+rulebookRefs: [classification.sweep, detection.equalLevels, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    Liquidity thins before a number, and a drift into obvious highs piles stops and breakout orders above them. The
+    release delivers the jump that fills them all in seconds, which is when a seller can distribute size without
+    chasing price.
+  probability: moderate
+  reliability: low
+  volatility: { regime: high, penetration: [0.4, 1.5], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [
+        Acceptance after the release,
+        'Closes beyond the highs that hold after the first candles mean the number moved the market.',
+      ]
+    - [No pre-release pool, 'Without a drift into a level there is no inducement, only a spike.']
+    - [Entering in the spike, 'Spreads and slippage make fills during the spike unreliable.']
+candle: >-
+  Small candles drift into the highs before the number; the release candle is a long-range two-sided candle with a
+  wick above the highs and a close back below them.
+structure: >-
+  A quiet rise into equal highs before the release, a spike above them, then a lower high under the highs and a break
+  of the pre-release low.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the pre-release range and its highs before the number.
+    M5: Wait for the first M5 candle after the release to close; trade the failure to hold above the highs.
+relationships:
+  alignment: >-
+    The spike against the higher-timeframe draw is the inducement; a spike with the draw is usually the move.
+prerequisites: [stop-hunts, liquidity-sweeps]
+related: [stop-hunts, session-inducement, liquidity-sweeps, engineered-equal-highs]
+difficulty: 4
+minutes: 12

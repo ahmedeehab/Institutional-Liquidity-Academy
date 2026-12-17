@@ -1,0 +1,21 @@
+title: The first close above a lower high fails and the decline resumes
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: decline, direction: down, strength: 2.2, break: none, label: the decline }
+  - build: { id: lh, pattern: swing-high, side: buy-side, tier: internal, label: the last lower high }
+  - displace: { id: low, direction: down, strength: 1.4, break: none, label: a lower low }
+  - take:
+      {
+        id: take,
+        target: lh,
+        resolution: reclaim,
+        penetration: [0.3, 0.7],
+        closes: [1, 2],
+        within: 6,
+        label: the false change of character,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

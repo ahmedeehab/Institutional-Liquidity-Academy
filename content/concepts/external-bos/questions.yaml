@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What makes a break of structure external?
+  options:
+    - [a, It closes beyond the swing that defines the leg on the timeframe read]
+    - [b, It happens on a higher timeframe, 'External is about the leg, not the timeframe.']
+    - [c, It is printed by a news release, Cause is irrelevant.]
+    - [d, It breaks a trendline, Structure breaks are closes beyond swings.]
+  answer: a
+  explanation: External swings define the leg; their break is an eBOS.
+  level: remember
+- type: single-choice
+  stem: After an external break higher, which swing becomes protected?
+  options:
+    - [a, The low that produced the break]
+    - [b, The broken high, 'It becomes support on retest, not the protected swing.']
+    - [c, The internal high, Internal swings are not protected.]
+    - [d, None until the next break, The producing low is protected at once.]
+  answer: a
+  explanation: The swing that produced an external break is the protected level.
+  level: understand
+- type: true-false
+  stem: A wick beyond the external high that closes back inside is an external break.
+  answer: false
+  explanation: Without a close it is a sweep, the opposite read.
+  level: remember
+- type: single-choice
+  stem: An external break on M15 lands straight in an H4 premium order block. What is the risk?
+  options:
+    - [a, It may be the final push before a reversal]
+    - [b, 'None: external breaks always continue', Higher-timeframe arrays can stop them.]
+    - [c, The break becomes internal, It is still external on M15.]
+    - [d, The stop must be removed, Stops always stay.]
+  answer: a
+  explanation: Breaks into higher-timeframe arrays are often exhaustion.
+  level: analyze

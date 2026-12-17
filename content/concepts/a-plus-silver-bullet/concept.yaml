@@ -1,0 +1,54 @@
+title: A+ Silver Bullet
+noun: A+ silver bullet
+aliases: [silver bullet with daily bias, A+ 10 to 11 model, discount silver bullet]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  The silver bullet with every A+ gate: after a morning sell-off into discount, equal lows are swept between 10:00 and
+  11:00 New York time with the daily trend, and the first gap is bought deep. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    After the opening hour the algorithm seeks the next pool. The morning's equal lows are run inside the hour, and the
+    first gap of the turn is where the participant joins the daily trend toward the external high.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.15, 0.5], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Outside the hour, "A sweep after 11:00 misses the model's window."]
+    - [Shallow entry, 'The first gap entered at its edge often sits in premium of the leg.']
+    - [No room to the draw, 'Without 2 R to the external high the reward gate fails.']
+candle: >-
+  A candle inside the 10:00 hour wicks below the equal lows and closes back above; two or three displacement candles
+  leave a gap.
+structure: >-
+  A morning sell-off into discount, equal lows swept, a shift up.
+mtf:
+  band: scalp
+  notes:
+    D1: The daily closes must be rising.
+    M15: Mark the morning's equal lows and the external high.
+    M5: Rest the limit deep in the first gap of the hour.
+model:
+  window: The AM silver bullet, 10:00 to 11:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - The morning sells off into discount and leaves equal lows.
+    - Between 10:00 and 11:00 the equal lows are swept.
+    - A shift leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high, at least 2 R away.
+  stop: Below the sweep's low.
+  target: The external high.
+  rr: [2, 5]
+grading:
+  upgrades: silver-bullet
+  requires: []
+  windows: [silver-bullet-am]
+prerequisites: [silver-bullet, fvg-ce-entry]
+related: [silver-bullet, a-plus-ny-continuation, a-plus-judas-swing, consequent-encroachment]
+difficulty: 3
+minutes: 11

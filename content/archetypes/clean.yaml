@@ -1,0 +1,16 @@
+id: clean
+title: Clean
+summary: The concept in its readable form — one pool, one take, decisive displacement — inside realistic noise.
+description: |
+  Clean examples still carry real-market noise: uneven candles, imperfect touches, session rhythm. What makes them clean is that only one story is on the chart: a single engineered pool, a single interaction that meets the house definition with margin, and a reaction that confirms it.
+
+  Use clean examples to learn the sequence and the measurements. Do not expect most live charts to look like this.
+modifier:
+  archetype: clean
+  noise: { wickMultiplier: 0.9, bodyJitterAtr: 0.02 }
+  extraInducements: 0
+  extraLiquidityTargets: 0
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: false
+  timeframeDepth: 1

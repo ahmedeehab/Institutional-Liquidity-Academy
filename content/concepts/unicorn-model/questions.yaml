@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is traded in a unicorn model?
+  options:
+    - [a, The overlap of the breaker and the fair value gap]
+    - [b, The whole breaker, 'Only the overlap.']
+    - [c, The whole gap, 'Only the overlap.']
+    - [d, The swept high, 'That is where the stop goes.']
+  answer: a
+  explanation: The overlap gives two reasons to hold in one narrow zone.
+  level: remember
+- type: single-choice
+  stem: Which take sets the class of the unicorn?
+  options:
+    - [a, The sweep of the high before the break]
+    - [b, The break of the low, 'That is the displacement.']
+    - [c, The retest of the overlap, 'That is the entry.']
+    - [d, The target pool, 'That is the delivery.']
+  answer: a
+  explanation: The sweep is the take that starts the model.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: If the gap and the breaker do not overlap, the setup is still a unicorn.
+  answer: false
+  explanation: Without the overlap it is a breaker entry or a gap entry.
+  level: understand
+- type: single-choice
+  stem: Where is the stop in a bearish unicorn?
+  options:
+    - [a, "Above the sweep's high"]
+    - [b, 'Above the overlap', 'Too tight for the model.']
+    - [c, 'Below the break', 'That is the wrong side.']
+    - [d, 'At the gap midpoint', 'That is inside the entry zone.']
+  answer: a
+  explanation: The swept high is where the model is wrong.
+  level: apply

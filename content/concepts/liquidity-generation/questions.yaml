@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does it mean that a move generates liquidity?
+  options:
+    - [a, Each new swing collects fresh stops that did not exist before]
+    - [b, Volume increases, 'Volume is not resting orders.']
+    - [c, Spreads narrow, 'Unrelated.']
+    - [d, Old highs disappear, 'Old pools remain until taken.']
+  answer: a
+  explanation: New swings recruit new positions, and their stops form new pools.
+  level: understand
+- type: true-false
+  stem: When a trend stops generating new swings, it is often nearing its end.
+  answer: true
+  explanation: Without new pools to grab, the trend loses its fuel.
+  level: analyze
+- type: single-choice
+  stem: How are generated pools usually taken in a trend?
+  options:
+    - [a, By grabs that refuel the move]
+    - [b, By sweeps that reverse it, 'That is the external case.']
+    - [c, By breakouts against the trend, 'That breaks the structure.']
+    - [d, They are never taken, 'They are taken constantly.']
+  answer: a
+  explanation: Shallow grabs of fresh internal pools keep the trend supplied.
+  level: understand
+  classification: grab
+- type: single-choice
+  stem: Why does a very young swing give little fuel when grabbed?
+  options:
+    - [a, It has had little time to collect stops]
+    - [b, Young swings are not counted by the rulebook, 'They are counted once confirmed.']
+    - [c, It is always external, 'Age does not decide tier.']
+    - [d, It sits at a round number, 'Unrelated.']
+  answer: a
+  explanation: Pools grow with time and touches; age is part of the liquidity score.
+  level: understand

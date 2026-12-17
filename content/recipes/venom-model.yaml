@@ -1,0 +1,27 @@
+title: The 08:00 to 09:30 range is run after the open, and the reversal is entered in its gap
+orientation: follow-condition
+instrument: index-future
+events:
+  - build:
+      {
+        id: box,
+        pattern: range,
+        side: sell-side,
+        touches: 2,
+        tolerance: 0.15,
+        bars: 18,
+        session: ny-am+60,
+        label: the 08:00 to 09:30 range,
+      }
+  - take:
+      {
+        id: take,
+        target: box.low,
+        resolution: sweep,
+        session: ny-am+155,
+        penetration: [0.2, 0.6],
+        label: the run after the 09:30 open,
+      }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.45, entry: edge }
+  - deliver: { id: target, target: box.high, label: the other side of the range }

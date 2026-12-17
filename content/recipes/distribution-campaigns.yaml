@@ -1,0 +1,17 @@
+title: Range in premium swept above and broken below
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      { id: range, pattern: range, side: buy-side, zone: premium, touches: 3, bars: 56, label: the distribution range }
+  - take:
+      {
+        id: take,
+        target: range.high,
+        resolution: hybrid,
+        hybrid: [sweep, breakout],
+        session: ny-am+20,
+        penetration: [0.2, 0.6],
+        label: the upthrust and markdown,
+      }
+  - deliver: { id: target, target: swing-low, bars: 24, efficiency: 0.75 }

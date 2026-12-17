@@ -1,0 +1,10 @@
+title: A run above the left shoulder, a lower low, the return to the QM level
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: qm, pattern: quasimodo, side: buy-side, bars: 32, label: the QM level }
+  - take: { id: run, target: qm.high, hybrid: [sweep, breakout], label: the run above and the break below }
+  - displace: { id: leg, direction: down, strength: 1.6, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

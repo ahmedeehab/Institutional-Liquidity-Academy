@@ -1,0 +1,18 @@
+title: The range low is run (external), then the gap inside the range is filled (internal)
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: range, pattern: range, side: sell-side, touches: 3, tolerance: 0.12, bars: 56, label: the dealing range }
+  - take:
+      {
+        id: take,
+        target: range.low,
+        resolution: sweep,
+        session: london+20,
+        penetration: [0.2, 0.6],
+        label: the external run,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce, label: the internal range liquidity }
+  - deliver: { id: target, target: range.high }

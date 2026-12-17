@@ -1,0 +1,41 @@
+title: SMT Inducement
+noun: SMT inducement
+aliases: [SMT-confirmed inducement, divergent IDM sweep, crack in correlation]
+domains: [ict-concepts, market-manipulation, institutional-order-flow]
+summary: >-
+  Two correlated markets pull back together. One sweeps its inducement into the point of interest; its twin refuses
+  to make the matching low. The divergence shows the sweep was manufactured, not real selling. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.swings, detection.orderBlock]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    Real selling would push both markets to new lows. When only one does, the low was engineered in that market to take
+    its inducement stops while buying was already under way in both. The participant accumulates in the market that
+    swept, at the better price.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 1.2], resolution: [1, 3], expansion: [1.8, 3.4] }
+  failures:
+    - [Both markets make the low, 'Without divergence the sweep may be real selling.']
+    - [The twin breaks later, 'If the twin closes below its own low after the sweep, the divergence is gone.']
+    - [Uncorrelated pair, 'SMT needs a pair that normally moves together.']
+candle: >-
+  The leading market prints a long-wicked sweep candle into its zone; the twin's candle at the same time closes well
+  above its own low.
+structure: >-
+  Both markets break structure and pull back; the leader takes its IDM into its zone with a lower low, the twin makes a
+  higher low. The next break up is led by the twin.
+mtf:
+  band: intraday
+  notes:
+    H1: Pick a pair that is correlated on H1 and confirm both draw higher.
+    M15: Compare the M15 IDM sweeps; the market that refuses the low is the stronger one.
+relationships:
+  conflict: >-
+    The two markets disagree at the IDM: one makes the low, the other does not. That conflict is the signal.
+prerequisites: [inducement-idm, liquidity-sweeps]
+related: [inducement-idm, decisional-poi, liquidity-sweeps, news-inducement]
+difficulty: 4
+minutes: 13

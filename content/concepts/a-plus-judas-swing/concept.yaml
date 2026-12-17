@@ -1,0 +1,53 @@
+title: A+ Judas Swing
+noun: A+ Judas swing
+aliases: [London Judas swing, A+ London open reversal, Asian low run with daily bias]
+domains: [session-behavior, ict-concepts, market-manipulation]
+summary: >-
+  The London open's false move with every A+ gate: in a rising daily market London runs the Asian low against the
+  bias, shifts, and the first gap is bought deep, aiming at the external high. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    London opens with the liquidity Asia lacked. Its first move goes against the daily bias to fill the day's buying
+    against Asian stops and early breakdown sellers; the real move follows.
+  probability: high
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Run with the bias, 'A London run in the direction of the daily bias is the move itself, not the Judas.']
+    - [Acceptance below Asia, 'Closes below the Asian range that hold turn the day.']
+    - [Take after 05:00, 'Outside the London killzone the time gate is missed.']
+candle: >-
+  A London candle wicks below the Asian range and closes back inside; displacement through the Asian midpoint follows.
+structure: >-
+  The Asian range, London's run of its low, a shift back up through the range.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    M15: Mark the Asian high and low.
+    M5: After the run, enter deep in the first gap of the shift.
+model:
+  window: The London killzone, 02:00 to 05:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - Mark the Asian range.
+    - London runs the Asian low and closes back inside.
+    - A shift leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high, at least 2 R away.
+  stop: Below the London run.
+  target: The external high, past the Asian high.
+  rr: [2, 5]
+grading:
+  upgrades: london-open-model
+  requires: []
+  windows: [london]
+prerequisites: [london-open-model, engineered-session-liquidity]
+related: [london-open-model, session-inducement, a-plus-power-of-three, a-plus-ny-continuation]
+difficulty: 3
+minutes: 12

@@ -1,0 +1,60 @@
+# Starter template: the unicorn (breaker and fair value gap overlapping) confirmed by SMT.
+id: unicorn-smt
+title: Unicorn with SMT
+summary: >-
+  A sweep that a correlated market refuses to confirm, then a shift that leaves a fair value gap inside a breaker:
+  the overlap is the entry.
+description: >-
+  Two confirmations stack here. The SMT divergence says the sweep was a raid, not a breakout: the correlated market
+  did not make the same extreme. The unicorn says where to enter: the fair value gap that overlaps the breaker the
+  shift left, at the setup's own level inside the overlap. Without the divergence there is no trade.
+conceptIds: [unicorn-model, a-plus-unicorn-smt]
+status: published
+definition:
+  meta:
+    name: Unicorn with SMT
+    description: >-
+      A sweep with SMT divergence, a shift, and the overlap of a breaker and a fair value gap.
+    instruments: [EURUSD, GBPUSD, NAS100, SPX500]
+    timeframes: [M15, M5, M1]
+    conceptIds: [unicorn-model, a-plus-unicorn-smt]
+    tags: [smt, confluence]
+  context:
+    op: all
+    children: []
+  time:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.windows, operator: in, value: [london, ny-am] } }
+  liquidity:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.class, operator: in, value: [sweep] } }
+      - { op: leaf, leaf: { feature: take.stopSide, operator: is, value: true } }
+  trigger:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: smt.divergence, operator: is, value: true } }
+      - { op: leaf, leaf: { feature: shift.confirmed, operator: is, value: true } }
+  entry:
+    model: limit-at-level
+    orderType: limit
+    rule:
+      op: all
+      children:
+        - { op: leaf, leaf: { feature: entry.pdArrays, operator: in, value: [breaker] } }
+        - { op: leaf, leaf: { feature: entry.pdArrays, operator: in, value: [fvg] } }
+  risk:
+    stop: { anchor: sweep-extreme, bufferTicks: 2, bufferAtr: null }
+    riskPercent: 1
+    maxTradesPerSession: 1
+    minPlannedR: 2
+  targets:
+    - { kind: opposing-pool, fraction: 1 }
+  management: []
+  invalidation:
+    op: any
+    children:
+      - { op: leaf, leaf: { feature: take.extremeHeld, operator: is, value: false } }
+  checklist: []
+  examples: []

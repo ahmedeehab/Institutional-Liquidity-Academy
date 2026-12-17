@@ -1,0 +1,20 @@
+title: Double bottom run below the troughs
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: double-bottom,
+        side: sell-side,
+        zone: discount,
+        touches: 2,
+        bars: 48,
+        tf: H1,
+        label: the double bottom,
+      }
+  - take:
+      { id: take, target: pool, resolution: sweep, tf: H1, penetration: [0.2, 0.6], label: the run below the troughs }
+  - displace: { id: shift, direction: up, strength: 2.4, tf: H1 }
+  - retrace: { id: entry, into: fvg, depth: 0.5, tf: H1 }
+  - deliver: { id: target, target: swing-high, tf: H1 }

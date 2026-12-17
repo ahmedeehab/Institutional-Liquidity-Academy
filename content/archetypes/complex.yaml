@@ -1,0 +1,16 @@
+id: complex
+title: Complex
+summary: Several pools and arrays interact — an extra liquidity target, overlapping zones and an inducement before the main take.
+description: |
+  Complex examples add the layers real charts have: an inducement point before the main pool, more than one liquidity target in the delivery, and overlapping arrays that compete for the retracement. The concept still plays out, but you have to choose which level matters.
+
+  The skill being trained is prioritisation: which pool is external, which array was created by the displacement that broke structure, and which target is next in the delivery path.
+modifier:
+  archetype: complex
+  noise: { wickMultiplier: 1.1, bodyJitterAtr: 0.04 }
+  extraInducements: 1
+  extraLiquidityTargets: 1
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: true
+  timeframeDepth: 2

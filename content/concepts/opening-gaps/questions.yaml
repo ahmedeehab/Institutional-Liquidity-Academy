@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where does a new day opening gap form in index futures?
+  options:
+    - [a, Between the last price before the daily reopen and the first price after it]
+    - [b, At the New York cash open only, 'That is a session open, not the reopen.']
+    - [c, Between Friday and Sunday, 'That is the new week gap.']
+    - [d, At any large candle, 'A gap needs a reopen.']
+  answer: a
+  explanation: The daily reopen after the maintenance break prints the new day opening gap.
+  level: remember
+- type: single-choice
+  stem: Which level of an opening gap is the main reference?
+  options:
+    - [a, Its midpoint (consequent encroachment)]
+    - [b, Its far edge only, 'The midpoint is the reference; the far edge is the invalidation.']
+    - [c, "The day's high", 'That is a different level.']
+    - [d, The previous close only, 'That is one edge.']
+  answer: a
+  explanation: Returns into a respected gap usually turn at or near its midpoint.
+  level: understand
+- type: true-false
+  stem: Opening gaps always fill completely.
+  answer: false
+  explanation: Many are filled only to the midpoint and then defended.
+  level: understand
+- type: single-choice
+  stem: Inside a bullish gap, price wicks 0.15 ATR below a short-term low near the midpoint and closes back above it. How is it classified?
+  options:
+    - [a, A grab]
+    - [b, A sweep, 'The low is internal and the move continues.']
+    - [c, A breakout, 'There was no close below.']
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: Shallow, internal and continuing is the grab profile.
+  level: apply
+  classification: grab

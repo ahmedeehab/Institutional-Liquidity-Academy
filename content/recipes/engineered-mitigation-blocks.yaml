@@ -1,0 +1,10 @@
+title: Failure swing, break of the low and the mitigation block
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: swing-high, side: buy-side, tier: internal, touches: 1, bars: 32, label: the failed high }
+  - displace:
+      { id: shift, direction: down, strength: 2.6, break: internal, session: ny-am+25, label: the break of the low }
+  - retrace: { id: entry, into: mitigation-block, depth: 0.6, label: the mitigation block }
+  - deliver: { id: target, target: swing-low }

@@ -1,0 +1,19 @@
+title: A rally's gap is closed through after the external high is swept in the New York AM killzone, and its retest is sold with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build: { id: base, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 24, label: the base }
+  - displace: { id: leg, direction: up, strength: 2.2, candles: 3, break: none, label: the bullish gap }
+  - take:
+      {
+        id: take,
+        target: swing-high,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the sweep of the high,
+      }
+  - displace: { id: shift, direction: down, strength: 2.2, candles: 3, label: the inversion }
+  - retrace: { id: entry, into: ifvg, depth: 0.85, entry: deep, label: the inverted gap }
+  - deliver: { id: target, target: swing-low }

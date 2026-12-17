@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where is the equilibrium of a dealing range?
+  options:
+    - [a, At 50% between its swing high and swing low]
+    - [b, At the open of the day, 'That is the daily open, a different reference.']
+    - [c, At the last close, 'Equilibrium is fixed by the swings.']
+    - [d, At 62%, 'That is inside the OTE band.']
+  answer: a
+  explanation: Equilibrium is the midpoint of the range's two external swings.
+  level: remember
+- type: single-choice
+  stem: Where does the house model take longs?
+  options:
+    - [a, 'In discount, after a sweep of the range low']
+    - [b, 'In premium, after a breakout', 'Buying premium has the worst reward.']
+    - [c, At equilibrium on any touch, 'Location alone is not a trigger.']
+    - [d, Anywhere while the trend is up, 'Location still matters.']
+  answer: a
+  explanation: Discount gives the best reward to the range high, and the sweep supplies the fill.
+  level: apply
+- type: true-false
+  stem: A close beyond the range low with displacement keeps the same dealing range.
+  answer: false
+  explanation: Acceptance beyond an edge redraws the range; the old premium and discount no longer apply.
+  level: understand
+- type: single-choice
+  stem: The range low is wicked by 0.3 ATR and the M15 candle closes back inside, in discount. How is it classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close beyond.']
+    - [c, A grab, 'The edge is external and the move reverses.']
+    - [d, A reclaim, 'There was no close beyond first.']
+  answer: a
+  explanation: External, wick only, back inside is the sweep profile.
+  level: apply
+  classification: sweep

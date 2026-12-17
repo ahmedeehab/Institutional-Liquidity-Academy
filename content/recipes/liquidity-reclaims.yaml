@@ -1,0 +1,18 @@
+title: Range low closed below and reclaimed
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: range, pattern: range, side: sell-side, touches: 3, tolerance: 0.12, bars: 56, label: the range }
+  - take:
+      {
+        id: take,
+        target: range.low,
+        resolution: reclaim,
+        penetration: [0.3, 0.7],
+        closes: [1, 3],
+        within: 6,
+        label: the reclaim,
+      }
+  - displace: { id: shift, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: order-block, depth: 0.6 }
+  - deliver: { id: target, target: range.high }

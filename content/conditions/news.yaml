@@ -1,0 +1,29 @@
+id: news
+title: News release
+summary: A scheduled high-impact release delivers a fast two-sided spike; the first move often takes liquidity before the real direction appears.
+description: |
+  A news condition covers the minutes around a scheduled release such as CPI or non-farm payrolls. Liquidity thins just before the number, then the release prints a jump in both directions: resting stops on both sides of the pre-release range are filled within seconds.
+
+  The first spike is frequently a sweep. The direction that holds is decided after it, when price either displaces away from the swept side or accepts beyond it. Spreads widen and fills slip, so entries during the spike are rarely executable at the chart price.
+teachingNotes: |
+  - Mark the pre-release range high and low: both are pools the release will reach for.
+  - Let the first one to three minutes print; classify the spike only after the 5M or 15M candle closes.
+  - Expect wider spreads and slippage; the simulator applies them in this condition.
+overlay:
+  condition: news
+  regimeWeights: { range: 0.5, trend-up: 0.25, trend-down: 0.25 }
+  volatility: { multiplier: 1.1, clustering: 0.6, atrPercentile: null }
+  trendEfficiency: null
+  news:
+    - id: us-cpi
+      anchor: { type: clock, time: { hour: 8, minute: 30 }, dayOffset: 0 }
+      title: US CPI
+      impact: high
+      jumpAtr: 2.5
+      whipsaw: true
+      spreadMultiplier: 3
+      volatilityHalfLifeBars: 20
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 2

@@ -1,0 +1,19 @@
+title: Equal highs built and swept in one session
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: equal-highs, side: buy-side, touches: 3, bars: 18, tf: M5, label: the manufactured highs }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        tf: M5,
+        session: ny-am+45,
+        penetration: [0.2, 0.5],
+        label: the sweep,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4, tf: M5 }
+  - retrace: { id: entry, into: fvg, depth: 0.5, tf: M5 }
+  - deliver: { id: target, target: swing-low, tf: M5 }

@@ -1,0 +1,9 @@
+title: A doji at the level, then the close beyond it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: doji, pattern: doji, side: buy-side, label: the doji }
+  - take: { id: break, target: doji.high, resolution: breakout, label: the close beyond the doji }
+  - displace: { id: expansion, direction: up, strength: 2.0, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,20 @@
+title: The external low is swept in one market only, and the reversal is entered in its gap
+orientation: follow-condition
+instrument: fx-major
+correlated: true
+events:
+  - build:
+      { id: low, pattern: swing-low, side: sell-side, tier: external, touches: 1, bars: 40, label: the external low }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the sweep the twin refuses,
+      }
+  - smt: { id: smt, extreme: low, leader: primary, label: the SMT divergence }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce }
+  - deliver: { id: target, target: swing-high }

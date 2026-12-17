@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What defines a bullish CISD?
+  options:
+    - [a, 'After a low is run, a body closes above the opening price of the down candles that delivered it']
+    - [b, A close above the last swing high, 'That is a structure break, which comes later.']
+    - [c, Any bullish engulfing candle, It must close beyond the whole series' opening price after a run.]
+    - [d, A gap up at the open, Not related.]
+  answer: a
+  explanation: The opening price of the delivery series is the reference.
+  level: remember
+- type: single-choice
+  stem: Why is a CISD earlier than a market structure shift?
+  options:
+    - [a, "It needs only a close beyond the delivery series' open, not a broken swing"]
+    - [b, It uses a lower timeframe, 'Same timeframe, different reference.']
+    - [c, It ignores liquidity, It requires a run first.]
+    - [d, It is not earlier, 'It is, by design.']
+  answer: a
+  explanation: Candles, not swings.
+  level: understand
+- type: true-false
+  stem: A CISD that does not follow a run of liquidity is a valid entry.
+  answer: false
+  explanation: Without a pool run first, it is just a pullback.
+  level: understand
+- type: single-choice
+  stem: Where does the stop go after a bullish CISD entry?
+  options:
+    - [a, Below the extreme of the run]
+    - [b, Below the CISD candle's body only, 'Possible as a tight stop, but the structural stop is the run.']
+    - [c, At the opening price, That is the trigger level.]
+    - [d, No stop until the MSS, Every trade needs a stop.]
+  answer: a
+  explanation: Beyond the run.
+  level: apply

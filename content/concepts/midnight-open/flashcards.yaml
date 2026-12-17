@@ -1,0 +1,4 @@
+- ['Midnight open?', "The 00:00 New York opening price: the day's reference."]
+- ['Bullish day and the open?', 'Buy below it, after a run.']
+- ['Bearish day and the open?', 'Sell above it, after a run.']
+- ['Bias check?', A bullish day staying below the open into New York is a warning.]

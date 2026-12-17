@@ -1,0 +1,40 @@
+title: Liquidity Manufacturing
+noun: manufactured pool
+aliases: [manufactured liquidity, quick-built pools]
+domains: [liquidity-engineering, market-manipulation, session-behavior]
+summary: >-
+  When no pool is close enough, price builds one: a tight cluster of equal highs or lows printed within the session,
+  then swept before it ends. The pool is made to be used.
+rulebookRefs: [detection.equalLevels, classification.sweep]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: >-
+    A participant who needs orders now cannot wait for an old pool. Holding price at one level for a few touches
+    manufactures a fresh, tidy pool; the sweep of it fills the order within the same session.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.1, 0.5], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [
+        Built and broken,
+        'If the manufactured level is closed through with displacement, it was a launch pad, not a pool.',
+      ]
+    - [Too few touches, 'Two quick touches rarely gather enough orders to be worth sweeping.']
+    - [Built against the draw, 'A pool manufactured on the side the daily chart is drawing to is usually broken.']
+mtf:
+  band: scalp
+  notes:
+    M15: >-
+      Look for an unusually tidy level appearing within one session: three touches inside 0.1 ATR within an hour or
+      two.
+    M5: >-
+      Read the manufacturing and the sweep here, often within the same killzone.
+relationships:
+  confluence: >-
+    A manufactured pool that forms right in front of an older higher-timeframe level is the strongest version: the
+    sweep takes both.
+prerequisites: [engineered-equal-highs, engineered-equal-lows]
+related: [engineered-inducement, liquidity-generation, engineered-equal-highs, stop-hunts]
+difficulty: 3
+minutes: 12

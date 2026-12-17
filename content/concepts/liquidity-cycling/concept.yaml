@@ -1,0 +1,36 @@
+title: Liquidity Cycling
+noun: cycle
+aliases: [range cycling, side-to-side cycling]
+domains: [institutional-delivery-models, liquidity-engineering, session-behavior]
+summary: >-
+  Price alternates between buy-side and sell-side pools: it sweeps one side, delivers to the other, sweeps that, and
+  turns again. Each sweep both completes the last leg and starts the next one.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    While no higher-timeframe draw dominates, positions are transferred back and forth: each side's pool is the exit for
+    one group and the entry for the next.
+  probability: moderate
+  reliability: low
+  volatility: { regime: low, penetration: [0.1, 0.6], resolution: [1, 4], expansion: [1, 2.5] }
+  failures:
+    - [A side is accepted, 'Closes beyond one side with a holding retest end the cycle; a trend starts.']
+    - [Cycles shrink to nothing, 'When each swing is smaller than the last, compression is building toward a break.']
+    - [Higher timeframe takes over, 'Once the daily draw asserts itself, the cycle breaks in that direction.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark both sides of the cycle and the higher-timeframe draw; cycles last only while the draw is neutral.
+    M15: >-
+      Read each turn: the sweep, the shift and the delivery to the other side.
+relationships:
+  conflict: >-
+    A cycle on M15 inside a trending H4 is a pause; the side opposite the H4 draw will eventually break.
+prerequisites: [engineered-range-liquidity, liquidity-transfer]
+related:
+  [liquidity-transfer, engineered-range-liquidity, external-to-internal-transfers, internal-to-external-transfers]
+difficulty: 4
+minutes: 14

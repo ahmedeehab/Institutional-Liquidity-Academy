@@ -1,0 +1,33 @@
+title: Liquidity Stacking
+noun: liquidity stacking
+aliases: [stacked liquidity, stacked pools, multi-timeframe pool]
+domains: [multi-timeframe-analysis, liquidity-engineering, engineered-liquidity]
+summary: 'Pools from several timeframes at the same price: M15 equal highs at the H1 swing high under the H4 high. The stack holds more stops than any one pool and is a stronger magnet; its run is a larger event. Classified as a sweep.'
+rulebookRefs: [classification.sweep, detection.equalLevels, liquidityScore]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: 'Where pools from several timeframes coincide, traders on every timeframe have stops in one place. The participant who wants size targets that price: one run fills what several separate pools could not.'
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Pools only near each other, 'Pools a few ATR apart are a chain, not a stack.']
+    - [Stack accepted beyond, A stack run that holds beyond is a major breakout.]
+    - [Stack already partly taken, 'If the lower-timeframe pool was run earlier, the stack is weaker.']
+candle: Repeated touches at one price across timeframes; at the run, a large wick and a strong close back.
+structure: The stack sits at an external swing on the higher timeframe; its run shifts lower-timeframe structure.
+mtf:
+  band: intraday
+  notes:
+    H4: Mark the H4 swing high.
+    H1: Check whether H1 swings sit at the same price.
+    M15: Equal highs at that price complete the stack; trade its run.
+prerequisites: [draw-on-liquidity, engineered-equal-highs]
+related: [liquidity-nesting, liquidity-chains, liquidity-harvesting, buy-side-liquidity]
+difficulty: 3
+minutes: 12

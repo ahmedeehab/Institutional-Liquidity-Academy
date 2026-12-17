@@ -1,0 +1,20 @@
+title: External high swept, return inside the range
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-high,
+        side: buy-side,
+        tier: external,
+        zone: premium,
+        touches: 1,
+        bars: 48,
+        tf: H1,
+        label: the external high,
+      }
+  - take: { id: take, target: pool, resolution: sweep, tf: H1, penetration: [0.2, 0.7], label: the external sweep }
+  - displace: { id: shift, direction: down, strength: 2.4, tf: H1 }
+  - retrace: { id: entry, into: ote, depth: 0.7, tf: H1 }
+  - deliver: { id: target, target: swing-low, tf: H1 }

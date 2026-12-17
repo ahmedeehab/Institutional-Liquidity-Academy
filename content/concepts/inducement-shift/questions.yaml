@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What shifts the inducement to a new pullback?
+  options:
+    - [a, A close beyond the high before the current IDM is swept]
+    - [b, A wick above the high, 'A wick does not break structure.']
+    - [c, A new session, 'Time does not shift the IDM.']
+    - [d, A sweep of the IDM, 'That completes the IDM; it does not shift it.']
+  answer: a
+  explanation: A new break of structure makes a new leg, and the IDM moves to its first pullback.
+  level: remember
+- type: true-false
+  stem: After an inducement shift, the old IDM must still be swept before the trend can continue.
+  answer: false
+  explanation: Only the newest IDM is the trigger; the old one is resting liquidity for later.
+  level: understand
+- type: single-choice
+  stem: The new IDM is swept into the newest order block and the candle closes back above it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A reclaim, 'Nothing closed below the IDM first.']
+    - [c, A grab, 'The run reached the zone; it was not shallow.']
+    - [d, A breakout, 'No close beyond.']
+  answer: a
+  explanation: Through the low and closed back above it is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: Price closes below the new IDM and keeps falling toward the old one. What changed?
+  options:
+    - [a, The newest leg failed; the old IDM and its zone are live again]
+    - [b, Nothing; buy the new IDM, 'It was closed through.']
+    - [c, The trend is confirmed, 'Acceptance below is the opposite.']
+    - [d, The IDM shifted again, 'Shifts happen on breaks up, not down.']
+  answer: a
+  explanation: Acceptance below the new IDM hands control back to the older structure.
+  level: evaluate

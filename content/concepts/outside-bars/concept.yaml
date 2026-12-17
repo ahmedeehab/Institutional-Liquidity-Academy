@@ -1,0 +1,44 @@
+title: Outside Bars
+noun: outside bar
+aliases: [outside reversal, key reversal bar, engulfing range, two-sided bar]
+domains: [pattern-recognition, market-manipulation, liquidity-engineering]
+summary: >-
+  A candle that trades beyond both the high and the low of the candle before it and closes beyond one of them. It
+  sweeps one side, then breaks the other, inside a single bar. Classified as the hybrid sweep then breakout.
+rulebookRefs: [classification.hybrid, classification.sweep, classification.breakout]
+classification:
+  primary: hybrid
+  hybridSequence: [sweep, breakout]
+  intent: transfer
+  intentNote: >-
+    In one candle the participant runs the stops on one side of the previous bar, fills against them, and drives
+    through the other side. Both groups are caught: the traders stopped out on the first run and those who faded the
+    break.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.1, 0.5], resolution: [1, 1], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Close inside the previous range,
+        "An outside bar that closes inside the previous candle's range took both sides and decided nothing.",
+      ]
+    - [
+        Wrong side swept,
+        'If the run takes the side the higher timeframe is drawing to, the break of the other side is often the trap.',
+      ]
+    - [Next candle reverses, "A close back past the outside bar's midpoint on the next candle cancels it."]
+candle: >-
+  One candle larger than the previous: it runs beyond the previous candle's near extreme, reverses, and closes beyond
+  its far extreme.
+structure: >-
+  Inside one bar, a sweep of the near side and a break of the far side: the previous candle's range is resolved both
+  ways, and the close decides the direction.
+mtf:
+  band: intraday
+  notes:
+    H1: An H1 outside bar is a full sweep-and-break sequence on M15.
+    M15: Mark the previous candle's high and low; the outside bar runs one and closes beyond the other.
+prerequisites: [candle-anatomy, engulfing-candles]
+related: [engulfing-candles, inside-bars, market-structure-shift, failure-auctions]
+difficulty: 2
+minutes: 11

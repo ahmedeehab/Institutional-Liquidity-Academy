@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does the first gap of a fresh leg often fail?
+  options:
+    - [a, "It is the crowded entry, and its buyers' stops fund the move to the block"]
+    - [b, Gaps never hold, 'Many gaps hold.']
+    - [c, It is in premium, 'A bullish gap in a pullback is in discount of the leg.']
+    - [d, It has no order block, 'The block sits below it.']
+  answer: a
+  explanation: Crowded entries make useful liquidity for the deeper level.
+  level: understand
+- type: true-false
+  stem: A weak, overlapping reaction at the gap warns that it may be a decoy.
+  answer: true
+  explanation: Real entries displace; decoys stall and are closed through.
+  level: understand
+- type: single-choice
+  stem: After the gap fails, price wicks below the reaction low into the block and closes back above the low. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A hybrid, 'One resolution.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: What is the first target after the block holds?
+  options:
+    - [a, The failed gap]
+    - [b, The block, 'That is the entry.']
+    - [c, The reaction low, 'That was swept.']
+    - [d, The protected low, 'That is below the stop.']
+  answer: a
+  explanation: Trapped gap buyers exit at break even there.
+  level: apply

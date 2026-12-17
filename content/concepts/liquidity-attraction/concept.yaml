@@ -1,0 +1,35 @@
+title: Liquidity Attraction
+noun: draw
+aliases: [draw on liquidity, liquidity magnet]
+domains: [liquidity-engineering, institutional-delivery-models, multi-timeframe-analysis]
+summary: >-
+  Large, untouched pools attract price: the draw on liquidity. While a strong external pool waits ahead, pullbacks grab
+  internal liquidity and the move keeps expanding toward the draw.
+rulebookRefs: [liquidityScore, classification.grab]
+classification:
+  primary: grab
+  intent: expand
+  intentNote: >-
+    The orders resting at a large external pool are what the move needs to finish. Until it gets there, every pullback is
+    a chance to grab internal liquidity and expand toward the pool.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 3], expansion: [1.5, 4] }
+  failures:
+    - [The draw is reached, 'Once the pool is taken, attraction ends; trades after it need a new draw.']
+    - [A stronger pool appears behind, 'If a larger pool sits on the other side, the draw may switch.']
+    - [The pullback closes through structure, 'A close beyond the last internal swing ends the leg toward the draw.']
+mtf:
+  band: swing
+  notes:
+    W1: >-
+      Weekly highs and lows are the strongest draws; note which one price is closer to and which is untouched.
+    D1: >-
+      Score the daily pools: the one with the most touches, age and untouched status is the draw.
+relationships:
+  alignment: >-
+    When daily and H4 draws point to the same pool, lower-timeframe grabs toward it have the best odds.
+prerequisites: [engineered-external-liquidity, engineered-internal-liquidity]
+related: [liquidity-delivery, internal-to-external-transfers, engineered-external-liquidity, algorithmic-delivery]
+difficulty: 3
+minutes: 14

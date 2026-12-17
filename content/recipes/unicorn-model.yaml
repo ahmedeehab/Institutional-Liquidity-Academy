@@ -1,0 +1,18 @@
+title: The breaker and the gap overlap after a sweep, and the entry sits in the overlap
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: internal, touches: 1, bars: 30, label: the high }
+  - take:
+      {
+        id: take,
+        target: high,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the sweep of the high,
+      }
+  - displace: { id: shift, direction: down, strength: 2.8, break: internal, label: the break that makes the breaker }
+  - retrace: { id: entry, into: breaker, overlap: fvg, depth: 0.5, entry: edge, label: the unicorn }
+  - deliver: { id: target, target: swing-low }

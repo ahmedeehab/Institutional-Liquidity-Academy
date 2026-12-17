@@ -1,0 +1,21 @@
+id: bull
+title: Bull market
+summary: Higher-timeframe structure prints higher highs and higher lows above a rising mean; sell-side liquidity is engineered to fuel the advance.
+description: |
+  A bull market is defined on the higher timeframe, not by the last few candles: daily and 4H structure make higher highs and higher lows, and price holds above a rising 50-bar mean. Inside that structure the dealing range keeps shifting up, so discount arrays are bought and premium arrays are only reached on the way to new external highs.
+
+  The order flow is asymmetric. Sell-side pools under swing lows and equal lows are engineered on pullbacks, then swept to fill buy programs; buy-side pools above old highs are the draw on liquidity and tend to be **run through** rather than rejected. A sweep of buy-side liquidity in a bull market is a counter-trend idea until structure proves otherwise.
+teachingNotes: |
+  - Bias comes first: in a bull market the default question is "where is the sell-side liquidity that funds the next leg?"
+  - Expect sweeps of lows to resolve as continuation and takes of highs to resolve as breakouts more often than reversals.
+  - A buy-side sweep that fails to shift 1H structure is usually just a pause; wait for a 4H market structure shift before fading the trend.
+overlay:
+  condition: bull
+  regimeWeights: { trend-up: 1 }
+  volatility: { multiplier: 1, clustering: 0.5, atrPercentile: [30, 70] }
+  trendEfficiency: [0.35, 0.6]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

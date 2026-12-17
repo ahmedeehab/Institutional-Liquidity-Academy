@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the tell of a failed auction?
+  options:
+    - [a, Shrinking candles outside the level and no displacement in the probe's direction]
+    - [b, Large bodies closing beyond, 'That is follow-through: a breakout.']
+    - [c, A gap beyond the level, 'Gaps are not auctions.']
+    - [d, An indicator divergence, 'Outside the framework.']
+  answer: a
+  explanation: The probe finds no participants, so its candles shrink and it does not displace.
+  level: understand
+- type: single-choice
+  stem: How does the house rulebook classify a failure auction with one close beyond and a return inside?
+  options:
+    - [a, Reclaim]
+    - [b, Sweep, 'A sweep has no close beyond.']
+    - [c, Breakout, 'Price did not stay out.']
+    - [d, Grab, 'Closes beyond rule out a grab.']
+  answer: a
+  explanation: One or more closes beyond and a return inside within the window is a reclaim.
+  level: apply
+  classification: reclaim
+- type: true-false
+  stem: The first target after a failed auction is the value area of the range.
+  answer: true
+  explanation: Price returns to where two-sided trade happened; the opposite edge is the extended target.
+  level: apply
+- type: single-choice
+  stem: In which condition are failure auctions least reliable?
+  options:
+    - [a, Trending or high-volatility markets]
+    - [b, Sideways markets, 'That is the best case.']
+    - [c, Low volatility, 'Classic failure auctions.']
+    - [d, Session opens, 'Opening probes often fail.']
+  answer: a
+  explanation: When volatility and trend are strong, probes find participants and the auction succeeds.
+  level: evaluate

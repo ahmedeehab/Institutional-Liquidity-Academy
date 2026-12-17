@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What keeps a liquidity cascade going?
+  options:
+    - [a, Each pool's triggered stops push price into the next pool]
+    - [b, New fundamental information, 'Not the mechanism in this framework.']
+    - [c, Indicator signals, 'Indicators do not place orders.']
+    - [d, Low volatility, 'Low volatility stops cascades.']
+  answer: a
+  explanation: Triggered stops are market orders in the direction of the move.
+  level: understand
+- type: single-choice
+  stem: What usually ends a cascade?
+  options:
+    - [a, 'The end of the stack, or an opposing PD array']
+    - [b, The first pool, 'That is where it starts.']
+    - [c, A session open, 'Time alone does not end it.']
+    - [d, A round number always, 'Sometimes, but not as a rule.']
+  answer: a
+  explanation: Without the next pool close enough, the chain has no fuel.
+  level: understand
+- type: true-false
+  stem: A cascade usually starts with a breakout of the first pool.
+  answer: true
+  explanation: The first pool must be accepted for its stops to feed the next.
+  level: remember
+  classification: breakout
+- type: single-choice
+  stem: Which spacing supports a cascade?
+  options:
+    - [a, Pools within about 1 to 2 ATR of each other]
+    - [b, Pools 10 ATR apart, 'Too far for the triggered orders to reach.']
+    - [c, A single pool, 'There is no chain.']
+    - [d, Pools on opposite sides, 'That is a transfer.']
+  answer: a
+  explanation: Close spacing lets each run reach the next pool.
+  level: apply

@@ -1,0 +1,35 @@
+title: Internal-to-External Transfers
+noun: internal-to-external leg
+aliases: [IRL to ERL, internal to external range liquidity]
+domains: [institutional-delivery-models, liquidity-engineering, ict-concepts]
+summary: >-
+  Price launches from internal liquidity, a fair value gap or minor swing inside the range, and delivers to external
+  liquidity at the range edge. The internal take is the entry; the external pool is the target.
+rulebookRefs: [classification.grab]
+classification:
+  primary: grab
+  intent: expand
+  intentNote: >-
+    The participant uses the internal pool or imbalance to add at a good price, then expands the range toward the
+    external pool where the larger orders wait.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Gap fully closed, 'If price closes through the fair value gap, the internal launch point failed.']
+    - [External pool already taken, 'With no external pool ahead, there is no destination for the transfer.']
+    - [Launch against the draw, 'A transfer toward the external pool the higher timeframe does not want often stalls.']
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Name the external pool the transfer targets: the range high or low, or a daily extreme.
+    M15: >-
+      Read the internal launch: the grab of the minor swing or the rebalance into the gap, and the close away from it.
+relationships:
+  chaining: >-
+    External to internal, then internal to external: the two transfers alternate. The end of one is the start of the next.
+prerequisites: [engineered-internal-liquidity, engineered-external-liquidity]
+related: [external-to-internal-transfers, liquidity-attraction, engineered-fair-value-gaps, liquidity-cycling]
+difficulty: 3
+minutes: 12

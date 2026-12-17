@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is a liquidity chain?
+  options:
+    - [a, 'Pools linked by delivery, each run powering the move to the next, ending at the draw']
+    - [b, Several pools broken in one continuous run, That is a cascade.]
+    - [c, Pools on several timeframes at one price, That is stacking.]
+    - [d, A range that repeats, That is cycling.]
+  answer: a
+  explanation: A chain takes pools in stages toward the draw.
+  level: remember
+- type: single-choice
+  stem: Price is two links into a chain when the next pool holds three times and price closes back below the last link. What is the read?
+  options:
+    - [a, The chain is broken; the draw is in doubt]
+    - [b, Add for the next link, The invalidation printed.]
+    - [c, The chain is complete, The draw was not reached.]
+    - [d, A cascade has started, A cascade breaks pools; nothing broke.]
+  answer: a
+  explanation: A link that holds and a close back through the last link end the chain.
+  level: apply
+- type: true-false
+  stem: Each link of a chain is its own trade, with its own entry, stop and target.
+  answer: true
+  explanation: Manage link by link; the chain is a map, not one position.
+  level: understand
+- type: single-choice
+  stem: Where does a chain end?
+  options:
+    - [a, At the higher-timeframe draw]
+    - [b, At the first link, The first link starts it.]
+    - [c, When volume drops, The draw decides.]
+    - [d, At the session close, Time does not end a chain.]
+  answer: a
+  explanation: The draw is the final link.
+  level: remember

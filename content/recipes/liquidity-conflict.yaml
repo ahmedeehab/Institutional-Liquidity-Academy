@@ -1,0 +1,27 @@
+title: The M15 setup points against the daily draw, so it is traded only to the nearest pool
+orientation: follow-condition
+instrument: fx-major
+htf: against
+events:
+  - build:
+      {
+        id: high,
+        pattern: swing-high,
+        side: buy-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        label: the high the counter move runs,
+      }
+  - take:
+      {
+        id: take,
+        target: high,
+        resolution: sweep,
+        session: london+30,
+        penetration: [0.2, 0.6],
+        label: the run against the daily draw,
+      }
+  - displace: { id: shift, direction: down, strength: 2.2, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low, which: nearest, label: the nearest pool only }

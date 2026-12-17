@@ -1,0 +1,6 @@
+id: institutional-delivery-models
+title: Institutional delivery models
+order: 13
+icon: simulator
+description: >-
+  Sequences that repeat: accumulation, manipulation and distribution; the run from internal to external liquidity; algorithmic delivery from one pool to the next.

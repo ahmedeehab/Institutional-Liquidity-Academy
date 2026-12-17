@@ -1,0 +1,44 @@
+title: Engineered External Liquidity
+noun: external pool
+aliases: [external range liquidity, ERL pools]
+domains: [engineered-liquidity, market-structure, institutional-delivery-models]
+summary: >-
+  Pools beyond the swing high and low that bound the dealing range. They are the targets of delivery; once reached,
+  they are usually swept and price turns back toward internal liquidity.
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    External pools hold the largest clusters of stops and breakout orders. When price reaches one, the participant who
+    delivered price there transfers the position to the traders whose orders trigger, then lets price return inside.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [1, 4], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Higher-timeframe draw beyond the pool,
+        'If the next timeframe up draws further, the external pool is broken and becomes support or resistance.',
+      ]
+    - [
+        Arrival without displacement,
+        'A slow grind into the pool often keeps going; reversals follow fast, displaced arrivals.',
+      ]
+    - [Accepted beyond the pool, 'Closes beyond and a far-side retest that holds turn the sweep into a breakout.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      The daily dealing range defines the external pools that matter: the swing high and low, the previous week's
+      high and low.
+    H1: >-
+      Read the arrival at the external pool here: displacement into it, the wick, the close back inside and the
+      shift.
+relationships:
+  chaining: >-
+    An H4 external sweep becomes an M15 market structure shift; the M15 shift's fair value gap is the entry for the H4
+    return to internal liquidity.
+prerequisites: [engineered-internal-liquidity]
+related: [engineered-internal-liquidity, external-to-internal-transfers, liquidity-sweeps, liquidity-attraction]
+difficulty: 2
+minutes: 12

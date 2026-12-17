@@ -1,0 +1,20 @@
+title: A run of the last link's low powers the delivery to the next link above
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: next, pattern: equal-highs, side: buy-side, tier: external, touches: 2, bars: 36, label: the next link }
+  - build:
+      { id: link, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 24, label: the current link }
+  - take:
+      {
+        id: take,
+        target: link,
+        resolution: sweep,
+        session: london+20,
+        penetration: [0.2, 0.6],
+        label: the run that powers the next link,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: next, bars: 30, label: the next link reached }

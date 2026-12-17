@@ -1,0 +1,6 @@
+id: trade-execution
+title: Trade execution
+order: 7
+icon: entry
+description: >-
+  Turning a read into a trade: entry models, stop placement beyond the engineered extreme, targets at the next pool and position management.

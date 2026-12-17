@@ -1,0 +1,32 @@
+title: Midnight Open
+noun: midnight open
+aliases: [New York midnight open, '00:00 open', true day open]
+domains: [session-behavior, ict-concepts, institutional-delivery-models]
+summary: The opening price at 00:00 New York time, the reference for the trading day. On a bullish day price trades below it first (the manipulation) and buying below it is buying at a discount; on a bearish day, the reverse. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: The midnight open splits the day into premium and discount. The positioned participant buys below it on bullish days and sells above it on bearish days, and price is pushed to the wrong side of it to make that possible.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Price never returns to the open, 'On strong trend days, the manipulation below the open may not come.']
+    - [Wrong side all day, 'If price stays below the open into New York on a supposed bullish day, the bias is wrong.']
+    - [Bias unknown, 'Without a daily bias, the open is just a line.']
+candle: Small candles around 00:00; the manipulation leg crosses below the open with a run of a low.
+structure: The run below the open is followed by a shift that reclaims the open price.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the midnight opening price and the daily bias.
+    M15: On a bullish day, look for longs only below the midnight open, after a run.
+prerequisites: [asian-session, power-of-three-daily]
+related: [power-of-three-daily, judas-swing, opening-gaps, killzones]
+difficulty: 2
+minutes: 10

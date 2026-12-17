@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What inverts a bullish fair value gap?
+  options:
+    - [a, A candle body closing through it]
+    - [b, A wick through it, 'A wick does not invert it.']
+    - [c, Time, 'Price action inverts it.']
+    - [d, A new high, 'That is the sweep before.']
+  answer: a
+  explanation: A body through the gap traps its buyers and flips it.
+  level: remember
+- type: single-choice
+  stem: Which take comes before the inversion in this model?
+  options:
+    - [a, The sweep of the high above the gap]
+    - [b, The break through the gap, 'That is the displacement.']
+    - [c, The retest, 'That is the entry.']
+    - [d, A reclaim, 'The model starts with a sweep.']
+  answer: a
+  explanation: The sweep of the high comes first and sets the class.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A close back above the inverted gap invalidates the short.
+  answer: true
+  explanation: The gap is acting as support again.
+  level: understand
+- type: single-choice
+  stem: What is the target of an inverse FVG short?
+  options:
+    - [a, The low the inverted leg started from]
+    - [b, The swept high, 'That is the stop.']
+    - [c, The gap's midpoint, 'That is inside the entry zone.']
+    - [d, A fixed 1 R, 'Targets are pools.']
+  answer: a
+  explanation: The inverted leg's origin is the natural pool.
+  level: apply

@@ -1,0 +1,48 @@
+title: CRT Entry Model
+noun: CRT entry
+aliases: [candle range theory entry, H1 range candle model, CRT model]
+domains: [ict-concepts, trade-execution, market-structure]
+summary: >-
+  A higher-timeframe candle sets a range. The next candle runs its low and closes back inside; on the lower timeframe
+  the turn leaves a gap, and the entry there targets the range candle's high. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    A range candle's extremes hold its participants' stops. Running the low in the next candle fills buying against
+    them, and the close back inside shows the range will be delivered to its other end.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.5], resolution: [1, 2], expansion: [1.5, 3] }
+  failures:
+    - [Close below the range, "A higher-timeframe close below the range candle's low ends the model."]
+    - [Range too small, 'A range candle smaller than half an ATR leaves no room.']
+    - [Late in the candle, 'A run late in the next candle leaves little time to deliver.']
+candle: >-
+  The next higher-timeframe candle opens inside the range, wicks below its low and closes back inside: a CRT candle.
+structure: >-
+  The range candle's low is swept and the lower timeframe shifts up inside the range.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the range candle's high and low.
+    M15: Trade the gap of the shift after the run of the low.
+model:
+  window: The hour after the range candle, inside a killzone or the New York PM session.
+  timeframes: { bias: H4, setup: H1, entry: M15 }
+  entry: confirmation
+  checklist:
+    - Mark the H1 range candle's high and low.
+    - The next candle runs the low and returns inside.
+    - On M15 a shift leaves a gap.
+    - A limit at the gap's midpoint, the stop below the run.
+    - The target is the range candle's high.
+  stop: Below the run of the range candle's low.
+  target: The range candle's high.
+  rr: [1.5, 3]
+prerequisites: [candle-range-theory, liquidity-sweeps]
+related: [candle-range-theory, turtle-soup, power-of-three-daily, refined-entry-model]
+difficulty: 3
+minutes: 11

@@ -1,0 +1,44 @@
+title: Engineered Trendline Liquidity
+noun: trendline
+aliases: [trendline stops, diagonal liquidity]
+domains: [engineered-liquidity, liquidity-engineering, pattern-recognition]
+summary: >-
+  Three or more touches of a clean trendline invite traders to buy each touch with stops just beyond the line. The
+  stops form a sloping pool that price runs before the move resumes.
+rulebookRefs: [detection.trendline, classification.sweep]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: >-
+    A clean line is a promise that traders keep: buy the touch, stop below. Each touch adds stops just beyond the
+    line, and a run through it fills the participant who needed those orders.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.8], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [
+        Line broken with acceptance,
+        'Closes beyond the line and a retest from the other side mean the trend has changed.',
+      ]
+    - [Only two touches, 'Two touches do not build a pool; the rulebook needs three within 0.15 ATR.']
+    - [Run into a higher-timeframe array, 'If the line run lands on an opposing PD array, the reversal may fail.']
+candle: >-
+  The run candle closes back above the line after a wick through it; the touches before it are small-bodied.
+structure: >-
+  Higher lows along a rising line; the run of the line is a sweep inside the trend, below which the protected low sits.
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Draw the line on the timeframe where its touches are clean; on H4 the line holds position traders' stops.
+    M15: >-
+      Watch the run through the line: penetration, the close back on the right side and the displacement that
+      follows.
+relationships:
+  confluence: >-
+    A trendline run that ends at a horizontal pool, such as an old low, or inside a discount PD array is the
+    strongest version.
+prerequisites: [engineered-sell-side-liquidity]
+related: [engineered-channel-liquidity, liquidity-sweeps, engineered-inducement, liquidity-migration]
+difficulty: 3
+minutes: 12

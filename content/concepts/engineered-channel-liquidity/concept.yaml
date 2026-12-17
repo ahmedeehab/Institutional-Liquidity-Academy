@@ -1,0 +1,40 @@
+title: Engineered Channel Liquidity
+noun: channel
+aliases: [channel line liquidity, parallel channel stops]
+domains: [engineered-liquidity, liquidity-engineering, pattern-recognition]
+summary: >-
+  A parallel channel builds two sloping pools, one beyond each line. Price often closes briefly outside one line,
+  traps the traders who sold the break, then reclaims the channel and runs to the opposite line.
+rulebookRefs: [detection.trendline, classification.reclaim]
+classification:
+  primary: reclaim
+  intent: induce
+  intentNote: >-
+    Channel traders fade both lines and breakout traders sell the first close outside. A brief acceptance outside the
+    lower line fills those breakout sellers, and the reclaim leaves them trapped as fuel for the run to the upper line.
+  probability: moderate
+  reliability: low
+  volatility: { regime: normal, penetration: [0.3, 0.9], resolution: [2, 6], expansion: [1.5, 3] }
+  failures:
+    - [Second close outside, 'A new close beyond the line after the reclaim means the channel has broken.']
+    - [
+        'Slow, overlapping reclaim',
+        'A reclaim that drifts back inside without displacement rarely reaches the opposite line.',
+      ]
+    - [Channel against the draw, 'A rising channel under a bearish daily draw is often a bear flag; the break holds.']
+mtf:
+  band: swing
+  notes:
+    H4: >-
+      Channels are clearest on H4; mark both lines and note which one the daily draw points through.
+    H1: >-
+      The close outside the line and the reclaim are read here; count the closes beyond and the bars until the
+      return.
+relationships:
+  conflict: >-
+    A rising H4 channel inside a falling daily trend is a flag. A reclaim of its lower line is a short-lived bounce,
+    not a turn.
+prerequisites: [engineered-trendline-liquidity]
+related: [engineered-trendline-liquidity, liquidity-reclaims, false-breakouts, engineered-range-liquidity]
+difficulty: 3
+minutes: 14

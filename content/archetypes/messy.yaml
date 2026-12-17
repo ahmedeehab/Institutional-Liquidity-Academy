@@ -1,0 +1,16 @@
+id: messy
+title: Messy
+summary: The same concept with long wicks, equal levels at the edge of tolerance, choppy retracements and overlapping zones.
+description: |
+  Messy examples are what most charts look like: touches that are only roughly equal, wicks on both sides of every candle, retracements that overlap several arrays and a delivery that stalls before it arrives. Every measurement still meets the house definition, but only just.
+
+  Train on these to stop waiting for perfection. If you can classify a messy example correctly, the clean ones will be easy.
+modifier:
+  archetype: messy
+  noise: { wickMultiplier: 1.6, bodyJitterAtr: 0.12 }
+  extraInducements: 0
+  extraLiquidityTargets: 0
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: true
+  timeframeDepth: 1

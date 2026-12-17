@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which side of the Asian range is the inducement on a bullish day?
+  options:
+    - [a, The Asian low]
+    - [b, The Asian high, 'That is the first target.']
+    - [c, The Asian midpoint, 'The midpoint is a reference, not a pool.']
+    - [d, Neither side, 'The side against the draw is the bait.']
+  answer: a
+  explanation: The run goes against the draw first, into the zone below.
+  level: understand
+- type: true-false
+  stem: Session inducement adds a point of interest to the Judas swing.
+  answer: true
+  explanation: The run is anchored by the zone the prior day left.
+  level: remember
+- type: single-choice
+  stem: The London open wicks 0.6 ATR below the Asian low and the M15 candle closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A hybrid, 'There is one resolution.']
+  answer: a
+  explanation: Through the low and closed back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: London closes three M15 candles below the Asian low and holds the retest into New York. What do you conclude?
+  options:
+    - [a, Acceptance; the day may trend down]
+    - [b, A deeper sweep, 'Held closes are acceptance.']
+    - [c, A buy at the retest, 'The retest held from below.']
+    - [d, Nothing changed, 'The setup is invalidated.']
+  answer: a
+  explanation: Closes that hold below the range turn the run into a breakdown.
+  level: evaluate

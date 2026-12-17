@@ -1,0 +1,46 @@
+- type: single-choice
+  stem: Which low is the inducement (IDM) in an uptrend?
+  options:
+    - [a, The low of the first pullback after the latest break of structure]
+    - [b, Any minor low, 'Only the first pullback after a break is the IDM.']
+    - [c, The origin of the leg, 'That is where the point of interest sits.']
+    - [d, The previous swing low, 'That is the protected low, not the inducement.']
+  answer: a
+  explanation: The IDM is defined by the break of structure; it is the first place with-trend traders buy.
+  level: remember
+- type: true-false
+  stem: The best entry in an IDM setup is a buy limit at the IDM low.
+  answer: false
+  explanation: The IDM is meant to be swept. The entry is at the point of interest beyond it, after the sweep.
+  level: apply
+- type: single-choice
+  stem: Price wicks 0.9 ATR through the IDM into the order block, and the M15 candle closes back above the IDM. How is the take classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'Nothing closed beyond the IDM.']
+    - [c, A grab, 'A grab is shallow; this run reached the zone.']
+    - [d, A reclaim, 'A reclaim needs a close beyond first.']
+  answer: a
+  explanation: Penetration without a close beyond, then a close back inside, is a sweep, however deep the wick.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: After the break of structure, why is the leg's high not yet a confirmed swing high?
+  options:
+    - [a, The inducement below it has not been taken]
+    - [b, It has fewer than three touches, 'Touches define equal levels, not swings.']
+    - [c, The session has not closed, 'Time does not confirm structure here.']
+    - [d, It is in premium, 'Premium and discount do not confirm swings.']
+  answer: a
+  explanation: Until the pullback takes the IDM, the market can still extend the leg; the sweep confirms the swing.
+  level: understand
+- type: multi-select
+  stem: Which observations invalidate an IDM long?
+  options:
+    - [a, Closes below the IDM that keep going]
+    - [b, A close below the point of interest]
+    - [c, A long wick through the IDM that closes back above, 'That is the sweep the setup needs.']
+    - [d, A tap of the order block, 'That is the entry zone.']
+  answer: [a, b]
+  explanation: Acceptance below the IDM or through the zone means the pullback is a reversal, not an inducement.
+  level: evaluate

@@ -1,0 +1,53 @@
+title: A+ New York Open Reversal
+noun: A+ New York open reversal
+aliases: [NY open reversal with SMT, London low run in New York, A+ New York open model]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  The New York open model with every A+ gate: in a rising daily market New York runs London's equal lows with SMT,
+  shifts, and the first gap is bought deep, aiming at the external high. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore, detection.smt]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    New York opens on London's structure. Running London's equal lows fills New York's buying against London's stops,
+    the twin's refusal shows it, and the daily trend gives the direction.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Acceptance below London, "Closes below London's lows that hold into 10:00 make it a trend day."]
+    - [No divergence, "Without SMT the model's own gate is missed."]
+    - [Take outside New York AM, "The model's window is the New York AM killzone."]
+candle: >-
+  A New York candle wicks below London's equal lows and closes back above; the twin's candle stays above its lows.
+structure: >-
+  London's equal lows, a New York sweep in one market only, a shift up.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    M15: Mark London's equal lows and the external high.
+    M5: Compare both markets at the sweep; enter deep in the first gap.
+model:
+  window: The New York AM killzone, most often 08:30 to 09:30.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: confirmation
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - London leaves equal lows.
+    - New York sweeps them while the twin holds.
+    - A shift leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high, at least 2 R away.
+  stop: Below the New York sweep.
+  target: The external high.
+  rr: [2, 5]
+grading:
+  upgrades: ny-open-model
+  requires: [smt]
+  windows: [ny-am]
+prerequisites: [ny-open-model, smt-inducement]
+related: [ny-open-model, a-plus-smt-reversal, a-plus-ny-continuation, a-plus-silver-bullet]
+difficulty: 4
+minutes: 13

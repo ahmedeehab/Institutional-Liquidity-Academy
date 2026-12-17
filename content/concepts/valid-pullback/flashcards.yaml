@@ -1,0 +1,4 @@
+- ['Valid pullback?', 'A pullback that takes the low of the candle that made the high (the high, in a downtrend).']
+- ['Why does it matter?', 'Only a confirmed high can be broken for a BOS.']
+- ['Valid pullback vs IDM?', 'The same idea at candle scale; the IDM is the swing-scale version.']
+- ['Class of the take?', 'A sweep: through the candle low and closed back above.']

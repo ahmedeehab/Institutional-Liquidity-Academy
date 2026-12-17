@@ -1,0 +1,4 @@
+- ['Liquidity cycling?', "Price alternating between the two sides' pools, turning at each sweep."]
+- ['When do cycles last?', 'While the higher-timeframe draw is neutral.']
+- ['What ends a cycle?', 'Acceptance beyond one side.']
+- ['Sign that a cycle is ending?', 'Each swing smaller than the last: compression before a break.']

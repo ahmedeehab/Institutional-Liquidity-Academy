@@ -1,0 +1,23 @@
+bull:
+  [
+    low,
+    Equal highs in an uptrend are usually broken and accepted; the sweep works only at a higher-timeframe premium array.,
+  ]
+bear: [high, Pullbacks leave equal highs below the falling draw; the sweep aligns with the trend and resolves fast.]
+sideways:
+  [high, The textbook case. Equal highs form at the top of the range and the sweep returns price to the range low.]
+trending: [moderate, 'Equal highs appear inside pullbacks; against the trend they break, with the trend they sweep.']
+volatile: [moderate, The sweep wick runs deeper than usual and may take a second level before rejecting.]
+low-volatility: [moderate, Penetration is shallow and the reaction slow; targets shrink to the nearest internal low.]
+high-volatility: [moderate, Expect 0.5 ATR or more beyond the highs; size down so the wider stop costs the same.]
+news: [moderate, A release often makes the sweep. Wait for the first closed candle after the print before reading it.]
+session-open: [high, The London or New York open often runs the overnight equal highs before the real move.]
+session-transition: [moderate, A sweep in the hand-over may not displace until the next session opens.]
+liquidity-crisis: [low, Gaps can jump the level without a wick; the sweep pattern breaks down and stops slip.]
+expansion: [moderate, In an expansion the highs are more likely to break; trade the sweep only against an HTF array.]
+compression: [high, Compression builds tight equal highs; the eventual sweep is sharp and often runs both sides.]
+correlation-divergence:
+  [
+    high,
+    The best version. One market sweeps its equal highs while its twin fails to; that SMT divergence confirms the sell.,
+  ]

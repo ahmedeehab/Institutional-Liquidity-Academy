@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Where is the liquidity in a double bottom?
+  options:
+    - [a, Below the two troughs]
+    - [b, At the neckline, 'The neckline is the first target.']
+    - [c, Inside the pattern, "The pool sits outside the pattern's extremes."]
+    - [d, Above the second trough's bounce, 'That is where the early buyers enter, not where their stops are.']
+  answer: a
+  explanation: The stops of pattern buyers and the entries of breakdown sellers sit below the troughs.
+  level: remember
+- type: true-false
+  stem: The safest entry on a double bottom is a buy limit at the second trough.
+  answer: false
+  explanation: That is where the pool forms. The informed entry comes after the run below the troughs is rejected and price shifts higher.
+  level: apply
+- type: single-choice
+  stem: Price runs below both troughs, closes back above, then breaks the neckline with displacement. What happens next most often?
+  options:
+    - [a, A retrace into the displacement's gap before the rally continues]
+    - [b, An immediate new low, 'That would need acceptance below the troughs first.']
+    - [c, A sideways range at the neckline for days, 'Possible, but the displacement argues for continuation.']
+    - [d, A gap down at the next open, 'Nothing in the sequence points to that.']
+  answer: a
+  explanation: Displacement leaves a fair value gap; price commonly rebalances into it before delivering to the buy-side target.
+  level: analyze
+- type: single-choice
+  stem: Which condition most often turns a double bottom into a breakdown?
+  options:
+    - [a, A bear market with the daily draw lower]
+    - [b, A range with the troughs at the range low, 'That is the best case for the sweep.']
+    - [c, Compression before an expansion, 'Compression sweeps often reverse sharply.']
+    - [d, A session open, 'Opens often make the sweep, not the breakdown.']
+  answer: a
+  explanation: When the higher timeframe delivers lower, the troughs tend to break and hold.
+  level: evaluate

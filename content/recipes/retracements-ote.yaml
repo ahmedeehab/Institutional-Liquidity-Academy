@@ -1,0 +1,9 @@
+title: An impulse, a retracement into OTE and a grab of the internal low
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: impulse, direction: up, strength: 2.8, break: external, label: the impulse }
+  - retrace: { id: ote, into: ote, depth: 0.15, label: the retracement into OTE }
+  - take: { id: grab, target: fresh-low, resolution: grab, label: the internal grab }
+  - deliver: { id: target, target: swing-high }

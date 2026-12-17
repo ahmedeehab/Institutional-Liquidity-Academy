@@ -1,0 +1,12 @@
+title: Higher highs and higher lows, each high closed through and held
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: prior, pattern: swing-high, side: buy-side, tier: internal, label: the prior high }
+  - take: { id: bos, target: prior, resolution: breakout, label: the break to a higher high }
+  - displace: { id: leg1, direction: up, strength: 1.8, break: none }
+  - retrace: { id: pullback, into: fvg, depth: 0.5, label: the higher low }
+  - displace: { id: leg2, direction: up, strength: 2.4, break: external, label: the next higher high }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

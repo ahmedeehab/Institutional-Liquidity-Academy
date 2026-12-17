@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Which range does the Venom model mark?
+  options:
+    - [a, 'The 08:00 to 09:30 New York time range']
+    - [b, The Asian range, 'That frames London, not this model.']
+    - [c, 'The first hour after 09:30', That is the opening range of other models.]
+    - [d, The previous day's range, A higher-timeframe reference only.]
+  answer: a
+  explanation: The 90-minute pre-open range.
+  level: remember
+- type: single-choice
+  stem: After 09:30, price runs the range low, closes back inside and leaves a gap. What is the trade?
+  options:
+    - [a, 'A long from the gap, targeting the range high']
+    - [b, A short below the range low, The run below was the trap.]
+    - [c, Wait for the range high to break, The entry is the gap.]
+    - [d, 'No trade until 10:00', The setup is complete.]
+  answer: a
+  explanation: 'Run, close back inside, gap: the Venom entry.'
+  level: apply
+- type: true-false
+  stem: In the Venom model, the first break of the range after the open is the trade direction.
+  answer: false
+  explanation: The first break is the wrong-way move; the trade is the reversal.
+  level: understand
+- type: single-choice
+  stem: Where is the stop?
+  options:
+    - [a, Beyond the extreme of the run after the open]
+    - [b, At the range midpoint, Too tight for the structure.]
+    - [c, Beyond the opposite side of the range, That is the target.]
+    - [d, 'At 09:30', 'Stops are prices, not times.']
+  answer: a
+  explanation: Beyond the run.
+  level: remember

@@ -1,0 +1,39 @@
+title: Algorithmic Delivery
+noun: timed delivery
+aliases: [IPDA delivery, time-based delivery]
+domains: [institutional-delivery-models, session-behavior, ict-concepts]
+summary: >-
+  A teaching model in which price is delivered on a schedule: liquidity taken in a killzone, a displacement, a retrace to
+  the optimal trade entry, then delivery to the next pool. Time is the filter that makes the sequence repeatable.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: expand
+  intentNote: >-
+    The model assumes that large orders are worked in the most liquid hours. Killzones supply the liquidity, the sweep
+    supplies the fill, and the delivery to the next pool is the expansion that follows.
+  probability: moderate
+  reliability: low
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Outside the windows, "A sweep outside the killzones carries little of the model's edge."]
+    - [No retrace to the zone, 'If price never returns to the 62 to 79 percent zone, there is no defined entry.']
+    - [
+        Treating the model as fact,
+        'IPDA is a teaching model, not a known mechanism; measure it in your journal before trusting it.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    D1: >-
+      Mark the 20-, 40- and 60-day look-back highs and lows the model uses as reference pools.
+    M15: >-
+      Time the setup: the sweep inside a killzone, displacement, and the retrace into the optimal trade entry zone.
+relationships:
+  alignment: >-
+    The model's sequence is most consistent when the daily draw, the session's sweep and the delivery all point the same
+    way.
+prerequisites: [engineered-session-liquidity, liquidity-delivery]
+related: [liquidity-delivery, engineered-session-liquidity, liquidity-attraction, delivery-imbalances]
+difficulty: 4
+minutes: 16

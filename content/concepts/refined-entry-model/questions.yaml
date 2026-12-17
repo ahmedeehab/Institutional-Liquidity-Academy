@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does the lower timeframe decide in the refined entry model?
+  options:
+    - [a, When to enter inside the higher-timeframe block]
+    - [b, Where the block is, 'The H1 decides where.']
+    - [c, The target, 'The H1 high is the target.']
+    - [d, The bias, 'The H4 sets the bias.']
+  answer: a
+  explanation: The H1 decides where; the M5 decides when.
+  level: understand
+- type: single-choice
+  stem: The last low above the block is wicked and price closes back above it inside the block. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'A grab is shallower and minor.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: An M5 shift that comes before price reaches the H1 block is a valid refined entry.
+  answer: false
+  explanation: The shift must happen inside the block.
+  level: evaluate
+- type: single-choice
+  stem: Why is the reward large in this model?
+  options:
+    - [a, The stop is the M5 swing low while the target is the H1 high]
+    - [b, The block is large, 'Large blocks mean wider stops.']
+    - [c, It is always right, 'Tight stops are hit more often.']
+    - [d, It trades news, 'News is not part of the model.']
+  answer: a
+  explanation: A lower-timeframe stop against a higher-timeframe target gives the ratio.
+  level: analyze

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What defines a doji under the house rule?
+  options:
+    - [a, A body of at most about 12% of the range with wicks on both sides]
+    - [b, Any red candle, 'Color does not define it.']
+    - [c, A candle with no wicks, 'That is a marubozu.']
+    - [d, A candle inside the previous one, 'That is an inside bar.']
+  answer: a
+  explanation: Open and close nearly equal, with both sides traded, is the doji.
+  level: remember
+- type: true-false
+  stem: A doji at a high is a sell signal on its own.
+  answer: false
+  explanation: It records balance; the close beyond its range decides the direction.
+  level: understand
+- type: single-choice
+  stem: What resolves a doji?
+  options:
+    - [a, The first close beyond its high or low]
+    - [b, "The next candle's color", 'Color is not resolution.']
+    - [c, A wick beyond its range, 'A wick that closes back is a sweep.']
+    - [d, Time alone, 'Price must close beyond.']
+  answer: a
+  explanation: Only a close beyond one extreme shows which side won.
+  level: understand
+- type: single-choice
+  stem: A candle closes 0.5 ATR above a doji's high and the retest holds. How is it classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It did not close back inside.']
+  answer: a
+  explanation: A close beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

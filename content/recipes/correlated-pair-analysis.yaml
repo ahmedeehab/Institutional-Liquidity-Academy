@@ -1,0 +1,28 @@
+title: Two correlated markets at a shared high; only one makes the higher high
+orientation: follow-condition
+instrument: fx-major
+correlated: true
+events:
+  - build:
+      {
+        id: high,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: external,
+        touches: 2,
+        bars: 36,
+        label: the highs both markets share,
+      }
+  - take:
+      {
+        id: take,
+        target: high,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the higher high only one market makes,
+      }
+  - smt: { id: smt, extreme: high, leader: primary, label: the weaker market's failure }
+  - displace: { id: shift, direction: down, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

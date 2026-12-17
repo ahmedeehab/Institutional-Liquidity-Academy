@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What role does each sweep play in a cycle?
+  options:
+    - [a, It ends one leg and starts the next]
+    - [b, It starts a new trend, 'In a cycle it only starts the next leg.']
+    - [c, It is noise, 'It is the turning point.']
+    - [d, It confirms a breakout, 'Sweeps reject; they do not accept.']
+  answer: a
+  explanation: Each side's sweep is both the exit for one leg and the entry for the next.
+  level: understand
+  classification: sweep
+- type: true-false
+  stem: Liquidity cycling is most reliable when the higher-timeframe draw is neutral.
+  answer: true
+  explanation: A dominant draw eventually breaks the side opposite to it.
+  level: understand
+- type: single-choice
+  stem: What ends a cycle?
+  options:
+    - [a, Acceptance beyond one side]
+    - [b, A third sweep, 'Cycles can repeat many times.']
+    - [c, The New York close, 'Time alone does not end it.']
+    - [d, A small range, 'Compression shrinks cycles first.']
+  answer: a
+  explanation: Closes beyond with a holding retest start a trend.
+  level: apply
+- type: single-choice
+  stem: Why is the reliability tier of cycling low?
+  options:
+    - [a, 'Cycles end abruptly when one side is accepted, and that is hard to time']
+    - [b, Sweeps never happen in ranges, 'They happen often.']
+    - [c, The rulebook forbids range trading, 'No such rule.']
+    - [d, Targets are too far, 'Targets are the opposite side.']
+  answer: a
+  explanation: The final turn is a breakout, not a sweep, and it looks the same at first.
+  level: evaluate

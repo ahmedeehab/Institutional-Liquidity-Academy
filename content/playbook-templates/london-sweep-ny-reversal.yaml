@@ -1,0 +1,63 @@
+# Starter template (Blueprint §18.5): New York takes what London left and reverses.
+id: london-sweep-ny-reversal
+title: London sweep, New York reversal
+summary: >-
+  In the New York AM killzone price runs the stops London left resting, shifts with a market structure shift, and
+  reverses toward the pool on the other side.
+description: >-
+  London builds the day's first extreme; New York opens, runs the liquidity resting just beyond it and turns. The
+  template asks for a real draw on the other side, a sweep (not a breakout) in the AM killzone, and a market structure
+  shift or change of character before the entry. One trade a day: if the first reversal fails, the day is not
+  reversing.
+conceptIds: [ny-open-model, a-plus-ny-open-reversal]
+status: published
+definition:
+  meta:
+    name: London sweep, New York reversal
+    description: >-
+      New York runs the liquidity London left, shifts, and reverses toward the opposing pool.
+    instruments: [EURUSD, GBPUSD, NAS100, SPX500]
+    timeframes: [H1, M15, M5]
+    conceptIds: [ny-open-model, a-plus-ny-open-reversal]
+    tags: [reversal, new york]
+  context:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: draw.real, operator: is, value: true } }
+  time:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.windows, operator: in, value: [ny-am] } }
+  liquidity:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.class, operator: in, value: [sweep] } }
+      - { op: leaf, leaf: { feature: take.stopSide, operator: is, value: true } }
+  trigger:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: shift.confirmed, operator: is, value: true } }
+      - { op: leaf, leaf: { feature: shift.structureBreak, operator: in, value: [mss, choch] } }
+  entry:
+    model: fvg-edge
+    orderType: limit
+    rule:
+      op: all
+      children:
+        - { op: leaf, leaf: { feature: entry.pdArrays, operator: in, value: [fvg, breaker] } }
+  risk:
+    stop: { anchor: sweep-extreme, bufferTicks: 2, bufferAtr: null }
+    riskPercent: 1
+    maxTradesPerSession: 1
+    minPlannedR: 1.5
+  targets:
+    - { kind: opposing-pool, fraction: 1 }
+  management:
+    - { kind: break-even, atR: 1 }
+  invalidation:
+    op: any
+    children:
+      - { op: leaf, leaf: { feature: take.extremeHeld, operator: is, value: false } }
+      - { op: leaf, leaf: { feature: news.minutesAway, operator: lt, value: 15 } }
+  checklist: []
+  examples: []

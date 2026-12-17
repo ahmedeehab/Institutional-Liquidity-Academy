@@ -1,0 +1,43 @@
+title: Three Drives
+noun: drive
+aliases: [three drives pattern, three pushes, three-push exhaustion]
+domains: [pattern-recognition, liquidity-engineering, market-manipulation]
+summary: >-
+  Three pushes in the same direction, each beyond the last, the third running the stops above the second. Momentum
+  fades with each drive, and the third is the sweep that ends the leg. Classified as a sweep.
+rulebookRefs: [detection.zigzagAtr, classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    Each drive draws in late buyers whose stops sit under the pullbacks and whose breakout orders sit above the last
+    high. The third drive runs the orders above the second and fills the participant's selling, and the reversal takes
+    the pullback lows the drives left behind.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Fourth drive,
+        'If a fourth drive closes beyond the third, the trend is intact and the exhaustion read was early.',
+      ]
+    - [Drives growing, 'Drives that travel further each time show acceleration, not exhaustion.']
+    - [
+        No shift after the third,
+        'Without displacement back through the last pullback, the third drive is just another high.',
+      ]
+candle: >-
+  The third drive often ends with a pin bar or an evening star; the reversal is a displacement candle through the last
+  pullback.
+structure: >-
+  Three higher highs with shorter pushes; the break of the last higher low after the third drive is the change of
+  character.
+mtf:
+  band: swing
+  notes:
+    H4: Count the drives on H4.
+    M15: Watch the M15 sweep at the third drive and the shift.
+prerequisites: [swing-points, liquidity-sweeps]
+related: [wedges, triple-tops-bottoms, liquidity-sweeps, trend-structure]
+difficulty: 3
+minutes: 11

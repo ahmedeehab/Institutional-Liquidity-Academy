@@ -1,0 +1,38 @@
+title: Liquidity Delivery
+noun: delivery leg
+aliases: [price delivery, pool-to-pool delivery]
+domains: [institutional-delivery-models, liquidity-engineering, institutional-order-flow]
+summary: >-
+  Price travels from one pool to the next. A delivery leg starts when a level is broken and accepted, then runs through
+  the pools in its path, efficiently and with little overlap, until it reaches the draw.
+rulebookRefs: [classification.breakout, conditions.efficiencyLookbackBars]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    Once the orders at the starting level are accepted, the participant behind the move needs the next pool, and the next.
+    Delivery is the path between them; efficiency shows how committed it is.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [2, 5] }
+  failures:
+    - [Low efficiency, 'A leg with heavy overlap and many reversals is not delivery; it is rotation.']
+    - [Start level reclaimed, 'If price returns inside the broken level within the window, the delivery never started.']
+    - [
+        Stall at an intermediate pool,
+        'A sweep at an intermediate pool with displacement against the leg ends the delivery early.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Mark the pools between the start level and the draw; delivery takes them in order.
+    M15: >-
+      Measure the leg's efficiency: net move divided by path length. Above about 0.5 is delivery.
+relationships:
+  chaining: >-
+    An H1 breakout starts the delivery; each M15 intermediate pool taken along the way is a waypoint, not a reversal.
+prerequisites: [liquidity-breakouts]
+related: [liquidity-attraction, liquidity-breakouts, algorithmic-delivery, liquidity-cascades]
+difficulty: 3
+minutes: 14

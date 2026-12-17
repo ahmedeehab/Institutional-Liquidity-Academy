@@ -1,0 +1,39 @@
+title: Engineered Liquidity
+noun: engineered liquidity
+aliases: [manufactured liquidity, built liquidity, retail-visible liquidity]
+domains: [engineered-liquidity, liquidity-engineering, market-manipulation]
+summary: 'Liquidity that price builds on purpose: equal levels, clean trendlines, tight ranges and obvious session extremes that gather stops and breakout orders, so that a later run can fill size against them. Classified as a sweep.'
+rulebookRefs: [detection.equalLevels, classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: An obvious pattern concentrates orders at one price. By letting retail structure form, the algorithm creates the counterparty it needs, then runs the level when its size is ready.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Organic level, 'A level formed by real buying or selling, tested once with force, is not engineered.']
+    - [Accepted beyond, 'If bodies hold beyond the pool, it was a breakout.']
+    - [Run too early, A run before the pool has matured often only removes part of it.]
+candle: 'While building: small candles, repeated touches at one price. At the run: a wick through the level and a strong close back.'
+structure: Repeated touches without a break; the run is followed by a shift against it.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Look for the levels retail would draw: equal highs and lows, trendlines, range edges.'
+    M15: Wait for the run of the engineered level and the shift away from it.
+prerequisites: [buy-side-liquidity, sell-side-liquidity]
+related:
+  [
+    engineered-equal-lows,
+    engineered-trendline-liquidity,
+    engineered-range-liquidity,
+    liquidity-manufacturing,
+    engineered-inducement,
+  ]
+difficulty: 2
+minutes: 12

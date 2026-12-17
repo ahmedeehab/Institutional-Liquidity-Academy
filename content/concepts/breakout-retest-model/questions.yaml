@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Bodies close beyond the range high with displacement and do not return within the window. Classify the take.
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'Bodies closed beyond and held.']
+    - [c, A reclaim, 'Price did not return inside.']
+    - [d, A grab, 'A grab has no closes beyond.']
+  answer: a
+  explanation: Closes beyond that are accepted make a breakout.
+  level: apply
+  classification: breakout
+- type: single-choice
+  stem: Where is the entry in the breakout and retest model?
+  options:
+    - [a, "A limit at the midpoint of the breakout's gap"]
+    - [b, 'At the close of the breakout candle', 'That chases the move.']
+    - [c, 'Inside the range', 'That is where the stop goes.']
+    - [d, 'At the range low', 'The wrong end.']
+  answer: a
+  explanation: The retest of the gap gives the price and the stop.
+  level: remember
+- type: true-false
+  stem: A close back inside the range after the breakout keeps the model valid.
+  answer: false
+  explanation: A close back inside makes it a false breakout or a reclaim.
+  level: understand
+- type: single-choice
+  stem: What filters breakout entries?
+  options:
+    - [a, The higher-timeframe draw beyond the range]
+    - [b, The size of the range alone, 'Size does not decide direction.']
+    - [c, The number of touches alone, 'Touches build the pool, not the direction.']
+    - [d, The time of day alone, 'Time is a secondary filter.']
+  answer: a
+  explanation: Breakouts toward the draw hold; against it they fail.
+  level: evaluate

@@ -1,0 +1,6 @@
+id: multi-timeframe-analysis
+title: Multi-timeframe analysis
+order: 12
+icon: module
+description: >-
+  How a pool on one timeframe nests in, aligns with or conflicts with the timeframes above and below it.

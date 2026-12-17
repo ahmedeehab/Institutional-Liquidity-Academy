@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What separates a reclaim from a sweep?
+  options:
+    - [a, A reclaim has one or more closes beyond the level before returning inside]
+    - [b, A reclaim is always internal, 'Tier is not the test.']
+    - [c, A reclaim happens only on H4, 'It can happen on any timeframe.']
+    - [d, A reclaim never retests, 'The inside retest is part of the definition.']
+  answer: a
+  explanation: Closes beyond are the decisive difference; a sweep never closes beyond.
+  level: remember
+- type: true-false
+  stem: After a reclaim, the safest entry is the retest of the level from the inside.
+  answer: true
+  explanation: The retest that holds confirms the reclaim and gives a defined risk.
+  level: apply
+- type: single-choice
+  stem: Price closes twice below a range low, returns inside on the third bar and the retest from above holds. What is it?
+  options:
+    - [a, A reclaim]
+    - [b, A sweep, 'There were closes beyond.']
+    - [c, A breakout, 'Price did not stay out through the window.']
+    - [d, A grab, 'Closes beyond rule out a grab.']
+  answer: a
+  explanation: Closes beyond, return inside within the window and a holding retest form the reclaim.
+  level: apply
+  classification: reclaim
+- type: single-choice
+  stem: Why should a reclaim be traded with smaller size than a sweep?
+  options:
+    - [a, The stop beyond the outside extreme is usually deeper]
+    - [b, Reclaims are illegal in some markets, 'Unrelated.']
+    - [c, Reclaims have no targets, 'They target the opposite side.']
+    - [d, The rulebook forbids it, 'No such rule.']
+  answer: a
+  explanation: Same risk in currency with a deeper stop means fewer units.
+  level: understand

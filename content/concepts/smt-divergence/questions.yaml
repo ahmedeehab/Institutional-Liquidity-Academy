@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is SMT divergence?
+  options:
+    - [a, 'Two correlated markets disagree at an extreme: one runs the pool, the other does not']
+    - [b, An RSI divergence, SMT compares two markets.]
+    - [c, A gap between two markets' prices, It is about the extremes.]
+    - [d, Two markets trending together, 'That is correlation, not divergence.']
+  answer: a
+  explanation: A crack in correlation at the extreme.
+  level: remember
+- type: single-choice
+  stem: EURUSD makes a lower low; GBPUSD makes a higher low; both then shift up. Which is stronger?
+  options:
+    - [a, 'GBPUSD, the one that held']
+    - [b, 'EURUSD, the one that ran', Running the low showed weakness.]
+    - [c, Neither, The one that held is stronger.]
+    - [d, Both equally, They diverged.]
+  answer: a
+  explanation: The market that held is stronger.
+  level: apply
+- type: true-false
+  stem: SMT divergence is an entry signal on its own.
+  answer: false
+  explanation: It confirms; the entry needs a shift.
+  level: understand
+- type: single-choice
+  stem: How do you read SMT with the dollar index against EURUSD?
+  options:
+    - [a, 'Compare opposite extremes: a EURUSD low with a DXY high']
+    - [b, Compare the same extremes, They are inversely correlated.]
+    - [c, It cannot be done, 'It can, inversely.']
+    - [d, Use only the dollar index, Both are needed.]
+  answer: a
+  explanation: Inverse pairs compare opposite extremes.
+  level: apply

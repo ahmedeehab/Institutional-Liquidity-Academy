@@ -1,0 +1,42 @@
+title: Consequent Encroachment (CE)
+noun: consequent encroachment
+aliases: [CE, gap midpoint, 50% of a fair value gap, mean threshold of a gap]
+domains: [ict-concepts, institutional-delivery-models, smart-money-concepts]
+summary: >-
+  The midpoint of a fair value gap. A respected gap usually holds its midpoint on a closing basis when price returns;
+  a body close through it is the first sign the gap is failing. Short-term lows at the midpoint are grabbed before the
+  move resumes. Classified as a grab.
+rulebookRefs: [detection.fvg, classification.grab]
+classification:
+  primary: grab
+  intent: rebalance
+  intentNote: >-
+    The displacement left prices offered to one side only. The return rebalances half of the gap, and the participant
+    still in control grabs the short-term stops that formed during the return, then resumes the leg.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.05, 0.3], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Body close through the midpoint,
+        'A candle body closing beyond the midpoint against the leg says the gap is not being defended; expect the far edge or a full fill.',
+      ]
+    - [
+        Gap from a slow leg,
+        'A gap left by a leg without displacement has no urgency behind it; its midpoint means little.',
+      ]
+    - [Second return, 'A gap whose midpoint has already been traded once is weaker on the next return.']
+candle: >-
+  On the return, candles wick into the gap and close on the near side of its midpoint; the grab candle runs a
+  short-term low just beyond it and closes back.
+structure: >-
+  The gap sits inside the displacement leg that broke structure; holding its midpoint keeps that break intact.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 gap and its midpoint as the zone for the M15 entry.
+    M15: Watch the M15 return; the grab at the midpoint and the close back are the trigger.
+prerequisites: [engineered-fair-value-gaps, displacement]
+related: [engineered-fair-value-gaps, retracements-ote, balanced-price-range, opening-gaps]
+difficulty: 2
+minutes: 10

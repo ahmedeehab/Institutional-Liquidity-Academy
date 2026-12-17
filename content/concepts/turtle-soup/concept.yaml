@@ -1,0 +1,48 @@
+title: Turtle Soup
+noun: turtle soup
+aliases: [ICT turtle soup, false-break entry, swing failure entry]
+domains: [ict-concepts, market-manipulation, trade-execution]
+summary: >-
+  An old, obvious high is run by a single candle that closes back under it, often a pin bar. Breakout buyers are
+  filled at the worst price; the entry fades them on the close, with the stop above the wick. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    An old high collects breakout buy-stops and short stops for weeks. Running it in one candle fills a large sell order
+    against all of them; the close back under the high shows the breakout found no follow-through.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.6], resolution: [1, 2], expansion: [1.5, 3] }
+  failures:
+    - [Close above the high, 'A body closing above the old high is a breakout, not a turtle soup.']
+    - [Second push, 'A second run that holds above the wick high ends the fade.']
+    - [Fresh high, 'A high only a few bars old holds few orders; the fade is weak.']
+candle: >-
+  One candle runs the old high and closes back below it with a long upper wick: a pin bar or a shooting star.
+structure: >-
+  An old swing high, untouched for many bars, is swept; the next swing low that breaks confirms the turn.
+mtf:
+  band: intraday
+  notes:
+    H4: Mark highs and lows older than 20 bars; those are the soup.
+    M15: Read the run candle's close; the entry follows it.
+model:
+  window: Any killzone; strongest when the run comes at a session open.
+  timeframes: { bias: H4, setup: M15, entry: M15 }
+  entry: market
+  checklist:
+    - An old high (20 bars or more) is the obvious breakout level.
+    - One candle runs it and closes back below it.
+    - The wick is at least as large as the body.
+    - Sell the close or the first retest of the high, the stop above the wick.
+    - The target is the nearest sell-side pool.
+  stop: Above the run candle's wick.
+  target: The nearest sell-side pool, then the range low.
+  rr: [1.5, 4]
+prerequisites: [stop-hunts, rejection-wicks]
+related: [false-breakouts, stop-hunts, rejection-wicks, crt-entry-model]
+difficulty: 2
+minutes: 10

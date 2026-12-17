@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Why does a high that caps price many times make a better sweep target?
+  options:
+    - [a, More stops and breakout orders have gathered above it]
+    - [b, It is stronger resistance, 'Repeated tests build a pool, not strength.']
+    - [c, Brokers protect it, 'No such mechanism.']
+    - [d, It has fewer orders, 'The opposite.']
+  answer: a
+  explanation: Each failed test adds to the buy-side pool above the level.
+  level: understand
+- type: true-false
+  stem: The sweep of a matured high is where a large seller can distribute at a premium.
+  answer: true
+  explanation: The triggered buy orders are the buyers the seller needs.
+  level: understand
+- type: single-choice
+  stem: Price sweeps a high tested four times, closes back below and displaces lower. Where is the stop?
+  options:
+    - [a, Above the sweep's high]
+    - [b, Just above the old level, 'That level was just taken.']
+    - [c, Below the displacement, 'Wrong side for a short.']
+    - [d, At the fourth test's high, "The sweep's extreme is the invalidation."]
+  answer: a
+  explanation: A close above the sweep's extreme means the buy side was accepted.
+  level: apply
+- type: single-choice
+  stem: In which condition do matured highs most often break instead of sweep?
+  options:
+    - [a, A bull market]
+    - [b, A bear market, 'There they are swept and sold.']
+    - [c, Low volatility, 'The home condition for distribution.']
+    - [d, A range, 'Range highs are usually swept.']
+  answer: a
+  explanation: When the higher timeframe draws higher, matured highs fuel breakouts.
+  level: evaluate

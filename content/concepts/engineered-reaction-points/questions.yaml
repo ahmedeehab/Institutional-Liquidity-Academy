@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What invalidates a reaction point?
+  options:
+    - [a, A candle body closing through the array]
+    - [b, A wick through the array, 'A wick can be the grab.']
+    - [c, A tap of the array, 'The tap is the reaction.']
+    - [d, A slow approach, 'Speed of approach does not invalidate it.']
+  answer: a
+  explanation: A body through the array means the defence failed.
+  level: remember
+- type: true-false
+  stem: Each return to the same array makes the reaction stronger.
+  answer: false
+  explanation: Each return uses up the defended orders; first returns are strongest.
+  level: understand
+- type: single-choice
+  stem: Which class is the take of the minor pool just beyond a reaction point?
+  options:
+    - [a, Grab]
+    - [b, Sweep, 'The pool is internal and the move continues.']
+    - [c, Breakout, 'Nothing is accepted beyond.']
+    - [d, Reclaim, 'There is no close beyond.']
+  answer: a
+  explanation: A shallow internal take in the direction of the original displacement is a grab.
+  level: apply
+  classification: grab
+- type: single-choice
+  stem: Which retracement depth adds confluence to a reaction point?
+  options:
+    - [a, 62 to 79 percent of the leg]
+    - [b, 10 to 20 percent, 'Too shallow for a defended array.']
+    - [c, Beyond 100 percent, 'That breaks the leg.']
+    - [d, Exactly 50 percent always, 'Equilibrium is a filter, not the OTE.']
+  answer: a
+  explanation: The optimal trade entry zone in the house rules.
+  level: apply

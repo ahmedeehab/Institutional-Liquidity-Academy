@@ -1,0 +1,4 @@
+- ['Discount is...', 'The lower half of the dealing range, below equilibrium.']
+- ['Discount liquidity is...', 'Sell-side pools resting below equilibrium.']
+- ['First target after a discount sweep buy?', 'Equilibrium, then the buy-side pools in premium.']
+- ['What cancels the discount read?', 'A close below the dealing range low, which redraws the range.']

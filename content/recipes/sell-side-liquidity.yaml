@@ -1,0 +1,27 @@
+title: The external low run at the London open, then bought
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-low,
+        side: sell-side,
+        tier: external,
+        zone: discount,
+        touches: 1,
+        bars: 40,
+        label: the sell-side pool,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        session: london+25,
+        penetration: [0.2, 0.7],
+        label: the sell-side run,
+      }
+  - displace: { id: shift, direction: up, strength: 2.5 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

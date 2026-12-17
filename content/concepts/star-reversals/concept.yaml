@@ -1,0 +1,43 @@
+title: Morning and Evening Stars
+noun: star
+aliases: [morning star, evening star, three-candle reversal, abandoned baby]
+domains: [pattern-recognition, market-manipulation, smart-money-concepts]
+summary: >-
+  Three candles: a full candle into the level, a small candle that runs it, and a full candle back that closes beyond
+  the first one's midpoint. The small middle candle is the sweep. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    The first candle carries the last of the move into the pool. The small middle candle is where the stops beyond the
+    pool are filled while price goes nowhere. The third candle shows the participant who absorbed them driving price
+    back.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [2, 3], expansion: [1.2, 3] }
+  failures:
+    - [
+        Third candle too weak,
+        "A third candle that closes short of the first candle's midpoint has not reversed anything.",
+      ]
+    - [
+        Middle candle closes beyond the level,
+        'If the small candle closes beyond the pool, the take was acceptance and the star is a pause.',
+      ]
+    - [No pool under the star, 'Stars printed away from liquidity are just three candles.']
+candle: >-
+  Candle one, a full body into the level; candle two, a small body that runs the level with a wick and closes back;
+  candle three, a full body the other way, closing beyond the middle of candle one.
+structure: >-
+  The middle candle prints the swing at the pool, and the third candle often breaks the last minor swing of the move
+  into it.
+mtf:
+  band: intraday
+  notes:
+    H1: An H1 star at an H4 pool is a strong reversal; its middle candle is the sweep.
+    M15: On M15 the three H1 candles are a drive into the level, a sweep and a shift.
+prerequisites: [candle-anatomy, rejection-wicks]
+related: [engulfing-candles, rejection-wicks, doji-indecision, liquidity-sweeps]
+difficulty: 2
+minutes: 10

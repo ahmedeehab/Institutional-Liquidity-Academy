@@ -1,0 +1,42 @@
+title: Wedges
+noun: wedge
+aliases: [rising wedge, falling wedge, ending diagonal, throw-over]
+domains: [pattern-recognition, liquidity-engineering, market-manipulation]
+summary: >-
+  Two lines sloping the same way and closing in. A rising wedge builds buy stops above its upper line; the throw-over
+  runs them and falls back inside. Classified as the sweep of the line.
+rulebookRefs: [detection.trendline, classification.sweep]
+classification:
+  primary: sweep
+  intent: distribute
+  intentNote: >-
+    Each push up in a rising wedge travels less far, and traders buying each new high leave stops above the upper line.
+    The throw-over runs them and fills the participant's selling, and the fall back inside starts the reversal.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Throw-over that holds,
+        'If the throw-over closes above the upper line and the retest holds, the wedge broke out.',
+      ]
+    - [Lines not converging, 'Parallel lines make a channel, not a wedge.']
+    - [
+        No throw-over,
+        'A wedge that breaks its lower line without a throw-over is a plain breakdown; the sweep is missing.',
+      ]
+candle: >-
+  The throw-over candle wicks above the upper line and closes back inside; the next candles displace through the lower
+  line.
+structure: >-
+  Higher highs and higher lows that travel less far each time; the break of the last higher low after the throw-over is
+  the shift.
+mtf:
+  band: intraday
+  notes:
+    H1: Draw both lines on H1.
+    M15: Watch the M15 throw-over and the shift back inside.
+prerequisites: [engineered-trendline-liquidity, liquidity-sweeps]
+related: [triangles, three-drives, engineered-channel-liquidity, engineered-trendline-liquidity]
+difficulty: 3
+minutes: 11

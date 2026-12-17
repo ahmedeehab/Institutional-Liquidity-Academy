@@ -1,0 +1,4 @@
+- ['Buy-side liquidity?', "Resting buy orders above a high: short sellers' stops and breakout buy stops."]
+- ['Who uses buy-side liquidity?', 'A participant who wants to sell size: the triggered stops are his buyers.']
+- ['Signal after a buy-side run?', 'The close back below the high and a shift lower, not the run itself.']
+- ['When is a BSL run not a top?', 'When the higher-timeframe draw is above: the pool is a stepping stone.']

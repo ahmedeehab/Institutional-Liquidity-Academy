@@ -1,0 +1,28 @@
+# Every example cell of every concept (172 × 9 archetypes × 14 conditions = 21,672 cells), generated and checked
+# against its own ground truth. Slow (about 7 minutes), so it runs when content, the engines or the compiler change.
+name: Scenario QA
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'src/engines/**', 'scripts/content/**']
+  pull_request:
+    paths: ['content/**', 'src/engines/**', 'scripts/content/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qa-matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run content -- --force
+      - run: npm run content:qa -- --min 1

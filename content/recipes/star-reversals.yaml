@@ -1,0 +1,9 @@
+title: A morning star sweeps the low
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: external, label: the swing low }
+  - take: { id: take, target: low, resolution: sweep, candle: star, label: the star }
+  - displace: { id: shift, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

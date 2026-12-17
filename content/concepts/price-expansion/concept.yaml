@@ -1,0 +1,32 @@
+title: Expansion
+noun: expansion
+aliases: [price expansion, expansion phase, distribution leg]
+domains: [institutional-order-flow, ict-concepts, institutional-delivery-models]
+summary: The phase where price leaves a consolidation with displacement and travels far in one direction. It follows the run of one side of the range and is the leg that pays; its gaps are the entries for those who missed the start. Classified as a sweep.
+rulebookRefs: [detection.displacement, detection.range, classification.sweep]
+classification:
+  primary: sweep
+  intent: expand
+  intentNote: 'Accumulation is done and the opposite pool has been run: the position is complete. The algorithm now delivers price away from the range as efficiently as it can, leaving gaps behind it.'
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [2.5, 4]
+  failures:
+    - [No displacement, A slow drift out of the range is not expansion.]
+    - [Back into the range, A close back inside the consolidation ends the expansion read.]
+    - [Expansion into an array, Expansion straight into a higher-timeframe array can reverse quickly.]
+candle: Several large bodies in a row, small wicks, gaps between candles.
+structure: Breaks the consolidation and the nearest external swing; pullbacks are shallow.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the consolidation and the direction of the run that preceded the expansion.
+    M15: Join in the first gap of the expansion leg.
+prerequisites: [displacement, power-of-three-daily]
+related: [price-compression, repricing, liquidity-delivery, accumulation-campaigns]
+difficulty: 2
+minutes: 10

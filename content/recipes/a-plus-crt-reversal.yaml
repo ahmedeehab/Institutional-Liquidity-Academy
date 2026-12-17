@@ -1,0 +1,10 @@
+title: The H1 range candle's low is run in the New York AM killzone with the daily trend, and the entry is deep in the first M15 gap
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build: { id: crt, pattern: candle-range, side: sell-side, tf: H1, label: the H1 range candle }
+  - take: { id: take, target: crt.low, resolution: sweep, tf: M15, session: ny-am+15, label: the run below the range }
+  - displace: { id: expansion, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

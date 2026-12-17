@@ -1,0 +1,62 @@
+# Starter template (Blueprint §18.5): the breaker left by a sweep, retested in the trend's direction.
+id: breaker-retest-continuation
+title: Breaker retest continuation
+summary: >-
+  With the daily bias behind it, a sweep of external liquidity turns the last swing into a breaker; the retest of
+  the breaker's near edge is the entry, half off at 2 R and the rest at the opposing pool.
+description: >-
+  A breaker forms when price takes the liquidity beyond a swing and then breaks the structure the other way: the
+  failed swing's candle becomes the support (or resistance) the trend comes back to. The template wants external
+  liquidity taken first, a break with displacement, and the entry on the breaker itself. The stop sits beyond the
+  breaker's far edge, so the risk is the breaker's height.
+conceptIds: [breaker-entry]
+status: published
+definition:
+  meta:
+    name: Breaker retest continuation
+    description: >-
+      External liquidity taken, structure broken, and the breaker retested with the daily bias.
+    instruments: [EURUSD, GBPUSD, NAS100, SPX500, XAUUSD]
+    timeframes: [H1, M15, M5]
+    conceptIds: [breaker-entry]
+    tags: [continuation, breaker]
+  context:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: htf.withBias, operator: is, value: true } }
+  time:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.windows, operator: in, value: [london, ny-am, london-close] } }
+  liquidity:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: take.tier, operator: in, value: [external] } }
+      - { op: leaf, leaf: { feature: take.class, operator: in, value: [sweep, grab] } }
+  trigger:
+    op: all
+    children:
+      - { op: leaf, leaf: { feature: shift.confirmed, operator: is, value: true } }
+  entry:
+    model: breaker-retest
+    orderType: limit
+    rule:
+      op: all
+      children:
+        - { op: leaf, leaf: { feature: entry.pdArrays, operator: in, value: [breaker] } }
+  risk:
+    stop: { anchor: pd-array-edge, bufferTicks: 2, bufferAtr: null }
+    riskPercent: 1
+    maxTradesPerSession: 2
+    minPlannedR: 2
+  targets:
+    - { kind: fixed-r, r: 2, fraction: 0.5 }
+    - { kind: opposing-pool, fraction: 0.5 }
+  management:
+    - { kind: break-even, atR: 1 }
+  invalidation:
+    op: any
+    children:
+      - { op: leaf, leaf: { feature: take.extremeHeld, operator: is, value: false } }
+  checklist: []
+  examples: []

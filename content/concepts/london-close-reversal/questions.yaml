@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: When is the London close window?
+  options:
+    - [a, '10:00 to 12:00 New York time']
+    - [b, '02:00 to 05:00 New York time', 'That is the London open.']
+    - [c, '13:30 to 16:00 New York time', 'That is the PM session.']
+    - [d, '07:00 to 10:00 New York time', 'That is New York AM.']
+  answer: a
+  explanation: London closes between 10:00 and 12:00 New York time.
+  level: remember
+- type: single-choice
+  stem: At 10:40 the morning high is wicked and the candle closes back below it. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above.']
+    - [c, A reclaim, 'Nothing closed above first.']
+    - [d, A grab, 'The morning high is the main pool.']
+  answer: a
+  explanation: Through the high and closed back below is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: The London close reversal targets a new low of the week.
+  answer: false
+  explanation: It is a retracement toward the day's open or an internal low.
+  level: understand
+- type: single-choice
+  stem: When should you skip the model?
+  options:
+    - [a, On a strong trend day]
+    - [b, When the morning made a clear high, 'That is the setup.']
+    - [c, In the 10:00 to 12:00 window, 'That is the window.']
+    - [d, When the run closes back under the high, 'That is the confirmation.']
+  answer: a
+  explanation: Trend days pause at the London close instead of retracing.
+  level: evaluate

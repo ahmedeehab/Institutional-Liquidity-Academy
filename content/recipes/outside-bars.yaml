@@ -1,0 +1,9 @@
+title: One candle takes the previous low and closes above its high
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: prior, pattern: candle-range, side: sell-side, label: the previous candle }
+  - take: { id: outside, target: prior.low, hybrid: [sweep, breakout], candle: outside-bar, label: the outside bar }
+  - displace: { id: expansion, direction: up, strength: 1.8, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

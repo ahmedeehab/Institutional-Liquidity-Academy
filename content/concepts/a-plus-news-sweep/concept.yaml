@@ -1,0 +1,53 @@
+title: A+ News Sweep
+noun: A+ news sweep
+aliases: [CPI sweep reversal, release spike fade with daily bias, A+ news model]
+domains: [market-manipulation, ict-concepts, trade-execution]
+summary: >-
+  A release-driven 2022 model with every A+ gate: in a falling daily market equal highs are built into premium before
+  CPI, the release spike sweeps them, and the first gap is sold deep once the candle closes. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.displacement, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    The drift into the release builds buy-side liquidity in premium. The spike fills the participant's selling against
+    it in seconds, and the daily trend carries the move once the release candle has closed.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.3, 0.8], resolution: [1, 2], expansion: [2, 4] }
+  failures:
+    - [Acceptance above the highs, 'A release candle that closes above the equal highs is a breakout.']
+    - [Entry before the close, 'Grading needs the release candle closed; before it the shift is not known.']
+    - [Second release in the trade, 'A high-impact release while the trade is open costs the calendar point.']
+candle: >-
+  The 08:30 candle spikes through the equal highs and closes back below them; displacement candles follow.
+structure: >-
+  A rally into premium, equal highs, a release sweep, a market structure shift down.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be falling.
+    M15: Mark the equal highs built before the release.
+    M5: After the release candle closes, sell deep in the first gap.
+model:
+  window: The New York AM killzone; the release at 08:30.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: confirmation
+  checklist:
+    - Daily closes have fallen over the last ten days.
+    - Price rallies into premium and builds equal highs before the release.
+    - The release spike sweeps them and the candle closes back below.
+    - A shift leaves a gap; rest the limit deep in the first gap.
+    - The target is the external low, at least 2 R away.
+  stop: Above the spike's high.
+  target: The external low.
+  rr: [2, 4]
+grading:
+  upgrades: ict-2022-model
+  requires: []
+  windows: [ny-am]
+prerequisites: [ict-2022-model, news-inducement]
+related: [ict-2022-model, news-inducement, a-plus-ny-open-reversal, a-plus-ifvg-reversal]
+difficulty: 4
+minutes: 12

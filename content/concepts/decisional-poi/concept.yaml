@@ -1,0 +1,38 @@
+title: Decisional POI
+noun: decisional POI
+aliases: [decisional point of interest, decisional order block, first POI]
+domains: [smart-money-concepts, institutional-order-flow, market-structure]
+summary: >-
+  The first zone a leg leaves above its origin, between the inducement and the extreme zone. When the IDM is swept into
+  it and it reacts with displacement, it is the trade. When it fails, it becomes the decoy for the extreme zone below.
+  Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: defend
+  intentNote: >-
+    A participant adding to a position mid-leg defends the zone where it added last. If the inducement in front of that
+    zone supplies enough liquidity, the zone holds and the leg continues without revisiting its origin.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 1.2], resolution: [1, 3], expansion: [1.6, 3] }
+  failures:
+    - [No displacement from the zone, 'A weak, overlapping reaction is a pause before the extreme zone.']
+    - [Close through the zone, 'A close below the decisional zone makes it a decoy; look to the extreme zone.']
+    - [IDM not swept, 'A reaction before the IDM is taken leaves liquidity in front of the zone; it rarely holds.']
+candle: >-
+  The IDM sweep candle wicks into the decisional block and closes back above the IDM; a displacement candle follows
+  within a few bars.
+structure: >-
+  A leg in two pushes: the extreme zone at its origin, the decisional zone at the second push. The IDM forms above the
+  decisional zone; its sweep into the zone is the pullback's low when the zone holds.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark both zones of the H1 leg, the decisional and the extreme, and the IDM above them.
+    M15: Watch the M15 reaction in the decisional zone; displacement means it is the trade.
+prerequisites: [inducement-idm, engineered-order-blocks]
+related: [extreme-poi, inducement-idm, order-block-inducement, engineered-order-blocks]
+difficulty: 4
+minutes: 14

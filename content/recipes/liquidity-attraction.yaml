@@ -1,0 +1,19 @@
+title: Internal low grabbed on the way to the draw
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: draw, pattern: equal-highs, side: buy-side, tier: external, touches: 3, bars: 40, tf: H1, label: the draw }
+  - build:
+      {
+        id: pool,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        tf: H1,
+        label: the internal low,
+      }
+  - take: { id: take, target: pool, resolution: grab, tf: H1, penetration: [0.05, 0.25], within: 2, label: the grab }
+  - deliver: { id: target, target: draw, tf: H1, bars: 30, efficiency: 0.65 }

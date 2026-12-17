@@ -1,0 +1,9 @@
+title: Sweep, shift and the return to the gap
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: pool, pattern: equal-highs, side: buy-side, touches: 2, bars: 36, label: the highs }
+  - take: { id: take, target: pool, resolution: sweep, session: ny-am+25, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: down, strength: 2.6, label: the displacement }
+  - retrace: { id: entry, into: fvg, depth: 0.5, label: the fair value gap }
+  - deliver: { id: target, target: swing-low }

@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is the spring in an accumulation campaign?
+  options:
+    - [a, The sweep of the range low that fills the last of the buying]
+    - [b, The break of the range high, "That is the markup's start."]
+    - [c, The first touch of the range low, 'The spring comes late in the range.']
+    - [d, A gap at the open, 'Unrelated.']
+  answer: a
+  explanation: The spring takes the sell stops below the range so the buyer can complete the position.
+  level: remember
+- type: true-false
+  stem: An accumulation campaign is confirmed as soon as price enters a range near the lows.
+  answer: false
+  explanation: Before the spring and the break of the high it is only a range.
+  level: understand
+- type: single-choice
+  stem: Where is the stop for an entry on the retest of the broken range high?
+  options:
+    - [a, Below the retest swing]
+    - [b, Below the spring low, 'That is the early-entry stop; the confirmed entry uses the retest swing.']
+    - [c, Above the range high, 'That is the wrong side for a long.']
+    - [d, At equilibrium of the range, 'Not a structural invalidation.']
+  answer: a
+  explanation: If price falls back inside past the retest swing, the breakout leg has failed.
+  level: apply
+- type: single-choice
+  stem: In which market condition is an accumulation read least reliable?
+  options:
+    - [a, A bear market]
+    - [b, A bull market pullback, 'That is the best case.']
+    - [c, Low volatility at the lows, 'Classic accumulation.']
+    - [d, Compression at the lows, 'Late-stage accumulation.']
+  answer: a
+  explanation: Ranges in bear markets are more often re-distribution.
+  level: evaluate

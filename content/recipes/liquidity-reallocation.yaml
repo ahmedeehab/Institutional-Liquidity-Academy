@@ -1,0 +1,29 @@
+title: A breakdown below the lows fails, and the delivery is reallocated to the highs
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: above,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: external,
+        touches: 2,
+        bars: 40,
+        label: the opposite pool,
+      }
+  - build:
+      { id: below, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 28, label: the first draw }
+  - take:
+      {
+        id: take,
+        target: below,
+        resolution: reclaim,
+        penetration: [0.3, 0.7],
+        closes: [1, 3],
+        within: 6,
+        label: the failed breakdown,
+      }
+  - displace: { id: shift, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: order-block, depth: 0.6 }
+  - deliver: { id: target, target: above, bars: 30, label: the reallocated draw }

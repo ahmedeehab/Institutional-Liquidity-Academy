@@ -1,0 +1,4 @@
+- ['Breaker?', 'An order block that failed after a liquidity sweep; defended from the other side.']
+- ['Breaker vs mitigation block?', 'Breaker has a sweep before the break; mitigation block does not.']
+- ['Breaker invalidation?', 'A body closing back through it.']
+- ['Best breaker entry?', "Overlap with the displacement's fair value gap."]

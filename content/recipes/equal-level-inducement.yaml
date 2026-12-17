@@ -1,0 +1,22 @@
+title: Equal lows in front of the order block are the inducement swept into it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the break that leaves the order block }
+  - build:
+      {
+        id: eql,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 24,
+        front: order-block,
+        idm: true,
+        label: the equal lows in front of it,
+      }
+  - take:
+      { id: take, target: eql, resolution: sweep, poi: order-block, label: the equal lows swept into the order block }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

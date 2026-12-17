@@ -1,0 +1,18 @@
+title: A sweep inside the 10:00 to 11:00 window and the first gap that follows it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 30, label: the morning low }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        session: silver-bullet-am+5,
+        penetration: [0.15, 0.5],
+        label: the sweep inside the window,
+      }
+  - displace: { id: shift, direction: up, strength: 2.2, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.4, entry: edge, label: the silver bullet gap }
+  - deliver: { id: target, target: swing-high }

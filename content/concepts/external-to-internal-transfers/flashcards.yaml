@@ -1,0 +1,4 @@
+- ['External-to-internal transfer?', 'The return inside after an external sweep, to rebalance gaps and minor swings.']
+- ['Trigger and target?', 'Trigger: external sweep. Target: internal gap or swing.']
+- ['Where do the targets come from?', 'The imbalances the leg out left behind.']
+- ['Typical target size?', 'Modest: the first internal gap, then equilibrium.']

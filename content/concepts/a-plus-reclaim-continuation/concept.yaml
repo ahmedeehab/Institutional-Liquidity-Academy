@@ -1,0 +1,54 @@
+title: A+ Reclaim Continuation
+noun: A+ reclaim continuation
+aliases: [A+ BPR entry, reclaim with daily bias, balanced range continuation]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  A reclaim with every A+ gate: in a rising daily market equal lows are broken and reclaimed in the New York AM
+  killzone, both legs leave gaps, and the balanced price range they overlap in is bought deep. Classified as a reclaim.
+rulebookRefs: [classification.reclaim, detection.fvg]
+classification:
+  primary: reclaim
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The breakdown fills breakdown sellers and stops at the equal lows; the reclaim shows the participant took the other
+    side. The overlap of the two gaps is the one area offered both ways, and the daily trend says buy it.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.3, 0.8], resolution: [1, 4], expansion: [1.8, 3.2] }
+  failures:
+    - [No overlap, 'Without overlapping gaps there is no balanced range and no confluence gate.']
+    - [Body below the range, 'A close below the overlap means the reclaim failed.']
+    - [Second breakdown, 'A new close below the lows ends the reclaim.']
+candle: >-
+  A displacement candle down through the equal lows, a displacement candle back up; their gaps overlap. The retest
+  wicks deep into the overlap.
+structure: >-
+  A close below the equal lows, a close back above them: the lows are reclaimed, with the overlap around them.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    H1: Mark the equal lows in the pullback.
+    M15: Draw both gaps and their overlap; rest the limit deep in it.
+model:
+  window: The New York AM killzone, 07:00 to 10:00 New York time.
+  timeframes: { bias: D1, setup: H1, entry: M15 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - Equal lows form in a pullback.
+    - They are broken and reclaimed in the New York AM killzone, both legs leaving gaps.
+    - Rest the limit deep in the overlap of the two gaps.
+    - The target is the external high, at least 2 R away.
+  stop: Below the low of the breakdown.
+  target: The external high.
+  rr: [2, 5]
+grading:
+  upgrades: bpr-entry
+  requires: [confluence]
+  windows: []
+prerequisites: [bpr-entry, liquidity-reclaims]
+related: [bpr-entry, liquidity-reclaims, balanced-price-range, a-plus-breakout-retest]
+difficulty: 4
+minutes: 13

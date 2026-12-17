@@ -1,0 +1,25 @@
+title: Range in discount swept below and broken above
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: range,
+        pattern: range,
+        side: sell-side,
+        zone: discount,
+        touches: 3,
+        bars: 56,
+        label: the accumulation range,
+      }
+  - take:
+      {
+        id: take,
+        target: range.low,
+        resolution: hybrid,
+        hybrid: [sweep, breakout],
+        session: ny-am+20,
+        penetration: [0.2, 0.6],
+        label: the spring and markup,
+      }
+  - deliver: { id: target, target: swing-high, bars: 24, efficiency: 0.75 }

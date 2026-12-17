@@ -1,0 +1,4 @@
+- ['Liquidity transfer?', "Sweep one side's pool to enter, exit at the opposite pool."]
+- ['Source vs destination?', 'Source: swept for entry. Destination: exit liquidity.']
+- ['Minimum distance between the pools?', 'About 2 ATR, so the trip pays for the risk.']
+- ['Where do you exit?', "Into the destination pool's orders."]

@@ -1,0 +1,18 @@
+title: Breakout that delivers pool to pool
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: pool, pattern: equal-highs, side: buy-side, touches: 2, bars: 32, label: the starting level }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: breakout,
+        session: ny-am+15,
+        penetration: [0.6, 1.2],
+        closes: [1, 3],
+        within: 12,
+        label: the breakout,
+      }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high, bars: 30, efficiency: 0.8, label: the delivery }

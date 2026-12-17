@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What comes before a flag?
+  options:
+    - [a, A displacement pole]
+    - [b, A range, 'A flag needs a pole.']
+    - [c, A doji, 'Candles alone do not make a pole.']
+    - [d, A gap, 'A pole is displacement.']
+  answer: a
+  explanation: The pole is the urgency the flag pauses.
+  level: remember
+- type: single-choice
+  stem: How deep can a flag retrace under the house rule?
+  options:
+    - [a, No more than about 60% of the pole]
+    - [b, The whole pole, 'Then it is not a pause.']
+    - [c, Exactly 50%, 'The rule is a maximum.']
+    - [d, Any depth, 'Deep drifts are not flags.']
+  answer: a
+  explanation: Beyond about 60%, the drift has stopped being a pause.
+  level: remember
+- type: true-false
+  stem: A small channel with no pole before it is a flag.
+  answer: false
+  explanation: Without displacement before it, it is just a channel.
+  level: understand
+- type: single-choice
+  stem: A candle closes 0.5 ATR above the flag's upper line and the retest holds. How is it classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It stayed beyond.']
+  answer: a
+  explanation: A close beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

@@ -1,0 +1,89 @@
+# The Interactive Learning Lab: five hands-on exercises played on generated markets and scored against each market's
+# own ground truth. Ids match LAB_IDS in src/engines/lab/types.ts; the compiler checks that each lab appears once.
+# Text is Markdown. Scores are explained in the engine (src/engines/lab/score.ts); keep `scoring` in step with it.
+version: 1.0.0
+labs:
+  - id: map
+    title: Map the liquidity
+    verb: Map
+    summary: Mark where the stops rest before price runs them.
+    instructions: >-
+      The chart stops one bar before the take and opens on the window the map covers. Tap the chart at every level
+      where you expect resting orders: above price for buy-side liquidity, below it for sell-side. Swing highs and lows,
+      equal highs and lows, range edges, round numbers and session extremes all count. You can also type a price.
+      Submit when your map is done.
+    scoring: >-
+      Each resting pool you mark earns its share of 100 points; a mark counts within about **0.4 ATR** of the pool. The
+      pool the take is about to run and the pool price then delivers to are the **key pools** and count double. Two marks
+      that match no pool are free; each one after costs 8 points.
+    tip: >-
+      Look left before you look down: the pools that matter most are often the oldest highs and lows in view, the ones
+      everybody can see.
+  - id: classify
+    title: Read the take
+    verb: Classify
+    summary: Replay the run through a pool and classify it as it happens.
+    instructions: >-
+      The replay starts eight bars before price reaches a pool. Step through it bar by bar, or play it, until the take
+      is complete. Then say what it was: a **sweep**, a **grab**, a **reclaim**, a **breakout** or a **hybrid**, and
+      which pool it ran.
+    scoring: >-
+      The classification is worth **70** points and the pool **30**. When the take was a hybrid and you named one of its
+      steps, the classification earns half. When the pool taken is not a horizontal level, the classification is worth
+      all 100.
+    tip: >-
+      Count closes, not wicks: a sweep closes back inside within a bar or two, a reclaim closes beyond first, and a
+      breakout keeps closing beyond.
+  - id: draw
+    title: Call the draw
+    verb: Call
+    summary: After the shift, pick the pool price is drawn to next.
+    instructions: >-
+      The chart stops just after the shift that followed the take. Choose the pool you expect price to deliver to; the
+      pool the take just ran is in the list too, for the reading that price carries on through it. The pool you choose
+      is highlighted on the chart, and the replay then shows what price did.
+    scoring: >-
+      The right direction (a pool above price or below it) earns **50** points, and the right pool another **50**.
+      Failed setups, where the delivery never comes, are left out of this lab.
+    tip: >-
+      The draw is usually the liquidity on the far side of the dealing range: external before internal, and the
+      oldest, most obvious level before the nearest one.
+  - id: plan
+    title: Plan the trade
+    verb: Plan
+    summary: Place the entry, stop and target before price comes back.
+    instructions: >-
+      The chart stops after the shift has left its array, before price returns to the entry. Place three levels: the
+      **entry**, the **stop** and the **target**. Tap the chart with a level selected, or type the prices. The replay
+      then shows how your plan would have played out.
+    scoring: >-
+      The **entry** (35 points) belongs in the array the model enters, or at least in discount for a long and premium for
+      a short. The **stop** (30) belongs where the model protects the setup: not tighter, within an ATR beyond, and
+      never on the profit side of the entry. The **target** (20) belongs at liquidity ahead. The **reward** (15) should reach 2 R, or the most the liquidity ahead
+      pays when it pays less. The outcome is shown but not scored.
+    tip: >-
+      Build the plan backwards: where the idea is wrong (the stop), where the liquidity is (the target), then the entry
+      that makes the trip worth at least 2 R.
+  - id: grade
+    title: Grade the setup
+    verb: Grade
+    summary: At the entry, tick the A+ rubric factors the setup meets.
+    instructions: >-
+      The chart stops at the entry, with everything knowable then drawn. Facts the chart cannot show, the daily bias,
+      the calendar and SMT, are stated beside it. Tick each factor of the house rubric the setup meets; your ticks give a
+      grade, and the rubric gives its own.
+    scoring: >-
+      Each of the twelve factors you read the same way as the rubric earns its weight; the score is the share of the
+      **13** points you matched. The grades are compared, but the score is the factor-by-factor match.
+    tip: >-
+      Check the gates first: a single missed gate caps the grade at B, however many extras the setup has.
+levels:
+  - id: foundation
+    title: Foundation
+    summary: Clean, complex and multi-timeframe markets.
+  - id: standard
+    title: Standard
+    summary: Adds messy markets, extra pools and inducement, and advanced variants.
+  - id: institutional
+    title: Institutional
+    summary: Every archetype, traps and failed setups included.

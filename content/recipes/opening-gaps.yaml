@@ -1,0 +1,8 @@
+title: A new day opening gap, its midpoint retested and held
+orientation: follow-condition
+instrument: index-future
+events:
+  - gap: { id: gap, direction: up, size: 0.7, label: the new day opening gap }
+  - retrace: { id: ce, into: ndog, depth: 0.5, label: the return to the gap's midpoint }
+  - take: { id: grab, target: fresh-low, resolution: grab, label: the grab inside the gap }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,21 @@
+title: The inducement is swept into the optimal trade entry of the leg
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: leg, direction: up, strength: 3.0, candles: 4, break: external, label: the impulse leg }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: ote,
+        bars: 14,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take: { id: take, target: idm, resolution: sweep, poi: ote, label: the IDM sweep into the OTE }
+  - displace: { id: shift, direction: up, strength: 2.2, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,4 @@
+- ['Order block?', 'The last opposite candle before a structure-breaking displacement; the body is the zone.']
+- ['Engineered order block?', 'One whose displacement follows a liquidity sweep.']
+- ['Order block invalidation?', 'A body close through its far edge.']
+- ['Strongest return?', 'The first.']

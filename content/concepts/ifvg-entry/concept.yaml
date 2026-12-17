@@ -1,0 +1,49 @@
+title: Inverse FVG Entry
+noun: inverse gap entry
+aliases: [IFVG entry, inversion entry, flipped gap entry]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  A bullish gap is closed through after a sweep of the high, so it now works the other way. The retest of the
+  inverted gap from below is sold at its near edge, with the stop above the sweep. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    Buyers who trusted the bullish gap are trapped once a body closes through it. On the retest they exit at break even
+    inside the gap, and the participant sells into that supply after the sweep of the high.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.6] }
+  failures:
+    - [No body through the gap, 'A wick through the gap does not invert it.']
+    - [Body back above the gap, 'A close back above the inverted gap restores it as support.']
+    - [No sweep before the inversion, 'Inversions after a sweep of the high are the reliable ones.']
+candle: >-
+  A displacement candle closes through the bullish gap; the retest from below wicks into the gap and closes under it.
+structure: >-
+  Higher high that sweeps, then a break down through the gap that powered the last leg up: the gap flips from support
+  to resistance.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the gap of the last H1 leg up and the high above it.
+    M15: After the body closes through the gap, sell the retest at its lower edge.
+model:
+  window: The New York AM killzone.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - A bullish gap powered the last leg up.
+    - The high above it is swept.
+    - A body closes through the gap with displacement.
+    - A limit at the inverted gap's near edge, the stop above the sweep.
+    - The target is the low the gap's leg started from.
+  stop: Above the sweep's high.
+  target: The low the inverted gap's leg started from.
+  rr: [2, 5]
+prerequisites: [engineered-inverse-fair-value-gaps, liquidity-sweeps]
+related: [engineered-inverse-fair-value-gaps, breaker-entry, fvg-ce-entry, unicorn-model]
+difficulty: 3
+minutes: 12

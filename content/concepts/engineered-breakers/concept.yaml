@@ -1,0 +1,38 @@
+title: Engineered Breakers
+noun: breaker
+aliases: [breaker block, failed order block]
+domains: [smart-money-concepts, ict-concepts, market-structure]
+summary: >-
+  After a sweep, displacement breaks the swing that launched the sweep. The last opposite candle of that swing is a
+  failed order block, the breaker, and price defends it from the other side on the retest.
+rulebookRefs: [detection.orderBlock, classification.sweep]
+classification:
+  primary: sweep
+  intent: defend
+  intentNote: >-
+    The order block that pushed price into the sweep has failed: its buyers are trapped once structure breaks. On the
+    return, their exits and the participant who swept the high defend the breaker from below.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        No sweep before the break,
+        'Without a liquidity take first, the failed block is a mitigation block, a weaker version.',
+      ]
+    - [Close back through the breaker, 'A body closing back through it means the defence failed.']
+    - [Break without displacement, 'A slow break of the swing does not trap enough traders.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the swing that launched the sweep and its last opposite candle: the future breaker.
+    M15: >-
+      Read the displacement through the swing and the retest of the breaker from the other side.
+relationships:
+  confluence: >-
+    A breaker that overlaps a fair value gap from the same displacement is the strongest entry zone.
+prerequisites: [engineered-order-blocks, liquidity-sweeps]
+related: [engineered-order-blocks, engineered-mitigation-blocks, engineered-inverse-fair-value-gaps, false-breakouts]
+difficulty: 4
+minutes: 14

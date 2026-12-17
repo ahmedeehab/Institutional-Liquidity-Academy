@@ -1,0 +1,42 @@
+title: Accumulation Campaigns
+noun: accumulation range
+aliases: [accumulation schematic, power of three accumulation]
+domains: [market-manipulation, institutional-delivery-models, institutional-order-flow]
+summary: >-
+  A participant buys over time inside a range near the lows, sweeps the range low to fill the last of the size, then
+  breaks the range high and expands up. Classified as the hybrid sweep then breakout.
+rulebookRefs: [classification.hybrid, classification.sweep, classification.breakout]
+classification:
+  primary: hybrid
+  hybridSequence: [sweep, breakout]
+  intent: accumulate
+  intentNote: >-
+    Buying a large position without lifting price takes time and sellers. The range supplies both; the sweep of its low
+    supplies the last sellers at the best price; the break of its high starts the markup once the buying is done.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.2, 0.8], resolution: [3, 24], expansion: [2.5, 5] }
+  failures:
+    - [
+        The high holds,
+        'If the range high is swept rather than broken, the range continues and the campaign is not finished.',
+      ]
+    - [Acceptance below the low, 'Closes below the range low with displacement turn the range into re-distribution.']
+    - [
+        Campaign against the higher-timeframe trend,
+        'An accumulation range in a strong weekly downtrend is often a pause.',
+      ]
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Locate the range in the daily discount; accumulation happens low in the higher-timeframe range.
+    H1: >-
+      Map the range, the sweep of its low (the spring) and the break of its high with displacement.
+relationships:
+  chaining: >-
+    The H1 spring is often an M15 false breakdown; the M15 shift higher is the earliest entry for the H1 campaign.
+prerequisites: [liquidity-accumulation, liquidity-sweeps, liquidity-breakouts]
+related: [distribution-campaigns, liquidity-accumulation, engineered-discount-liquidity, liquidity-cycling]
+difficulty: 4
+minutes: 18

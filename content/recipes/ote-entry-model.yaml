@@ -1,0 +1,17 @@
+title: The leg after a sweep is entered at the optimal trade entry
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 30, label: the low }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: london+20,
+        penetration: [0.2, 0.5],
+        label: the sweep that starts the leg,
+      }
+  - displace: { id: leg, direction: up, strength: 3.0, candles: 4, break: internal, label: the impulse leg }
+  - retrace: { id: entry, into: ote, depth: 0.6, label: the optimal trade entry }
+  - deliver: { id: target, target: swing-high }

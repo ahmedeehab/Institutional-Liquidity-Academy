@@ -1,0 +1,27 @@
+title: Swing high run at the London open
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-high,
+        side: buy-side,
+        tier: external,
+        zone: premium,
+        touches: 1,
+        bars: 40,
+        label: the swing high,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        session: london+25,
+        penetration: [0.2, 0.7],
+        label: the buy-side run,
+      }
+  - displace: { id: shift, direction: down, strength: 2.5 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

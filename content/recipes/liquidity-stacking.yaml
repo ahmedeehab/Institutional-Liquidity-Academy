@@ -1,0 +1,18 @@
+title: Equal highs on M15 sit at the H1 swing high, and the stacked pool is run
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: stack, pattern: equal-highs, side: buy-side, tier: external, touches: 3, bars: 44, label: the stacked pool }
+  - take:
+      {
+        id: take,
+        target: stack,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.7],
+        label: the run of the stack,
+      }
+  - displace: { id: shift, direction: down, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

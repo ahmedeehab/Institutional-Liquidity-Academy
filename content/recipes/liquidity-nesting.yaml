@@ -1,0 +1,29 @@
+title: An M15 low nested inside the H1 discount array is run into it
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      {
+        id: nested,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        zone: discount,
+        touches: 1,
+        bars: 24,
+        label: the nested low,
+      }
+  - take:
+      {
+        id: take,
+        target: nested,
+        resolution: sweep,
+        session: london+30,
+        penetration: [0.2, 0.6],
+        poi: any,
+        label: the run into the higher-timeframe array,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

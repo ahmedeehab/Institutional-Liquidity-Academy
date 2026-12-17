@@ -1,0 +1,4 @@
+- ['Mitigation block?', 'The last up-candle of a failure swing that broke the low without taking liquidity first.']
+- ['Mitigation block vs breaker?', 'No sweep before the break, so it is weaker.']
+- ['Why price reacts there?', 'Trapped buyers exit at break-even.']
+- ['Mitigation block invalidation?', 'A body close back through it.']

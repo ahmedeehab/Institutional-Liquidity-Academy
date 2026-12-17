@@ -1,0 +1,20 @@
+title: Breakout buyers are trapped above the range before its low is swept
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: range, pattern: range, side: sell-side, touches: 3, tolerance: 0.12, bars: 48, label: the range }
+  - take:
+      {
+        id: bait,
+        target: range.high,
+        resolution: hybrid,
+        hybrid: [breakout, reclaim],
+        penetration: [0.3, 0.7],
+        closes: [1, 2],
+        within: 6,
+        label: the breakout that baits buyers,
+      }
+  - take: { id: take, target: range.low, resolution: sweep, penetration: [0.2, 0.6], label: the sweep of the range low }
+  - displace: { id: shift, direction: up, strength: 2.4 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: range.high }

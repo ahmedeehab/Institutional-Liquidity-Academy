@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Where does SMT continuation form?
+  options:
+    - [a, At a pullback inside a trend]
+    - [b, At the end of a trend, That is reversal SMT.]
+    - [c, In the middle of a range, SMT needs an extreme.]
+    - [d, At the daily open, Time is not the condition.]
+  answer: a
+  explanation: Pullbacks in a trend.
+  level: remember
+- type: single-choice
+  stem: 'Uptrend: NQ takes the pullback low, ES holds a higher low, both shift up. Which do you buy?'
+  options:
+    - [a, 'ES, the market that held']
+    - [b, NQ, It showed weakness.]
+    - [c, Neither, This is the setup.]
+    - [d, Sell NQ, The trend is up.]
+  answer: a
+  explanation: Trade the stronger market.
+  level: apply
+- type: true-false
+  stem: SMT continuation requires the trend to be intact in both markets.
+  answer: true
+  explanation: No trend, nothing to continue.
+  level: understand
+- type: single-choice
+  stem: The strong low breaks in both markets. What happened?
+  options:
+    - [a, The trend changed; no continuation trade]
+    - [b, A deeper SMT, Structure changed.]
+    - [c, Buy more, Invalidation printed.]
+    - [d, Nothing, It invalidates.]
+  answer: a
+  explanation: A broken strong low ends it.
+  level: apply

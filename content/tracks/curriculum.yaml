@@ -1,0 +1,293 @@
+# The curriculum: the ten tracks of the blueprint, their modules in order, and what each module teaches. Every
+# library concept appears in exactly one module and becomes one lesson (the compiler checks both). A module lists
+# `concepts`, `conditions` (one lesson per market condition) or `lessons` (hand-written walkthroughs).
+# Each module ends with an assessment built from its lessons' questions.
+version: 1
+
+tracks:
+  market-mechanics-and-structure:
+    - id: orientation
+      title: Orientation
+      summary: How the academy is organized, how its examples are generated and how progress is measured.
+      lessons: [how-the-academy-works]
+    - id: liquidity-fundamentals
+      title: Liquidity Fundamentals
+      summary: Buy-side and sell-side liquidity, internal and external range liquidity, the draw and engineered liquidity.
+      concepts:
+        [
+          buy-side-liquidity,
+          sell-side-liquidity,
+          internal-range-liquidity,
+          external-range-liquidity,
+          draw-on-liquidity,
+          engineered-liquidity,
+        ]
+    - id: market-structure
+      title: Market Structure
+      summary: Swings, trends, internal and external breaks, CHoCH and MSS, weak and strong highs and lows.
+      concepts:
+        [
+          swing-points,
+          trend-structure,
+          break-of-structure,
+          internal-bos,
+          external-bos,
+          change-of-character,
+          market-structure-shift,
+          internal-external-structure,
+          weak-highs-lows,
+          strong-highs-lows,
+        ]
+    - id: ranges-and-order-flow
+      title: Ranges and Order Flow
+      summary: Dealing ranges, displacement, expansion, compression, repricing and the optimal trade entry.
+      concepts: [dealing-ranges, displacement, price-expansion, price-compression, repricing, retracements-ote]
+    - id: candle-behavior
+      title: Candle Behavior
+      summary: What single candles and small candle groups say about the order flow behind them.
+      concepts:
+        [
+          candle-anatomy,
+          rejection-wicks,
+          engulfing-candles,
+          inside-bars,
+          outside-bars,
+          doji-indecision,
+          star-reversals,
+          candle-range-theory,
+        ]
+    - id: price-patterns
+      title: Price Patterns as Liquidity
+      summary: Classic chart patterns read as the liquidity they build and the runs that resolve them.
+      concepts: [head-and-shoulders, triple-tops-bottoms, triangles, wedges, flags-pennants, quasimodo, three-drives]
+
+  engineered-liquidity:
+    - id: engineered-pools
+      title: Engineered Pools
+      summary: Engineered buy-side and sell-side liquidity, equal highs and lows, double tops and bottoms.
+      concepts:
+        [
+          engineered-buy-side-liquidity,
+          engineered-sell-side-liquidity,
+          engineered-equal-highs,
+          engineered-equal-lows,
+          engineered-double-tops,
+          engineered-double-bottoms,
+        ]
+    - id: engineered-structures
+      title: Engineered Structures
+      summary: Ranges, consolidations, trendlines, channels and session extremes built to collect orders.
+      concepts:
+        [
+          engineered-range-liquidity,
+          engineered-consolidation-liquidity,
+          engineered-trendline-liquidity,
+          engineered-channel-liquidity,
+          engineered-session-liquidity,
+        ]
+    - id: engineered-locations
+      title: Engineered Locations
+      summary: Internal and external, premium and discount liquidity.
+      concepts:
+        [
+          engineered-internal-liquidity,
+          engineered-external-liquidity,
+          engineered-premium-liquidity,
+          engineered-discount-liquidity,
+        ]
+
+  liquidity-creation-models:
+    - id: creating-liquidity
+      title: Creating Liquidity
+      summary: How liquidity is generated, manufactured, accumulated and distributed.
+      concepts: [liquidity-generation, liquidity-manufacturing, liquidity-accumulation, liquidity-distribution]
+    - id: moving-liquidity
+      title: Moving Liquidity
+      summary: Attraction, delivery, migration and transfer of liquidity between pools.
+      concepts: [liquidity-attraction, liquidity-delivery, liquidity-migration, liquidity-transfer]
+    - id: using-liquidity
+      title: Using Liquidity
+      summary: Harvesting, conversion and reallocation of liquidity once it has been taken.
+      concepts: [liquidity-harvesting, liquidity-conversion, liquidity-reallocation]
+
+  manipulation-and-classification:
+    - id: manipulation-models
+      title: Manipulation Models
+      summary: Stop hunts, sweeps, grabs, reclaims, breakouts and false breakouts, and how to classify them.
+      concepts:
+        [stop-hunts, liquidity-sweeps, liquidity-grabs, liquidity-reclaims, liquidity-breakouts, false-breakouts]
+    - id: campaigns-and-auctions
+      title: Campaigns and Auctions
+      summary: Accumulation and distribution campaigns, failure auctions, engineered inducement and reaction points.
+      concepts:
+        [
+          distribution-campaigns,
+          accumulation-campaigns,
+          failure-auctions,
+          engineered-inducement,
+          engineered-reaction-points,
+        ]
+    - id: structural-inducement
+      title: Structural Inducement
+      summary: Inducement made by structure and candles, from the IDM to fake breaks.
+      concepts:
+        [
+          structural-inducement,
+          inducement-idm,
+          valid-pullback,
+          inducement-shift,
+          fake-bos,
+          fake-choch,
+          candle-inducement,
+        ]
+    - id: pool-inducement
+      title: Pools as Inducement
+      summary: Equal levels, trendlines, ladders, compression and sessions used as bait.
+      concepts:
+        [equal-level-inducement, trendline-inducement, inducement-ladder, compression-inducement, session-inducement]
+    - id: poi-inducement
+      title: Points of Interest and Decoys
+      summary: Decisional and extreme POIs, and order blocks, gaps and OTEs used as decoys.
+      concepts: [decisional-poi, extreme-poi, order-block-inducement, fvg-inducement, ote-inducement]
+    - id: trader-traps
+      title: Trader Traps
+      summary: Confirmation, counter-trend, news, SMT, two-sided and algorithmic traps.
+      concepts:
+        [
+          confirmation-trap,
+          counter-trend-inducement,
+          news-inducement,
+          smt-inducement,
+          two-sided-inducement,
+          algorithmic-inducement,
+        ]
+
+  pd-arrays-and-advanced-liquidity:
+    - id: pd-arrays
+      title: Price Delivery Arrays
+      summary: Fair value gaps, inverse gaps, order blocks, breakers, mitigation, BPR, volume imbalances and more.
+      concepts:
+        [
+          engineered-fair-value-gaps,
+          engineered-inverse-fair-value-gaps,
+          engineered-order-blocks,
+          engineered-breakers,
+          engineered-mitigation-blocks,
+          balanced-price-range,
+          volume-imbalances,
+          consequent-encroachment,
+          rejection-blocks,
+          propulsion-blocks,
+          opening-gaps,
+        ]
+    - id: delivery-and-imbalance
+      title: Delivery and Imbalance
+      summary: Algorithmic delivery, delivery imbalances and liquidity voids.
+      concepts: [algorithmic-delivery, delivery-imbalances, liquidity-voids]
+    - id: advanced-flows
+      title: Advanced Liquidity Flows
+      summary: Transfers between internal and external liquidity, cascades, cycles and chains.
+      concepts:
+        [
+          internal-to-external-transfers,
+          external-to-internal-transfers,
+          liquidity-cascades,
+          liquidity-cycling,
+          liquidity-chains,
+        ]
+
+  time-sessions-and-delivery-models:
+    - id: sessions-and-killzones
+      title: Sessions and Killzones
+      summary: The Asian, London and New York sessions, killzones, the midnight open, the Judas swing and session manipulation.
+      concepts:
+        [asian-session, london-session, new-york-session, killzones, midnight-open, judas-swing, session-manipulation]
+    - id: smt-and-correlation
+      title: SMT and Correlated Markets
+      summary: SMT divergence, SMT continuation and reading correlated pairs.
+      concepts: [smt-divergence, smt-continuation, correlated-pair-analysis]
+    - id: core-ict-models
+      title: Core ICT Models
+      summary: The 2022 model, the silver bullet, the unicorn, turtle soup, the OTE, the Venom model and CISD.
+      concepts: [ict-2022-model, silver-bullet, unicorn-model, turtle-soup, ote-entry-model, venom-model, cisd]
+    - id: session-models
+      title: Session and Time Models
+      summary: The London and New York open models, the London close reversal, the daily power of three and the New York PM continuation.
+      concepts: [london-open-model, ny-open-model, london-close-reversal, power-of-three-daily, ny-pm-continuation]
+
+  multi-timeframe-analysis:
+    - id: mtf-liquidity
+      title: Liquidity Across Timeframes
+      summary: How liquidity nests, stacks, aligns and conflicts across timeframes.
+      concepts: [liquidity-nesting, liquidity-stacking, liquidity-alignment, liquidity-conflict]
+
+  market-conditions:
+    - id: trend-and-range-conditions
+      title: Trend and Range Conditions
+      summary: Bullish, bearish, sideways and trending markets, expansion and compression.
+      conditions: [bull, bear, sideways, trending, expansion, compression]
+    - id: volatility-and-event-conditions
+      title: Volatility, Time and Event Conditions
+      summary: Volatile, quiet and fast markets, news, session opens and transitions, crises and correlation breaks.
+      conditions:
+        [
+          volatile,
+          low-volatility,
+          high-volatility,
+          news,
+          session-open,
+          session-transition,
+          liquidity-crisis,
+          correlation-divergence,
+        ]
+
+  execution-risk-and-psychology:
+    - id: pd-array-entries
+      title: Entries at PD Arrays
+      summary: Order block, breaker, gap, inverse gap and BPR entries.
+      concepts: [order-block-entry, breaker-entry, fvg-ce-entry, ifvg-entry, bpr-entry]
+    - id: reversal-and-continuation-models
+      title: Reversal and Continuation Models
+      summary: The market maker model, CRT entries, the SMT reversal, breakout and retest, and refined entries.
+      concepts:
+        [market-maker-buy-model, crt-entry-model, smt-reversal-model, breakout-retest-model, refined-entry-model]
+
+  capstone:
+    - id: a-plus-htf-reversals
+      title: A+ Higher-Timeframe Reversals
+      summary: Reversals graded by the house A+ rubric.
+      concepts:
+        [
+          a-plus-htf-poi-reversal,
+          a-plus-smt-reversal,
+          a-plus-turtle-soup,
+          a-plus-market-maker-reversal,
+          a-plus-ifvg-reversal,
+        ]
+    - id: a-plus-trend-continuations
+      title: A+ Trend Continuations
+      summary: Continuation setups graded by the house A+ rubric.
+      concepts:
+        [
+          a-plus-ote-continuation,
+          a-plus-idm-continuation,
+          a-plus-breakout-retest,
+          a-plus-reclaim-continuation,
+          a-plus-ny-continuation,
+        ]
+    - id: a-plus-killzone-models
+      title: A+ Killzone Models
+      summary: Time-based models graded by the house A+ rubric.
+      concepts:
+        [
+          a-plus-judas-swing,
+          a-plus-silver-bullet,
+          a-plus-ny-open-reversal,
+          a-plus-power-of-three,
+          a-plus-london-close-reversal,
+        ]
+    - id: a-plus-confluence-stacks
+      title: A+ Confluence Stacks
+      summary: The highest-confluence setups graded by the house A+ rubric.
+      concepts:
+        [a-plus-unicorn-smt, a-plus-triple-confluence, a-plus-extreme-poi, a-plus-news-sweep, a-plus-crt-reversal]

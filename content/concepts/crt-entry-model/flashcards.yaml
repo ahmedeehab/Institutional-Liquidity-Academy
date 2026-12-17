@@ -1,0 +1,4 @@
+- ['CRT entry?', "The next candle runs the range candle's low; enter the lower-timeframe gap; target the range high."]
+- ['Entry type?', 'Confirmation: a lower-timeframe shift first.']
+- ['Target?', "The range candle's opposite end."]
+- ['Invalid when…', '…a higher-timeframe body closes beyond the range.']

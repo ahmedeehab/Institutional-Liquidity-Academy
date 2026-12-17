@@ -1,0 +1,9 @@
+title: The range high breaks with displacement and the retest of its gap is bought
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: range, pattern: range, side: buy-side, touches: 3, tolerance: 0.12, bars: 48, label: the range }
+  - take: { id: take, target: range.high, resolution: breakout, label: the breakout }
+  - displace: { id: expansion, direction: up, strength: 2.2, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.55, entry: ce, label: the retest }
+  - deliver: { id: target, target: swing-high }

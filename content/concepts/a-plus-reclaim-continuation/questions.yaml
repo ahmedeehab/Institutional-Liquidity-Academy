@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Price closes two candles below the equal lows, then closes back above them. Classify the take.
+  options:
+    - [a, A reclaim]
+    - [b, A sweep, 'There were closes below.']
+    - [c, A breakout, 'It did not hold below.']
+    - [d, A grab, 'A grab has no close beyond.']
+  answer: a
+  explanation: Closes beyond then back inside is a reclaim.
+  level: apply
+  classification: reclaim
+- type: single-choice
+  stem: Which gate does this model add?
+  options:
+    - [a, 'Confluence: the overlap of the two gaps']
+    - [b, SMT, 'An extra here.']
+    - [c, A news release, 'Not part of the model.']
+    - [d, A third touch of the lows, 'Not a rubric factor.']
+  answer: a
+  explanation: The balanced price range is the model; its overlap is the confluence gate.
+  level: remember
+- type: true-false
+  stem: Equal lows make the reclaimed level meaningful liquidity.
+  answer: true
+  explanation: Two touches at one level rest more orders; the pool scores higher.
+  level: understand
+- type: single-choice
+  stem: Where is the stop?
+  options:
+    - [a, Below the low of the breakdown]
+    - [b, At the overlap's midpoint, 'That is inside the entry zone.']
+    - [c, Above the reclaim, 'The wrong side.']
+    - [d, At the equal lows, 'Too tight.']
+  answer: a
+  explanation: The breakdown's low is where the reclaim fails.
+  level: remember

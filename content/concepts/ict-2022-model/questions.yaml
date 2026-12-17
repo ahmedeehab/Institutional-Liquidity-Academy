@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In what order do the parts of the ICT 2022 model appear?
+  options:
+    - [a, 'Sweep, displacement with a structure shift, entry in the gap']
+    - [b, 'Gap, sweep, shift', 'The gap comes from the displacement after the sweep.']
+    - [c, 'Shift, sweep, entry', 'The sweep comes first.']
+    - [d, 'Entry, sweep, shift', 'The entry is last.']
+  answer: a
+  explanation: The sweep qualifies the setup, the displacement confirms it and leaves the gap, the gap is the entry.
+  level: remember
+- type: single-choice
+  stem: Where is the stop placed in the 2022 model?
+  options:
+    - [a, "Below the sweep's low"]
+    - [b, "At the gap's far edge", 'Too tight; normal retracements reach it.']
+    - [c, 'Below the higher-timeframe low', 'Too wide for this model.']
+    - [d, 'At break even from the start', 'There is no break even before entry.']
+  answer: a
+  explanation: The swept extreme is where the model is wrong.
+  level: understand
+- type: single-choice
+  stem: The sell-side pool is wicked 0.4 ATR and the M15 candle closes back inside. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'Nothing closed beyond.']
+    - [c, A reclaim, 'Nothing closed beyond first.']
+    - [d, A grab, 'A grab is shallower.']
+  answer: a
+  explanation: A run through the pool with a close back inside is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: A slow, overlapping reversal after the sweep is a valid 2022 model setup if a small gap forms.
+  answer: false
+  explanation: The model needs displacement; a slow turn rarely defends its gaps.
+  level: evaluate

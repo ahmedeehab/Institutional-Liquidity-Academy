@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What defines a liquidity void under the house rules?
+  options:
+    - [a, Three or more one-directional candles with less than about 15 percent overlap]
+    - [b, Any fair value gap, 'A void spans several candles with minimal overlap.']
+    - [c, A weekend gap, 'A gap between sessions is a different event.']
+    - [d, A range with low volume, 'Not a void.']
+  answer: a
+  explanation: Rulebook `detection.liquidityVoid` uses three bars and 15 percent maximum overlap.
+  level: remember
+- type: true-false
+  stem: Voids are usually filled more deeply than ordinary fair value gaps.
+  answer: true
+  explanation: Nothing traded inside them, so the revisit tends to go further in.
+  level: understand
+- type: single-choice
+  stem: Where is the invalidation of a void revisit trade?
+  options:
+    - [a, Beyond the void's far edge]
+    - [b, At the void's midpoint, 'Normal fills reach it.']
+    - [c, At the break's extreme, 'That is the target side.']
+    - [d, There is none, 'Every trade needs one.']
+  answer: a
+  explanation: A close through the whole void reverses the break.
+  level: apply
+- type: single-choice
+  stem: Which event usually creates a void?
+  options:
+    - [a, A violent breakout]
+    - [b, A slow grind, 'Overlap is high.']
+    - [c, A sweep and rejection, 'The reversal overlaps.']
+    - [d, Compression, 'Voids do not form there.']
+  answer: a
+  explanation: Large one-directional candles through a level leave the void.
+  level: understand
+  classification: breakout

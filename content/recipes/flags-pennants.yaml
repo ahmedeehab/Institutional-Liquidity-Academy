@@ -1,0 +1,10 @@
+title: A pole, a shallow counter-trend channel and the break
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: pole, direction: up, strength: 3.0, candles: 3, break: none, label: the pole }
+  - build: { id: flag, pattern: flag, side: buy-side, bars: 20, label: the flag }
+  - take: { id: break, target: flag.upper, resolution: breakout, label: the break of the flag }
+  - displace: { id: leg, direction: up, strength: 2.2, break: none }
+  - deliver: { id: target, target: swing-high }

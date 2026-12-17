@@ -1,0 +1,21 @@
+title: The high is swept in one market only in the New York AM killzone, and the overlap of the breaker and the gap is sold with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+correlated: true
+structure: true
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: external, touches: 1, bars: 30, label: the high }
+  - take:
+      {
+        id: take,
+        target: high,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the sweep of the high,
+      }
+  - smt: { id: smt, extreme: high, leader: primary, label: the SMT divergence }
+  - displace: { id: shift, direction: down, strength: 2.8, break: internal, label: the break that makes the breaker }
+  - retrace: { id: entry, into: breaker, overlap: fvg, depth: 0.85, entry: deep, label: the unicorn }
+  - deliver: { id: target, target: swing-low }

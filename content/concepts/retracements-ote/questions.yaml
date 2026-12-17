@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the OTE band?
+  options:
+    - [a, The 62% to 79% retracement of the impulse leg]
+    - [b, The 50% level only, 'That is equilibrium.']
+    - [c, The 100% retracement, 'That is the origin, the invalidation.']
+    - [d, Any level below the high, 'OTE is a defined band.']
+  answer: a
+  explanation: OTE is the band between the 62% and 79% retracements of a displacement leg.
+  level: remember
+- type: single-choice
+  stem: Which leg should OTE be measured on?
+  options:
+    - [a, A displacement leg that broke structure]
+    - [b, Any two candles, 'Measure a meaningful impulse.']
+    - [c, The previous day's range, 'That is a dealing range.']
+    - [d, The pullback itself, 'Measure the impulse, not the pullback.']
+  answer: a
+  explanation: Only an impulse with sponsorship gives levels worth measuring.
+  level: understand
+- type: true-false
+  stem: A pullback that closes beyond the impulse's origin is still a retracement.
+  answer: false
+  explanation: Beyond 100 percent the leg has failed; the move is a reversal.
+  level: understand
+- type: single-choice
+  stem: Inside OTE, price wicks 0.2 ATR under a short-term low and then resumes up. How is it classified?
+  options:
+    - [a, A grab]
+    - [b, A sweep, 'The low is internal and the move continues.']
+    - [c, A breakout, 'There was no close below.']
+    - [d, A reclaim, 'There was no close below first.']
+  answer: a
+  explanation: Shallow, internal and continuing is the grab profile.
+  level: apply
+  classification: grab

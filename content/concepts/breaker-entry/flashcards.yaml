@@ -1,0 +1,4 @@
+- ['Breaker entry?', 'Sell the return to the up-candles before a swept high, after the low breaks.']
+- ['Entry?', "A limit at the breaker's near edge."]
+- ['Stop?', "Above the sweep's high."]
+- ['Breaker + gap overlap?', 'The unicorn model.']

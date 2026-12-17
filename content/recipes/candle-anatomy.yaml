@@ -1,0 +1,8 @@
+title: An H1 candle's open, manipulation, expansion and close
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, label: the prior low }
+  - take: { id: take, target: low, resolution: sweep, candle: power-of-three, label: the manipulation below the open }
+  - displace: { id: expansion, direction: up, strength: 1.8, break: none }
+  - deliver: { id: target, target: swing-high }

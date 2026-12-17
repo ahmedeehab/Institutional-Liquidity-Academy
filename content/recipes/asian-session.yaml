@@ -1,0 +1,17 @@
+title: The Asian range builds pools on both sides and London runs its low
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: asia, pattern: session-extreme, side: sell-side, touches: 1, bars: 16, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.low,
+        resolution: sweep,
+        session: london+20,
+        penetration: [0.2, 0.6],
+        label: the London run of the Asian low,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: asia.high, label: the Asian high }

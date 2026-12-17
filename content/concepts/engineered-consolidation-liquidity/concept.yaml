@@ -1,0 +1,43 @@
+title: Engineered Consolidation Liquidity
+noun: consolidation
+aliases: [coil liquidity, tight range breakout]
+domains: [engineered-liquidity, liquidity-engineering, institutional-delivery-models]
+summary: >-
+  A short, tight consolidation stacks stops and breakout orders close to price on both sides. When one side is
+  taken with displacement and held, the orders beyond it power the expansion.
+rulebookRefs: [detection.range, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    Consolidation lets a participant build a position without moving price, while breakout traders stack entries just
+    outside. Taking one side with displacement turns those entries and the trapped stops into the first leg of the
+    expansion.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [
+        Break without displacement,
+        'Overlapping candles through the edge usually return inside; the move becomes a false breakout.',
+      ]
+    - [
+        Break against the draw,
+        'An expansion away from the higher-timeframe target is often reversed within the session.',
+      ]
+    - [Return inside within the window, 'A close back inside the consolidation inside W bars makes it a reclaim.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Find what the consolidation sits under or above on H1: the pool the expansion is likely to run toward.
+    M15: >-
+      Mark the tight box and its edges. A good consolidation is no taller than 1.5 ATR and lasts 12 to 40 bars.
+relationships:
+  chaining: >-
+    An H1 consolidation often breaks during a killzone; the M5 retest of the broken edge is where the execution
+    happens.
+prerequisites: [engineered-range-liquidity]
+related: [liquidity-breakouts, false-breakouts, liquidity-delivery, engineered-range-liquidity]
+difficulty: 3
+minutes: 14

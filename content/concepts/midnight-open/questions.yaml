@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: When is the midnight open?
+  options:
+    - [a, '00:00 New York time']
+    - [b, '18:00 New York time', That is the futures reopen.]
+    - [c, '00:00 London time', New York time is the reference.]
+    - [d, '09:30 New York time', That is the equities open.]
+  answer: a
+  explanation: Midnight New York time.
+  level: remember
+- type: single-choice
+  stem: With a bullish daily bias, where do you look for longs?
+  options:
+    - [a, 'Below the midnight open, after a run']
+    - [b, Above the midnight open, That is premium for the day.]
+    - [c, At the open exactly, Wait for the run below it.]
+    - [d, Anywhere, Location matters.]
+  answer: a
+  explanation: Below the open is discount on a bullish day.
+  level: apply
+- type: true-false
+  stem: If price stays below the midnight open into New York on a bullish day, the bias may be wrong.
+  answer: true
+  explanation: Bullish days usually reclaim the open early.
+  level: analyze
+- type: single-choice
+  stem: What usually takes price to the wrong side of the open?
+  options:
+    - [a, The Judas swing in the London open]
+    - [b, The New York PM session, Too late.]
+    - [c, The weekly open, Different reference.]
+    - [d, Nothing, The manipulation does.]
+  answer: a
+  explanation: The Judas swing.
+  level: understand

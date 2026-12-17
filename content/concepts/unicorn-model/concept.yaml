@@ -1,0 +1,52 @@
+title: Unicorn Model
+noun: unicorn
+aliases: [unicorn, breaker and FVG overlap, unicorn entry]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  After a sweep and a structure break, the breaker left by the failed swing and the fair value gap of the break overlap.
+  The overlap is the entry: two arrays in one place, with the stop beyond the swept high. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg, detection.orderBlock]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    The sweep of the high fills the participant's selling; the break turns the last up-move into a breaker, and the
+    displacement leaves a gap across it. Where both overlap, sellers who missed the move and the participant's remaining
+    orders meet.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [No overlap, 'If the gap and the breaker do not overlap, it is a breaker or a gap entry, not a unicorn.']
+    - [Close through the overlap, 'A body above the overlap ends the model.']
+    - [No sweep first, 'A breaker without a sweep before it is weaker.']
+candle: >-
+  A sweep candle at the high, then displacement down whose gap crosses the body of the last up-candles; the return
+  tags the overlap and rejects.
+structure: >-
+  Swing high swept, the low before it broken: the last up-leg becomes a breaker. The gap of the break sits across the
+  breaker; the overlap is the entry.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the high that will be swept and the draw below.
+    M15: Draw the breaker and the gap; trade only their overlap.
+    M5: Refine the entry at the overlap's edge.
+model:
+  window: The New York AM or London killzone.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - A swing high (low) is swept.
+    - The break of the last low turns the last up-leg into a breaker.
+    - The displacement's gap overlaps the breaker.
+    - A limit at the edge of the overlap, the stop above the sweep.
+    - The target is the next sell-side pool.
+  stop: Above the sweep's high.
+  target: The next sell-side pool below the break.
+  rr: [2, 5]
+prerequisites: [engineered-breakers, engineered-fair-value-gaps]
+related: [breaker-entry, ict-2022-model, fvg-ce-entry, engineered-breakers]
+difficulty: 4
+minutes: 14

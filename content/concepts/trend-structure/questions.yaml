@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which sequence defines an uptrend?
+  options:
+    - [a, Higher highs and higher lows]
+    - [b, Higher highs and lower lows, 'That is an expanding range.']
+    - [c, Lower highs and higher lows, 'That is a contracting range.']
+    - [d, Equal highs and equal lows, 'That is a range.']
+  answer: a
+  explanation: Each high above the last and each low above the last is the uptrend's structure.
+  level: remember
+- type: single-choice
+  stem: In an uptrend, what invalidates the structure?
+  options:
+    - [a, A close below the last higher low]
+    - [b, A wick below the last higher low, 'A wick that closes back above is a sweep; the structure holds.']
+    - [c, A lower high, 'A lower high alone does not break the lows.']
+    - [d, A doji, 'One candle says nothing about structure.']
+  answer: a
+  explanation: The last higher low is the trend's invalidation; a close below it is the first change of character.
+  level: understand
+- type: true-false
+  stem: A wick above the previous high that closes back below is a higher high that continues the trend.
+  answer: false
+  explanation: Without a close above, it is a sweep of the high, often the start of a pullback or a reversal.
+  level: apply
+- type: single-choice
+  stem: Price closes above the previous swing high and the retest holds. What is the event at that high?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'A sweep closes back inside.']
+    - [c, A grab, 'A grab is shallow and internal.']
+    - [d, A reclaim, 'A reclaim closes back inside after the break.']
+  answer: a
+  explanation: A close beyond and a retest that holds is acceptance, the breakout profile.
+  level: apply
+  classification: breakout

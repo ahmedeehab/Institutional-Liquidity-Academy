@@ -1,0 +1,8 @@
+- ['What liquidity sits below equal lows?', 'Sell stops of buyers and sell-stop breakdown entries.']
+- ['Equal lows tolerance?', 'Within 0.1 ATR, at least five bars apart.']
+- ['What turns an equal-lows sweep into a breakdown?', 'Closes below the lows on the event timeframe.']
+- [
+    'Equal lows in a bear market usually...',
+    '...break and get accepted; buy the sweep only at a higher-timeframe discount array.',
+    condition,
+  ]

@@ -1,0 +1,48 @@
+title: New York Open Model
+noun: New York open model
+aliases: [NY AM model, New York killzone model, London low run model]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  Around 08:30 to 09:30 New York time, price runs the London session's low (high) against the day's draw, shifts, and
+  the entry is the gap of the shift, targeting the morning's opposing pool. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    New York opens on London's structure. Running London's low fills New York's orders against London's stops and the
+    breakdown sellers who joined late, before the session's real direction.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Acceptance below London, 'Closes below the London low that hold into 10:00 make it a trend day.']
+    - [News reverses it, 'An 08:30 release can run both sides; wait for the close.']
+    - [London already reversed, 'If London already ran its own range, New York often continues instead.']
+candle: >-
+  An opening candle wicks below the London low and closes back above it; displacement follows within the hour.
+structure: >-
+  London's low is the external low of the morning; its run is New York's low of the day, and the shift confirms it.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the London high and low and the day's draw.
+    M15: Trade the gap of the shift after the run of the London low.
+model:
+  window: The New York AM killzone, 07:00 to 10:00, most often around 08:30 and 09:30.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - The day's draw is known.
+    - Mark the London session high and low.
+    - New York runs the London side against the draw and closes back inside.
+    - A shift leaves a gap; a limit at its midpoint, the stop beyond the run.
+    - The target is the opposing morning pool.
+  stop: Beyond the run of the London extreme.
+  target: The opposing pool of the morning, then the prior day's extreme.
+  rr: [2, 4]
+prerequisites: [london-open-model, ict-2022-model]
+related: [london-open-model, silver-bullet, news-inducement, london-close-reversal]
+difficulty: 3
+minutes: 12

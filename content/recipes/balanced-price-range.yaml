@@ -1,0 +1,8 @@
+title: A breakdown and its reclaim overlap in a balanced price range
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, label: the low }
+  - take: { id: reclaim, target: low, resolution: reclaim, imbalance: true, label: the reclaim }
+  - retrace: { id: entry, into: bpr, depth: 0.5, label: the return to the balanced price range }
+  - deliver: { id: target, target: swing-high }

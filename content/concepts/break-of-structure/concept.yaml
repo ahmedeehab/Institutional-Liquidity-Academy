@@ -1,0 +1,39 @@
+title: Break of Structure (BOS)
+noun: break of structure
+aliases: [BOS, structure break, continuation break]
+domains: [market-structure, smart-money-concepts, ict-concepts]
+summary: >-
+  A close beyond a swing in the direction of the prevailing structure, followed by a retest that holds. It confirms
+  continuation and moves the invalidation to the newest swing. Classified as a breakout.
+rulebookRefs: [classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    Breaking an external swing with a close gives the next leg its fuel: breakout traders enter, the stops of the other
+    side trigger, and the participant who is already positioned lets the move run to the next pool.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 1.2], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [Wick without a close, 'A run beyond the swing that closes back inside is a sweep, the opposite read.']
+    - [Retest fails, 'A close back inside after the break makes it a reclaim; the continuation failed.']
+    - [
+        Break into a higher-timeframe pool,
+        'A BOS on M15 into an H4 premium array is often the final push before a reversal.',
+      ]
+candle: >-
+  The breaking candle closes beyond the swing with a full body; the retest prints small candles that hold on the far side
+  of the level.
+structure: >-
+  Continuation: the break goes the way of the last legs, so higher highs (or lower lows) extend and the last swing
+  becomes the new invalidation.
+mtf:
+  band: intraday
+  notes:
+    H1: Check that the H1 structure points the same way. A BOS with the H1 trend is continuation; against it, it is often a change of character on M15 only.
+    M15: Mark the external swing, wait for a candle to close beyond it, then for the retest.
+prerequisites: [swing-points, trend-structure]
+related: [change-of-character, market-structure-shift, liquidity-breakouts, displacement]
+difficulty: 2
+minutes: 12

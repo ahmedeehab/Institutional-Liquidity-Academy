@@ -1,0 +1,19 @@
+bull: [high, 'Pullbacks leave equal lows above the rising draw; the sweep aligns with the trend and resolves fast.']
+bear:
+  [
+    low,
+    'Equal lows in a downtrend usually break and get accepted; buy the sweep only at a higher-timeframe discount array.',
+  ]
+sideways: [high, 'The textbook case: equal lows at the bottom of a range, swept back toward the range high.']
+trending: [moderate, 'With the trend the lows sweep; against it they break.']
+volatile: [moderate, 'The wick runs deeper and may take a second level before rejecting.']
+low-volatility: [moderate, 'Shallow penetration and a slow bounce; targets shrink to the nearest internal high.']
+high-volatility: [moderate, 'Expect half an ATR or more below the lows; size down for the wider stop.']
+news: [moderate, 'A release often makes the sweep; read the first closed candle after the print.']
+session-open: [high, 'London or New York often runs the overnight equal lows before the real move.']
+session-transition: [moderate, 'A sweep in the hand-over may wait for the next session to displace.']
+liquidity-crisis: [low, 'Gaps jump the level without a wick, and stops fill far below it.']
+expansion: [moderate, 'In a bearish expansion the lows break; trade the sweep only against an HTF array.']
+compression: [high, 'Compression builds tight equal lows; the sweep is sharp and may take both sides.']
+correlation-divergence:
+  [high, 'One market sweeps its equal lows while its twin holds: SMT divergence confirms the buy.']

@@ -1,0 +1,49 @@
+title: London Close Reversal
+noun: London close reversal
+aliases: [London close model, afternoon reversal, 10-12 reversal]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  After the morning trend makes its high, the London close (10:00 to 12:00 New York time) sweeps that high and reverses
+  toward the day's open as London traders close positions. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    London desks close their positions into the end of their day. A final run of the morning high fills their exits
+    against late buyers, and the retracement toward the open follows.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 0.5], resolution: [1, 3], expansion: [1.5, 2.8] }
+  failures:
+    - [Trend day, 'On a strong trend day the London close is a pause, not a reversal.']
+    - [No morning high, 'Without a clear morning high there is no pool to run.']
+    - [Close above the high, 'A body above the morning high that holds ends the setup.']
+candle: >-
+  A late-morning candle runs the morning high and closes back under it; the reversal candles are moderate, not
+  explosive.
+structure: >-
+  The morning trend's last high is swept, then a minor low breaks: a short-term reversal toward the open, not a trend
+  change.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the morning high and the day's open.
+    M15: Trade the shift after the run of the morning high inside the London close.
+model:
+  window: The London close killzone, 10:00 to 12:00 New York time.
+  timeframes: { bias: H1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - The morning made a clear high (low).
+    - Between 10:00 and 12:00, that high is run and the candle closes back under it.
+    - A minor shift leaves a gap; a limit at its midpoint, the stop above the run.
+    - The target is the day's open or the morning's last internal low.
+  stop: Above the run of the morning high.
+  target: The New York midnight or 08:30 open, or the morning's last internal low.
+  rr: [1.5, 3]
+prerequisites: [ny-open-model, liquidity-sweeps]
+related: [ny-open-model, silver-bullet, turtle-soup, power-of-three-daily]
+difficulty: 3
+minutes: 11

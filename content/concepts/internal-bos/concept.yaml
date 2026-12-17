@@ -1,0 +1,36 @@
+title: Internal Break of Structure (iBOS)
+noun: internal break of structure
+aliases: [iBOS, internal BOS, minor break of structure]
+domains: [market-structure, smart-money-concepts, pattern-recognition]
+summary: 'A close beyond an internal swing: a minor high or low inside the current external leg. It shows the short-term order flow and often ends a pullback, but it does not change the external trend on its own. Classified as a breakout.'
+rulebookRefs: [detection.swings, classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: Inside a leg, the minor swings carry small pools. Breaking one with a close shows which side is delivering right now; when it goes with the external trend, it is the end of the pullback and the start of the next leg.
+  probability: high
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.3, 1.2]
+    resolution: [1, 3]
+    expansion: [1.5, 3.5]
+  failures:
+    - [
+        Against the external trend,
+        'An internal break against the external structure is often inducement, not a reversal.',
+      ]
+    - [Wick only, A wick through the internal swing that closes back is a sweep.]
+    - [No follow-through, 'If the next candles close back inside, the break failed.']
+candle: A body closes beyond a minor swing; the candles after it hold beyond the level.
+structure: Breaks a swing inside the external leg; the external high and low stay the reference for the trend.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the external swings: they define the trend the internal breaks are read against.'
+    M15: Inside the H1 leg, an internal break with the trend ends the pullback.
+    M5: Refine the entry on the retest of the internal break.
+prerequisites: [break-of-structure, internal-external-structure]
+related: [external-bos, change-of-character, inducement-idm, fake-bos]
+difficulty: 2
+minutes: 12

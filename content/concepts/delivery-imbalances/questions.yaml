@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does price return to a delivery imbalance?
+  options:
+    - [a, To offer the prices the one-sided delivery skipped]
+    - [b, Because gaps must always be filled, 'Many are only partly filled.']
+    - [c, To reverse the trend, 'Usually it continues after.']
+    - [d, Because of the session close, 'Time is not the reason.']
+  answer: a
+  explanation: The skipped side gets to trade, and the delivery's participant adds there.
+  level: understand
+- type: true-false
+  stem: A rebalance into an imbalance usually ends with continuation in the original direction.
+  answer: true
+  explanation: The imbalance is a pause point; continuation is the common outcome.
+  level: understand
+- type: single-choice
+  stem: What invalidates the rebalance read?
+  options:
+    - [a, A body closing through the whole imbalance]
+    - [b, A wick into the imbalance, 'That is the rebalance.']
+    - [c, A partial fill, 'Common and fine.']
+    - [d, A grab of the minor swing beside it, 'That is the fuel.']
+  answer: a
+  explanation: A close through the whole imbalance shows the delivery reversing.
+  level: apply
+- type: single-choice
+  stem: How is the take of the minor swing beside an imbalance usually classified?
+  options:
+    - [a, Grab]
+    - [b, Sweep, 'The pool is internal and the leg continues.']
+    - [c, Breakout, 'Nothing is accepted against the leg.']
+    - [d, Reclaim, 'No close beyond.']
+  answer: a
+  explanation: Shallow, internal and followed by continuation.
+  level: apply
+  classification: grab

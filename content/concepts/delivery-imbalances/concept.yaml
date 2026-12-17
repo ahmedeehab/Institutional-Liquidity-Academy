@@ -1,0 +1,36 @@
+title: Delivery Imbalances
+noun: imbalance
+aliases: [delivery inefficiency, one-sided delivery]
+domains: [institutional-order-flow, institutional-delivery-models, smart-money-concepts]
+summary: >-
+  Fast delivery leaves prices that traded in one direction only. Price returns to rebalance them, grabbing the nearby
+  internal liquidity as it does, then continues in the direction of the original delivery.
+rulebookRefs: [detection.fvg, classification.grab]
+classification:
+  primary: grab
+  intent: rebalance
+  intentNote: >-
+    One-sided delivery skipped the other side of the market. The return into the imbalance offers those prices to the
+    side that missed them; the participant behind the delivery adds there and resumes the move.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [Imbalance closed through, 'A body closing through the whole imbalance means the delivery has reversed.']
+    - [Rebalanced long ago, 'An imbalance that was already filled offers nothing on a second visit.']
+    - [Imbalance against the draw, 'Rebalancing toward a gap on the wrong side of the draw often becomes a reversal.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the imbalances the delivery leg left on H1; the largest and most recent is the likely rebalance target.
+    M15: >-
+      Read the return into the imbalance: the grab of the minor swing beside it and the close back in the delivery's
+      direction.
+relationships:
+  nesting: >-
+    An H1 imbalance often contains several M5 gaps; the rebalance on H1 may be a single M5 gap fill.
+prerequisites: [engineered-fair-value-gaps, liquidity-grabs]
+related: [engineered-fair-value-gaps, liquidity-voids, external-to-internal-transfers, algorithmic-delivery]
+difficulty: 3
+minutes: 12

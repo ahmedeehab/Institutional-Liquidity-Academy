@@ -1,0 +1,32 @@
+title: Asian Session
+noun: Asian session
+aliases: [Asia session, Asian range, Tokyo session]
+domains: [session-behavior, ict-concepts, liquidity-engineering]
+summary: The quiet session from 20:00 to 00:00 New York time. It usually builds a tight range whose high and low collect stops on both sides; London then runs one of them. The Asian range is the first liquidity map of the day. Classified as a sweep.
+rulebookRefs: [detection.range, classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: 'With low volume, price is held in a range while orders gather beyond both edges. The range is the accumulation of the day: its high and low are the pools that the London and New York deliveries will use.'
+  probability: high
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [A wide Asian range, A range wider than usual has used part of the day's move already.]
+    - [Both sides run, 'When London runs both sides, the Asian range stops guiding the day.']
+    - [Trending Asia, 'If Asia trends instead of ranging, its extremes are not pools to fade.']
+candle: Small candles and overlapping wicks; the range edges are touched several times.
+structure: A flat range; its high and low are internal to the previous day and external to the session.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the Asian high and low and how wide the range is.
+    M15: At the London open, wait for one side to be run and price to shift back.
+prerequisites: [dealing-ranges, engineered-session-liquidity]
+related: [london-session, judas-swing, london-open-model, engineered-session-liquidity]
+difficulty: 1
+minutes: 10

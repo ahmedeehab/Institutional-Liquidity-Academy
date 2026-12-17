@@ -1,0 +1,32 @@
+title: Repricing
+noun: repricing
+aliases: [rebalancing move, repricing to fair value, PD array to PD array]
+domains: [institutional-order-flow, ict-concepts, institutional-delivery-models]
+summary: A fast move from one price delivery array to the next that rebalances the inefficiency an earlier leg left behind. After a pool is run, price reprices through the gaps toward fair value, then pauses at the next array. Classified as a sweep.
+rulebookRefs: [detection.fvg, detection.displacement, classification.sweep]
+classification:
+  primary: sweep
+  intent: rebalance
+  intentNote: A one-sided leg leaves price offered only one way. Once the liquidity at the end of that leg is used, the algorithm reprices through the inefficiency to fair value, filling the orders left in the gaps, before deciding the next delivery.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [No inefficiency to rebalance, 'Without gaps on the way, there is nothing to reprice to.']
+    - [Stalls at the first gap, A repricing that stops at the first array may be only a pullback.]
+    - [Run not taken, 'Repricing begins after a pool is used; without the run, the move is premature.']
+candle: Large bodies through the gaps of the earlier leg, few wicks, then slowing candles at the array where the repricing ends.
+structure: An internal shift after a run, then a move back through the previous leg toward its origin.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the gaps the last leg left: they are the path of the repricing.'
+    M15: After the run at the end of the leg, trade the shift back through the gaps.
+prerequisites: [displacement, engineered-fair-value-gaps]
+related: [delivery-imbalances, price-expansion, liquidity-voids, consequent-encroachment]
+difficulty: 3
+minutes: 12

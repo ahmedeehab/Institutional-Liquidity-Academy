@@ -1,0 +1,39 @@
+title: Engulfing Candles
+noun: engulfing candle
+aliases: [bullish engulfing, bearish engulfing, engulfing pattern, outside reversal]
+domains: [pattern-recognition, market-manipulation, smart-money-concepts]
+summary: >-
+  Two candles: the second opens at the first one's close, runs beyond its extreme and closes beyond its open, swallowing
+  its body. At a pool the run beyond is a sweep and the close is the reversal. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    The first candle draws the last sellers in; the second runs their stops beneath its low and closes above its open.
+    Everyone who sold the first candle is now trapped, and their exits feed the move.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.8], resolution: [2, 2], expansion: [1.2, 3] }
+  failures:
+    - [No level beneath, 'An engulfing pair in the middle of a range traps no one; it needs a pool beneath it.']
+    - [
+        No run beyond the first candle,
+        "Without taking the first candle's extreme, the pair is only a strong candle, not a trap.",
+      ]
+    - [Third candle closes back, "If the next candle closes back below the second candle's open, the reversal failed."]
+candle: >-
+  Candle one moves into the level with a real body. Candle two opens at its close, runs beyond its extreme and closes
+  beyond its open, ideally beyond its far extreme.
+structure: >-
+  The second candle's run beyond the first prints the swing, and its close beyond the first candle's open often breaks
+  the last minor swing.
+mtf:
+  band: intraday
+  notes:
+    H1: An H1 engulfing pair at an H4 pool is a strong reversal signal.
+    M15: On M15 the H1 pair is a sweep, a shift and a displacement.
+prerequisites: [candle-anatomy]
+related: [outside-bars, star-reversals, rejection-wicks, liquidity-sweeps]
+difficulty: 2
+minutes: 11

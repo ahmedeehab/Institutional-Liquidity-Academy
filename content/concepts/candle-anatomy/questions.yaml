@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In what order does a typical bullish candle trade?
+  options:
+    - [a, 'Open, low, high, close']
+    - [b, 'Open, high, low, close', 'That is the typical bearish order.']
+    - [c, 'Low, open, close, high', 'The open always comes first.']
+    - [d, 'Open, close, high, low', 'The close is always last.']
+  answer: a
+  explanation: A bullish candle usually runs below its open first, then expands and closes near its high.
+  level: remember
+- type: true-false
+  stem: A long lower wick on its own proves that buyers control the market.
+  answer: false
+  explanation: It shows a run below that was rejected; the close relative to the open says who won the candle.
+  level: understand
+- type: single-choice
+  stem: A candle runs 0.4 ATR below the previous candle's low, then closes back above its own open near its high. What was the run below?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'Nothing closed below.']
+    - [c, A reclaim, 'There was no close below first.']
+    - [d, A grab, 'The run took an external low and reversed the candle.']
+  answer: a
+  explanation: A wick through the low that closes back inside and reverses is the sweep profile.
+  level: apply
+  classification: sweep
+- type: single-choice
+  stem: What invalidates a bullish read of a forming candle?
+  options:
+    - [a, A close below its open]
+    - [b, A wick below its open, 'That is the manipulation.']
+    - [c, A small body, 'Size is not invalidation.']
+    - [d, A high above the previous high, 'That supports the read.']
+  answer: a
+  explanation: If the candle closes below its open, the sellers won the auction.
+  level: apply

@@ -1,0 +1,40 @@
+- type: single-choice
+  stem: Why do stop hunts happen at predictable places?
+  options:
+    - [a, Stops cluster at obvious levels such as old highs and lows]
+    - [
+        b,
+        Brokers choose the levels,
+        'The framework makes no claim about brokers; the orders are visible from structure.',
+      ]
+    - [c, Indicators trigger them, 'Indicators do not place orders.']
+    - [d, They happen randomly, 'The timing varies, but the places do not.']
+  answer: a
+  explanation: Traders place stops just beyond obvious levels, so that is where the orders gather.
+  level: understand
+- type: true-false
+  stem: Fading a stop hunt while the run is still in progress is the recommended entry.
+  answer: false
+  explanation: The run may continue to the next cluster. Wait for the close back inside and displacement.
+  level: apply
+- type: single-choice
+  stem: Which time window produces the most reliable stop hunts?
+  options:
+    - [a, Killzones and the minutes around scheduled releases]
+    - [b, The quiet hours after the New York close, 'Liquidity is thin; hunts are small and unreliable.']
+    - [c, Weekends, 'Spot FX does not trade.']
+    - [d, Any hour equally, 'Time of day matters a lot.']
+  answer: a
+  explanation: Large orders are worked when liquidity is deepest, which is when hunts serve a purpose.
+  level: remember
+- type: single-choice
+  stem: Price runs 0.9 ATR above the previous day's high on a CPI print, closes back below in the same 5M bar and displaces lower. How is it classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close above means nothing was accepted.']
+    - [c, A grab, 'The level is external and price reversed.']
+    - [d, A reclaim, 'A reclaim needs a close above first.']
+  answer: a
+  explanation: A wick beyond an external level, no close beyond and a reversal is a sweep, the usual class of a stop hunt.
+  level: apply
+  classification: sweep

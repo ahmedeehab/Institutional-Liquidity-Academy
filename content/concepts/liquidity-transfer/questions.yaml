@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: In a liquidity transfer, what is the source pool?
+  options:
+    - [a, The pool swept to enter the trade]
+    - [b, The pool where the trade exits, 'That is the destination.']
+    - [c, The midpoint of the range, 'Not a pool.']
+    - [d, A pool on the higher timeframe only, 'Any timeframe works.']
+  answer: a
+  explanation: The source supplies the orders for the entry; the destination supplies the exit.
+  level: remember
+- type: true-false
+  stem: After reaching the destination pool, it is best to hold for its breakout.
+  answer: false
+  explanation: The destination's orders are the exit liquidity; a breakout needs a new read.
+  level: apply
+- type: single-choice
+  stem: Why must source and destination be at least about 2 ATR apart?
+  options:
+    - [a, So the trip pays for the risk of the sweep stop]
+    - [b, The rulebook forbids closer pools, 'Not a rule; a practical filter.']
+    - [c, Closer pools have no stops, 'They have stops; the distance is the issue.']
+    - [d, Spreads are larger, 'Not the reason.']
+  answer: a
+  explanation: Reward must exceed the risk from the source sweep's extreme.
+  level: understand
+- type: single-choice
+  stem: Price sweeps equal lows, closes back above and displaces toward equal highs 3 ATR away. Classify the source event.
+  options:
+    - [a, Sweep]
+    - [b, Grab, 'The pool reverses price toward the other side.']
+    - [c, Reclaim, 'No close below.']
+    - [d, Breakout, 'Nothing accepted.']
+  answer: a
+  explanation: Wick only, rejection and displacement the other way.
+  level: apply
+  classification: sweep

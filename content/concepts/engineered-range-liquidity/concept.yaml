@@ -1,0 +1,43 @@
+title: Engineered Range Liquidity
+noun: range
+aliases: [range high and low liquidity, trading range pools]
+domains: [engineered-liquidity, liquidity-engineering, market-structure]
+summary: >-
+  A trading range builds pools at both edges: stops above the range high and below the range low. One side is
+  usually taken first, and the sweep sends price across the range to the other side.
+rulebookRefs: [detection.range, classification.sweep]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: >-
+    A range invites traders to sell its top and buy its bottom, so stops collect just outside both edges. The first
+    edge to be swept supplies the orders for a move to the opposite edge.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.1, 0.6], resolution: [1, 4], expansion: [1, 2.5] }
+  failures:
+    - [
+        The swept edge is accepted,
+        'Closes beyond the edge with displacement start a range expansion instead of a rotation.',
+      ]
+    - [
+        Both edges swept in one session,
+        'A two-sided run means the range is being distributed; stand aside until one side holds.',
+      ]
+    - [Mid-range entries, 'Entries near equilibrium have no edge; the range pays only at its extremes.']
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Find the larger range the intraday range sits in. Its edges decide which intraday edge is the real target.
+    M15: >-
+      Mark the range high, range low and equilibrium. Count touches on each side; the side with more touches holds
+      more stops.
+relationships:
+  nesting: >-
+    An M15 range inside an H4 range rotates toward the H4 edge the daily draw points at. Trade the M15 sweep in that
+    direction only.
+prerequisites: [engineered-buy-side-liquidity, engineered-sell-side-liquidity]
+related: [engineered-consolidation-liquidity, liquidity-accumulation, liquidity-distribution, false-breakouts]
+difficulty: 2
+minutes: 14

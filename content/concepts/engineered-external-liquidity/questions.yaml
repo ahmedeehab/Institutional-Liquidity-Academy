@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Which of these is external liquidity for a dealing range?
+  options:
+    - [a, The buy stops above the range's swing high]
+    - [b, A minor swing low inside the leg, 'That is internal liquidity.']
+    - [c, A fair value gap in the middle of the range, 'That is internal.']
+    - [d, The range's equilibrium, 'Equilibrium is a reference, not a pool.']
+  answer: a
+  explanation: External pools sit beyond the swing high and swing low that bound the range.
+  level: remember
+- type: single-choice
+  stem: After an external sweep and shift, where does price usually go first?
+  options:
+    - [a, Into internal liquidity such as fair value gaps inside the range]
+    - [b, Straight to the opposite external pool, 'Possible, but internal pools usually come first.']
+    - [c, Further beyond the swept extreme, 'That would invalidate the sweep.']
+    - [d, Into a liquidity crisis, 'Unrelated.']
+  answer: a
+  explanation: External to internal is the usual sequence after a sweep.
+  level: understand
+- type: true-false
+  stem: A slow, overlapping grind into an external pool is more likely to reverse than a fast, displaced arrival.
+  answer: false
+  explanation: Reversals tend to follow fast arrivals that take the pool and fail; slow grinds often continue.
+  level: analyze
+- type: single-choice
+  stem: When should an external pool **not** be treated as the end of the move?
+  options:
+    - [a, When the next timeframe up is drawing beyond it]
+    - [b, When it has three touches, 'Touches add orders; they do not change the draw.']
+    - [c, When it sits at a round number, 'Round numbers add weight.']
+    - [d, During a killzone, 'Killzones favour the sweep.']
+  answer: a
+  explanation: The higher-timeframe draw decides whether a pool is a destination or a waypoint.
+  level: evaluate

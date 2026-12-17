@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: Which low is strong in an uptrend?
+  options:
+    - [a, The low that produced the last external break]
+    - [b, The lowest low on the chart, Only the producing low is strong.]
+    - [c, The latest internal low, Internal lows are inducement.]
+    - [d, The low with the most touches, 'Touches build liquidity, not protection.']
+  answer: a
+  explanation: The producing low is protected.
+  level: remember
+- type: single-choice
+  stem: A pullback runs an internal low above the strong low and shifts higher. What is it?
+  options:
+    - [a, 'A buy: inducement taken above a protected low']
+    - [b, A trend change, The strong low held.]
+    - [c, A sell signal, The shift is higher.]
+    - [d, Noise, It is the classic continuation entry.]
+  answer: a
+  explanation: Internal runs above a strong low are entries with the trend.
+  level: apply
+- type: true-false
+  stem: If the strong low closes below, the pullback is simply deeper.
+  answer: false
+  explanation: A strong low that breaks is a change of structure.
+  level: understand
+- type: single-choice
+  stem: After a new external break higher, where does the stop go?
+  options:
+    - [a, 'Below the low that produced the new break, the new strong low']
+    - [b, Where it was, Trail it to the new strong low.]
+    - [c, Below the weak high, Weak highs are targets.]
+    - [d, At entry only, Break-even is optional; structure decides.]
+  answer: a
+  explanation: Each break makes a new strong low.
+  level: apply

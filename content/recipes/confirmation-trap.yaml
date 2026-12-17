@@ -1,0 +1,22 @@
+title: A lower-timeframe shift at the point of interest fails before the real one
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the leg that leaves the order block }
+  - displace: { id: pullback, direction: down, strength: 1.2, break: none, label: the pullback }
+  - build:
+      { id: lh, pattern: swing-high, side: buy-side, tier: internal, offset: [0.4, 0.7], label: the last lower high }
+  - take:
+      {
+        id: take,
+        target: lh,
+        resolution: reclaim,
+        penetration: [0.3, 0.6],
+        closes: [1, 2],
+        within: 6,
+        label: the confirmation that fails,
+      }
+  - take: { id: real, target: fresh-low, resolution: sweep, poi: any, label: the real tap of the POI }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal, label: the real shift }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

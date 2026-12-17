@@ -1,0 +1,53 @@
+title: A+ New York Continuation
+noun: A+ New York continuation
+aliases: [London to New York continuation, NY AM continuation, A+ session continuation]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  New York continues London's move with every A+ gate: London displaces with the daily trend, New York runs London's
+  last low into its gap, and the shift is bought deep in its first gap. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    London sets the day's direction with the daily trend. New York runs London's last low to fill its own buying
+    against London's late stops, then continues the move.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Close below London's leg, 'Closes below the London gap turn the session against London.']
+    - [Take outside New York AM, "The model's window is the New York AM killzone."]
+    - [Daily trend against London, "Against the daily bias London's leg is often a Judas swing."]
+candle: >-
+  A New York candle wicks below London's last low into its gap and closes back above; displacement follows.
+structure: >-
+  London's higher high, a New York pullback that sweeps London's last low, then a shift up.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    M15: Mark London's leg, its gap and its last low.
+    M5: Rest the limit deep in the first gap of the New York shift.
+model:
+  window: The New York AM killzone, 07:00 to 10:00 New York time.
+  timeframes: { bias: D1, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - London displaces up and leaves a gap.
+    - New York runs London's last low into the gap.
+    - A shift follows; rest the limit deep in its first gap.
+    - The target is the external high, at least 2 R away.
+  stop: Below the New York sweep.
+  target: The external high.
+  rr: [2, 4]
+grading:
+  upgrades: ny-pm-continuation
+  requires: [inducement]
+  windows: [ny-am]
+prerequisites: [ny-open-model, a-plus-idm-continuation]
+related: [ny-pm-continuation, ny-open-model, a-plus-idm-continuation, a-plus-judas-swing]
+difficulty: 4
+minutes: 13

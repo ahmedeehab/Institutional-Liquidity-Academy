@@ -1,0 +1,35 @@
+- type: multi-select
+  stem: Which factors make an accumulated pool larger?
+  options:
+    - [a, More touches of the level]
+    - [b, Touches closer together in price]
+    - [c, More time holding the level]
+    - [d, A wider spread between the touches, 'Less equality means a smaller, looser pool.']
+  answer: [a, b, c]
+  explanation: Touches, equality and age are the main weights of the liquidity score.
+  level: understand
+- type: true-false
+  stem: A level that has held five times is stronger support than one that held twice.
+  answer: false
+  explanation: It holds more stops below it, which makes it a better sweep target, not stronger support.
+  level: analyze
+- type: single-choice
+  stem: What does a sweep of a matured sell-side level provide?
+  options:
+    - [a, Enough sellers for a large buyer to fill size at a discount]
+    - [b, Proof of a downtrend, 'A sweep reverses.']
+    - [c, A reason to sell, 'The opposite.']
+    - [d, Nothing; it is noise, 'It is one of the clearest events.']
+  answer: a
+  explanation: The accumulated stops become market sell orders the buyer fills against.
+  level: understand
+- type: single-choice
+  stem: Where should accumulated sell-side ideally sit?
+  options:
+    - [a, In discount of the dealing range]
+    - [b, In premium, 'There it is more often a target.']
+    - [c, Exactly at equilibrium, 'No edge there.']
+    - [d, Anywhere; location does not matter, 'Location matters.']
+  answer: a
+  explanation: Discount location aligns the sweep with the buyer's preference to buy cheap.
+  level: apply

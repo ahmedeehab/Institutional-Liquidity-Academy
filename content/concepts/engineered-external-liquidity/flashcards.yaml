@@ -1,0 +1,7 @@
+- ['External liquidity is...', 'The pools beyond the swing high and low that bound the dealing range.']
+- ['What usually happens at external liquidity?', 'A sweep, then a return toward internal liquidity.']
+- [
+    'When does an external pool break instead?',
+    'When the higher timeframe draws beyond it; closes beyond and a far-side retest confirm.',
+  ]
+- ['Entry after an external sweep?', "The shift's fair value gap, order block or optimal trade entry zone."]

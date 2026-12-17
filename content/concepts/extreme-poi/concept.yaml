@@ -1,0 +1,48 @@
+title: Extreme POI
+noun: extreme POI
+aliases: [extreme point of interest, extreme order block, origin zone]
+domains: [smart-money-concepts, institutional-order-flow, market-structure]
+summary: >-
+  The zone at the origin of the leg, the last one before the move began. When the decisional zone fails and is closed
+  through, the extreme zone is where the leg is defended. The early buyers at the decoy are its fuel. The IDM sweep
+  before it is classified as a sweep.
+rulebookRefs: [classification.sweep, detection.orderBlock, detection.swings]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: defend
+  intentNote: >-
+    The participant who started the leg has its average price at the origin. It lets the decisional zone fail, so the
+    buyers there are stopped out, then defends the origin with the orders their exits supply.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.2, 1], resolution: [1, 4], expansion: [1.8, 3.4] }
+  failures:
+    - [
+        Close through the extreme zone,
+        'Below the origin the leg is invalid; the higher-timeframe structure has turned.',
+      ]
+    - [
+        Decisional zone never fails,
+        'If the decisional zone holds, the extreme zone is not reached and is not the trade.',
+      ]
+    - [No displacement from the origin, 'A slow drift through the zone is acceptance, not defence.']
+candle: >-
+  The decoy is closed through by a full-bodied candle; the tap of the extreme block leaves a wick and the next candle
+  displaces away from it.
+structure: >-
+  The IDM is swept, the decisional zone is tapped and closed through, and the extreme zone at the leg's origin is the
+  pullback's low. The protected low of the leg sits just below it.
+mtf:
+  band: intraday
+  notes:
+    H1: The extreme zone is usually the H1 order block at the origin of the leg.
+    M15: On M15, watch the decisional zone fail first; prepare only after the close through it.
+relationships:
+  conflict: >-
+    The decisional and extreme zones compete. The failure of the first hands the trade to the second; trading both is
+    the conflict to avoid.
+prerequisites: [decisional-poi, inducement-idm]
+related: [decisional-poi, order-block-inducement, engineered-order-blocks, fvg-inducement]
+difficulty: 4
+minutes: 14

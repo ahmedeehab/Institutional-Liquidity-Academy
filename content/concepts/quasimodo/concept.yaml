@@ -1,0 +1,37 @@
+title: Quasimodo (QM)
+noun: quasimodo
+aliases: [QM, QML, quasimodo level, over and under]
+domains: [pattern-recognition, market-manipulation, smart-money-concepts]
+summary: >-
+  A high, a low, a higher high that runs the high, then a lower low that breaks the low. The left shoulder's level, the
+  QM level, is where price is sold on the return. Classified as the hybrid sweep then breakout.
+rulebookRefs: [classification.hybrid, classification.sweep, classification.breakout]
+classification:
+  primary: hybrid
+  hybridSequence: [sweep, breakout]
+  intent: transfer
+  intentNote: >-
+    The higher high runs the buy stops above the left shoulder and fills the participant's selling; the lower low breaks
+    the low and shows control has changed. The return toward the left shoulder's level offers late buyers' orders to the
+    seller.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: high, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [No lower low, 'Without the break of the low, the higher high was continuation, not a quasimodo.']
+    - [Close through the QM level, 'A close above the left shoulder on the return means the sellers are gone.']
+    - [Shallow break, 'A lower low that does not close beyond the low is a grab, not a break.']
+candle: >-
+  The higher high is often a pin bar or an engulfing candle at the top; the lower low is a displacement candle.
+structure: >-
+  Higher high then lower low: a market structure shift. The QM level is the left shoulder's high, between the head and
+  the break.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the left shoulder, the head and the break on H1.
+    M15: Sell the M15 return toward the QM level.
+prerequisites: [market-structure-shift, liquidity-sweeps]
+related: [head-and-shoulders, market-structure-shift, outside-bars, failure-auctions]
+difficulty: 3
+minutes: 12

@@ -1,0 +1,18 @@
+title: Channel lower line reclaimed
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: channel, pattern: channel, side: sell-side, touches: 3, tolerance: 0.15, bars: 56, label: the channel }
+  - take:
+      {
+        id: take,
+        target: channel.low,
+        resolution: reclaim,
+        penetration: [0.3, 0.8],
+        closes: [1, 2],
+        within: 6,
+        label: the channel reclaim,
+      }
+  - displace: { id: shift, direction: up, strength: 2.2 }
+  - retrace: { id: entry, into: order-block, depth: 0.6 }
+  - deliver: { id: target, target: channel.high }

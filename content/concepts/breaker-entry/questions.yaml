@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What turns up-candles into a bearish breaker?
+  options:
+    - [a, A sweep of the high followed by a break of the low before it]
+    - [b, A close above them, 'That keeps them an order block.']
+    - [c, A gap above them, 'Gaps alone do not make a breaker.']
+    - [d, Time, 'Structure makes the breaker.']
+  answer: a
+  explanation: The sweep and the break trap the buyers of those candles.
+  level: understand
+- type: single-choice
+  stem: Which take starts the breaker entry model?
+  options:
+    - [a, The sweep of the high]
+    - [b, The break of the low, 'That is the displacement.']
+    - [c, The return to the breaker, 'That is the entry.']
+    - [d, The target pool, 'That is the delivery.']
+  answer: a
+  explanation: The sweep comes first and sets the class.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: When a fair value gap overlaps the breaker, the setup is the unicorn model.
+  answer: true
+  explanation: The overlap of a breaker and a gap is the unicorn.
+  level: remember
+- type: single-choice
+  stem: Where is the breaker entry placed?
+  options:
+    - [a, "At the breaker's near edge"]
+    - [b, 'At the swept high', 'That is the stop.']
+    - [c, 'At the target', 'That is the exit.']
+    - [d, 'Below the break', 'That is the wrong side.']
+  answer: a
+  explanation: Trapped buyers exit at the edge, where the sell rests.
+  level: apply

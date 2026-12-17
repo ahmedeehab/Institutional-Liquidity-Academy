@@ -1,0 +1,16 @@
+id: advanced
+title: Advanced
+summary: The concept combined with inducement, a stair-stepped delivery and confluence across timeframes, as professionals see it.
+description: |
+  Advanced examples stack the concept with the tools a professional uses alongside it: inducement before the main pool, an internal pool taken before the external target, overlapping arrays where the best entry is the one aligned with the higher timeframe, and a delivery that pauses at each pool.
+
+  Read them as a full trade narrative: context, liquidity, manipulation, confirmation, entry, management and delivery.
+modifier:
+  archetype: advanced
+  noise: { wickMultiplier: 1.2, bodyJitterAtr: 0.05 }
+  extraInducements: 1
+  extraLiquidityTargets: 1
+  failConfirmation: false
+  trapOppositeSide: false
+  overlappingZones: true
+  timeframeDepth: 2

@@ -1,0 +1,4 @@
+- ['Liquidity migration?', 'Pools moving with the trend as traders trail their stops.']
+- ['Usual class of a migrated-pool take?', 'Reclaim: closes through, then back on the trend side.']
+- ['What invalidates the defence?', 'No reclaim in the window, or the previous migrated pool breaking too.']
+- ['Trailing-stop advice?', 'Not just behind the swing: that is where the next pool gathers.']

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Why does liquidity migrate in a trend?
+  options:
+    - [a, Traders trail their stops behind each new swing]
+    - [b, Brokers move the stops, 'Traders place them.']
+    - [c, Volume shifts sessions, 'Not the mechanism.']
+    - [d, Old pools disappear on their own, 'They remain until taken.']
+  answer: a
+  explanation: Each new swing becomes the next stop location, so the pool follows the trend.
+  level: understand
+- type: single-choice
+  stem: How is the newest migrated pool usually taken?
+  options:
+    - [a, By a reclaim that defends the trend]
+    - [b, By a breakout that reverses the trend, 'Only if the reclaim fails.']
+    - [c, By a sweep at the trend's extreme, 'Wrong side of the trend.']
+    - [d, It is never taken, 'It is taken often.']
+  answer: a
+  explanation: A close through it and a return within the window defend the trend.
+  level: understand
+  classification: reclaim
+- type: true-false
+  stem: Trailing your own stop just behind each new swing protects you from migration.
+  answer: false
+  explanation: It puts your stop in the next migrated pool.
+  level: apply
+- type: single-choice
+  stem: What invalidates a migration reclaim?
+  options:
+    - [a, A close through the previous migrated pool as well]
+    - [b, A retest of the reclaimed level that holds, 'That confirms it.']
+    - [c, A new higher high, 'That confirms the trend.']
+    - [d, A grab of an internal swing, 'That supports continuation.']
+  answer: a
+  explanation: When older defence lines also break, the trend has changed.
+  level: evaluate

@@ -1,0 +1,49 @@
+title: London Open Model
+noun: London open model
+aliases: [London killzone model, London Judas model, 02-05 model]
+domains: [session-behavior, ict-concepts, trade-execution]
+summary: >-
+  Between 02:00 and 05:00 New York time, London runs one side of the Asian range against the daily bias, shifts, and
+  the entry is the gap of the shift, targeting the other side of Asia. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    London opens with the liquidity Asia lacked. Running the Asian side against the bias fills the day's orders against
+    overnight stops, and the shift after it starts the London leg.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Run with the bias, 'A London run in the direction of the daily bias is continuation.']
+    - [No shift, 'A run without a structure shift leaves no entry.']
+    - [Asian range too wide, 'An Asian range wider than about 1.5 daily ATR fractions leaves little room.']
+candle: >-
+  A London-open candle wicks beyond the Asian range and closes back inside; displacement through the Asian midpoint
+  follows.
+structure: >-
+  Asian range, London run of one side, shift back through the range: the run is the London low of the day.
+mtf:
+  band: intraday
+  notes:
+    H4: Read the daily bias and the draw.
+    M15: Mark the Asian range; trade the gap of the shift after the London run.
+model:
+  window: The London open killzone, 02:00 to 05:00 New York time.
+  timeframes: { bias: H4, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - The daily bias is known.
+    - Mark the Asian high and low.
+    - London runs the side against the bias and closes back inside.
+    - A shift leaves a gap; a limit at its midpoint, the stop beyond the run.
+    - The target is the other side of the Asian range.
+  stop: Beyond the London run's extreme.
+  target: The other side of the Asian range, then the prior day's extreme.
+  rr: [2, 4]
+prerequisites: [engineered-session-liquidity, ict-2022-model]
+related: [session-inducement, engineered-session-liquidity, ny-open-model, power-of-three-daily]
+difficulty: 3
+minutes: 12

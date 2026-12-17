@@ -1,0 +1,21 @@
+id: session-transition
+title: Session transition
+summary: Handover windows between Asia, London and New York, where one session's extreme becomes the next session's target.
+description: |
+  Session transitions are the handovers: Asia into London around midnight to 02:00 New York time, and London into New York from 07:00 to 08:30. Participation changes hands, and the new session often begins by testing the extreme the previous session left behind.
+
+  London's high or low is the classic target of early New York; Asia's range is the target of London. Transitions produce false starts — a move that looks like continuation of the old session's direction, then stalls as the new session's order flow arrives.
+teachingNotes: |
+  - Mark the outgoing session's high and low before the handover window opens.
+  - A sweep of the London extreme during the London-to-New York handover, followed by displacement, is a common New York reversal.
+  - Avoid reading direction from the quiet minutes before the handover; volume changes the picture quickly.
+overlay:
+  condition: session-transition
+  regimeWeights: { trend-up: 1, trend-down: 1 }
+  volatility: { multiplier: 1, clustering: 0.5, atrPercentile: null }
+  trendEfficiency: [0.25, 0.5]
+  news: []
+  sessionEmphasis: [london-to-ny, asia-to-london]
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1

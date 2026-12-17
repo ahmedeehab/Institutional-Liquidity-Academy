@@ -1,0 +1,4 @@
+- ['Unicorn?', 'The overlap of a breaker block and the fair value gap of the break, after a sweep.']
+- ['Entry?', 'A limit at the near edge of the overlap.']
+- ['Stop?', 'Beyond the swept extreme.']
+- ['Not a unicorn when…', '…the breaker and the gap do not overlap.']

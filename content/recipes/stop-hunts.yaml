@@ -1,0 +1,28 @@
+title: Swing low hunted at the New York open
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-low,
+        side: sell-side,
+        tier: external,
+        touches: 1,
+        bars: 36,
+        tf: M5,
+        label: the obvious low,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        tf: M5,
+        session: ny-am+35,
+        penetration: [0.4, 0.9],
+        label: the stop hunt,
+      }
+  - displace: { id: shift, direction: up, strength: 2.8, tf: M5 }
+  - retrace: { id: entry, into: fvg, depth: 0.5, tf: M5 }
+  - deliver: { id: target, target: swing-high, tf: M5 }

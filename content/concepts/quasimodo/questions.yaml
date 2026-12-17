@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is the QM level of a bearish quasimodo?
+  options:
+    - [a, "The left shoulder's high"]
+    - [b, The higher high, 'That is the head.']
+    - [c, The lower low, 'That is the break.']
+    - [d, The neckline, 'That is a head and shoulders level.']
+  answer: a
+  explanation: The return is sold at or below the left shoulder's high.
+  level: remember
+- type: single-choice
+  stem: In what order do the swings of a bearish quasimodo form?
+  options:
+    - [a, 'High, low, higher high, lower low']
+    - [b, 'High, higher high, low', 'The lower low is missing.']
+    - [c, 'Low, high, lower low', 'That is a different sequence.']
+    - [d, 'Three equal highs', 'That is a triple top.']
+  answer: a
+  explanation: The higher high sweeps; the lower low breaks.
+  level: understand
+- type: true-false
+  stem: A lower low that only wicks below the low completes a quasimodo.
+  answer: false
+  explanation: The low must be closed beyond; a wick only is a grab.
+  level: understand
+- type: single-choice
+  stem: Price runs 0.3 ATR above the left shoulder, then closes 0.5 ATR below the low. How is the sequence classified?
+  options:
+    - [a, Hybrid sweep → breakout]
+    - [b, A sweep, 'The low was broken with a close.']
+    - [c, A breakout, 'The high was swept first.']
+    - [d, A reclaim, 'Nothing closed back.']
+  answer: a
+  explanation: A sweep of the high, then a close beyond the low, in that order.
+  level: apply
+  classification: hybrid

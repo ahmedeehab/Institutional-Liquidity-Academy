@@ -1,0 +1,40 @@
+- type: single-choice
+  stem: What is the order of events in an engineered inducement?
+  options:
+    - [a, 'Grab the inducement, then sweep the real level']
+    - [
+        b,
+        'Sweep the real level, then grab the inducement',
+        'The inducement sits in front of the level, so it goes first.',
+      ]
+    - [c, Break the inducement and continue, 'That is continuation, not inducement.']
+    - [d, Reclaim the real level, 'Not the defining sequence.']
+  answer: a
+  explanation: The minor pool in front of the level is taken first, then the real level is swept.
+  level: remember
+  classification: hybrid
+- type: true-false
+  stem: The best entry in an inducement setup is at the inducement pool itself.
+  answer: false
+  explanation: Entering at the inducement is exactly what the setup traps. Enter after the real sweep and shift.
+  level: apply
+- type: single-choice
+  stem: How far in front of the real level does an inducement pool usually sit?
+  options:
+    - [a, Within about 1 ATR]
+    - [b, More than 3 ATR away, 'Too far to trap the same traders.']
+    - [c, Exactly at the level, 'Then it would be the level.']
+    - [d, On the other side of the range, 'That is the target side.']
+  answer: a
+  explanation: Close enough that traders anticipating the level act on it first.
+  level: understand
+- type: single-choice
+  stem: Price grabs the inducement and reverses without reaching the real level. What should you conclude?
+  options:
+    - [a, The setup is incomplete; the real level is still a target]
+    - [b, The reversal is confirmed, 'Only the inducement was taken.']
+    - [c, The level is broken, 'Nothing reached the level.']
+    - [d, Enter immediately, 'Without the real sweep there is no setup.']
+  answer: a
+  explanation: Without the sweep of the real level the trapped traders are not yet in place.
+  level: evaluate

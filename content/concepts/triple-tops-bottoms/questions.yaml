@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does the third top of a triple top do?
+  options:
+    - [a, Runs the stops above the first two tops and fails]
+    - [b, Confirms resistance without touching the highs, 'It runs them.']
+    - [c, Breaks out, 'It closes back below.']
+    - [d, Builds the neckline, 'The neckline is between the first two tops.']
+  answer: a
+  explanation: Two equal tops are a pool, and the third top sweeps it.
+  level: understand
+- type: single-choice
+  stem: How level must the first two tops be under the house rule?
+  options:
+    - [a, Within about 0.2 ATR]
+    - [b, Exactly equal, 'Equal highs allow a tolerance.']
+    - [c, Within 2 ATR, 'That is too loose.']
+    - [d, It does not matter, 'Level tops are what make the pool.']
+  answer: a
+  explanation: The equal-levels tolerance is about 0.2 ATR.
+  level: remember
+- type: true-false
+  stem: The first target of a triple top is the neckline.
+  answer: true
+  explanation: The neckline is the nearest opposite pool inside the range.
+  level: understand
+- type: single-choice
+  stem: The third top wicks 0.3 ATR above the equal highs and closes back below. How is it classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close above.']
+    - [c, A grab, 'The equal highs are external and the move reverses.']
+    - [d, A reclaim, 'There was no close above first.']
+  answer: a
+  explanation: External, wick only, back inside and reversing is the sweep profile.
+  level: apply
+  classification: sweep

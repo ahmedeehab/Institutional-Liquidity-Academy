@@ -1,0 +1,6 @@
+id: engineered-liquidity
+title: Engineered liquidity
+order: 5
+icon: concept
+description: >-
+  The fifteen pool types the framework names, from equal highs to session ranges, and how each one is built, protected and finally taken.

@@ -1,0 +1,4 @@
+- ['BPR entry?', "A limit at the midpoint of the overlap of the breakdown's and the reclaim's gaps."]
+- ['House class?', 'A reclaim.']
+- ['Stop?', "Below the breakdown's low."]
+- ['Not a BPR when…', '…the two gaps do not overlap.']

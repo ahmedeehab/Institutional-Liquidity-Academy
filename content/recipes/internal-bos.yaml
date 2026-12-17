@@ -1,0 +1,10 @@
+title: A close above an internal high inside the leg, retested and held
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: internal, label: the internal high }
+  - take: { id: ibos, target: high, resolution: breakout, label: the internal break of structure }
+  - displace: { id: expansion, direction: up, strength: 1.8, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

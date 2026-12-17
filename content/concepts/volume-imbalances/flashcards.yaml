@@ -1,0 +1,4 @@
+- ['Volume imbalance?', 'Consecutive candle bodies do not touch, but their wicks overlap.']
+- ['VI vs FVG?', 'In a VI the wicks overlap; in an FVG they do not.']
+- ['Where do VIs form?', 'Inside displacement, especially in index futures.']
+- ['VI entry?', 'Its edge or midpoint on the first return.']

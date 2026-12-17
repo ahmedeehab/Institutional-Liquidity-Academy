@@ -1,0 +1,39 @@
+title: False Break of Structure
+noun: false break
+aliases: [fake BOS, BOS trap, failed BOS, BOS inducement]
+domains: [market-structure, market-manipulation, smart-money-concepts]
+summary: >-
+  A candle closes beyond the swing high, which breakout traders read as continuation. Then price closes back below and
+  the retest from below holds. The break was the inducement: its buy stops and entries fund the reversal. Classified
+  as a reclaim.
+rulebookRefs: [classification.reclaim, classification.breakout, detection.swings]
+classification:
+  primary: reclaim
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    A close beyond an obvious high triggers breakout buys and short-covering stops at once. That buying is exactly the
+    liquidity a large seller needs; when it is absorbed, price closes back inside and the breakout traders become the
+    fuel for the decline.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.8], resolution: [1, 4], expansion: [1.5, 3] }
+  failures:
+    - [Acceptance beyond, 'Three or more closes beyond the high that hold a retest make it a real break.']
+    - [No close back inside, 'Without the close back below, the break stands; it is a breakout.']
+    - [Retest from below fails, 'A close back above after the reclaim restores the break.']
+candle: >-
+  One or two small-bodied candles close just beyond the high, often with upper wicks; the candle that closes back
+  inside is larger and frequently engulfs them.
+structure: >-
+  The close beyond the swing high is labelled a BOS when it prints and invalidated when price closes back inside. The
+  swing high becomes a deviation; the next lower low is the real shift.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 swing high and whether the higher timeframe draws above or below it.
+    M15: Count the M15 closes beyond the high; a close back inside within a few bars is the reclaim.
+prerequisites: [break-of-structure, liquidity-reclaims]
+related: [false-breakouts, break-of-structure, fake-choch, liquidity-reclaims]
+difficulty: 3
+minutes: 12

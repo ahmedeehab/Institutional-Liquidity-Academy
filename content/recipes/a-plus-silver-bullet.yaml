@@ -1,0 +1,29 @@
+title: Between 10:00 and 11:00 the morning's equal lows are swept with the daily trend, and the first gap is bought deep
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      {
+        id: pullback,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 30,
+        label: the morning sell-off into discount,
+      }
+  - build:
+      { id: pool, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 30, label: the morning lows }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        session: silver-bullet-am+5,
+        penetration: [0.15, 0.5],
+        label: the sweep inside the window,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first, label: the silver bullet gap }
+  - deliver: { id: target, target: swing-high }

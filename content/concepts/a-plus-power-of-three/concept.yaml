@@ -1,0 +1,54 @@
+title: A+ Power of Three
+noun: A+ power of three
+aliases: [A+ AMD day, daily power of three with bias, accumulation manipulation distribution A+]
+domains: [session-behavior, ict-concepts, institutional-delivery-models]
+summary: >-
+  The daily power of three with every A+ gate: the day accumulates near the open, London manipulates through the equal
+  lows against the daily trend, and the distribution's first gap is bought deep. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    A day that closes with the daily trend needs counterparties at the other extreme. The manipulation through the equal
+    lows near the open fills the day's buying against early sellers; the distribution delivers it.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [Manipulation with the bias, 'A London run in the bias direction is the distribution starting early.']
+    - [Expansion through the draw, 'An expansion that runs through the external high leaves no draw ahead.']
+    - [Take outside London, "The model's window is the London killzone."]
+candle: >-
+  The daily candle forms a wick beyond the open and a body in the trend's direction; on M15 the manipulation closes back
+  through the equal lows.
+structure: >-
+  Equal lows near the open, swept in London, then a shift up: the manipulation is the low of the day.
+mtf:
+  band: intraday
+  notes:
+    D1: Read the daily trend; the day's candle should close with it.
+    M15: Mark the midnight open and the equal lows near it.
+    M5: After the manipulation, enter deep in the first gap.
+model:
+  window: The London killzone for the manipulation.
+  timeframes: { bias: D1, setup: H1, entry: M15 }
+  entry: limit
+  checklist:
+    - Daily closes have moved with the trend over the last ten days.
+    - Equal lows form near the open.
+    - London runs them and closes back above.
+    - Displacement leaves a gap; rest the limit deep in the first gap.
+    - The target is the external high, at least 2 R away.
+  stop: Below the manipulation low.
+  target: The external high, the day's distribution.
+  rr: [2, 5]
+grading:
+  upgrades: power-of-three-daily
+  requires: []
+  windows: [london]
+prerequisites: [power-of-three-daily, a-plus-judas-swing]
+related: [power-of-three-daily, a-plus-judas-swing, a-plus-market-maker-reversal, dealing-ranges]
+difficulty: 4
+minutes: 13

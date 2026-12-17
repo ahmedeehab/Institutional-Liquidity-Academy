@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: How are channel lines usually taken?
+  options:
+    - [a, 'By a reclaim: closes outside the line, then a return inside that holds']
+    - [b, By a clean breakout, 'Breakouts happen, but the usual case is a reclaim.']
+    - [c, By a grab of the midline, 'The midline is not a pool.']
+    - [d, They are never taken, 'Every line with stops behind it is eventually taken.']
+  answer: a
+  explanation: Breakout traders enter on the close outside; the return inside traps them and fuels the move across.
+  level: understand
+  classification: reclaim
+- type: true-false
+  stem: After a reclaim of a channel's lower line, a new close below the line invalidates the trade.
+  answer: true
+  explanation: A second close outside after the reclaim shows acceptance below; the channel has broken.
+  level: apply
+- type: single-choice
+  stem: Why does a reclaim need a deeper stop than a sweep?
+  options:
+    - [a, 'Price traded and closed beyond the line before returning, so the extreme is further away']
+    - [b, Reclaims always happen on higher timeframes, 'Timeframe does not decide this.']
+    - [c, The rulebook requires double stops for reclaims, 'There is no such rule.']
+    - [d, Channels are more volatile, 'Not necessarily.']
+  answer: a
+  explanation: The stop belongs beyond the extreme reached outside, which is deeper than a sweep wick.
+  level: understand
+- type: single-choice
+  stem: A rising channel sits inside a falling daily trend. What is a reclaim of its lower line most likely to be?
+  options:
+    - [a, A short-lived bounce inside a bear flag]
+    - [b, The start of a new uptrend, 'The higher timeframe disagrees.']
+    - [c, An accumulation campaign, 'That needs a range in discount and a sweep.']
+    - [d, A liquidity void, 'Unrelated.']
+  answer: a
+  explanation: A counter-trend channel is a flag; its lower line tends to break with the higher-timeframe trend.
+  level: evaluate

@@ -1,0 +1,7 @@
+- [
+    'Breakout: four tests?',
+    'Closes beyond, displacement, no close back inside within the window, far-side retest holds.',
+  ]
+- ['Breakout entry?', "The far-side retest or the breakout candle's fair value gap."]
+- ['Main filter for breakouts?', 'The higher-timeframe draw must lie beyond the level.']
+- ['Breakout vs reclaim?', 'Both close beyond; the breakout stays out, the reclaim returns inside within the window.']

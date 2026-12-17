@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Which part of a candle is a bearish rejection block?
+  options:
+    - [a, 'The upper wick, from the higher body edge to the high']
+    - [b, The whole candle, 'Only the wick.']
+    - [c, The body, 'The body is the order block idea, not the rejection block.']
+    - [d, The lower wick, 'That is the bullish case.']
+  answer: a
+  explanation: The wick that swept the high and was rejected is the block.
+  level: remember
+- type: true-false
+  stem: Any long wick is a rejection block.
+  answer: false
+  explanation: The wick must have taken a pool, and it must be large enough to matter.
+  level: understand
+- type: single-choice
+  stem: Where is the stop for a bearish rejection block?
+  options:
+    - [a, "Above the wick's high"]
+    - [b, "At the body's edge", 'That is the entry.']
+    - [c, "Below the candle's low", 'Wrong side for a short.']
+    - [d, At the swing that was swept, 'The wick went beyond it.']
+  answer: a
+  explanation: Beyond the wick's extreme, the rejecting orders are gone.
+  level: apply
+- type: single-choice
+  stem: A candle wicks 0.4 ATR above a swing high and closes back below it. How is the wick classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close above.']
+    - [c, A grab, 'The high is external and the move reverses.']
+    - [d, A reclaim, 'There was no close above first.']
+  answer: a
+  explanation: External, wick only, back inside and reversing is the sweep profile.
+  level: apply
+  classification: sweep

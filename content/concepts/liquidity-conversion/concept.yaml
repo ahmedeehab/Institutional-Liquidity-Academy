@@ -1,0 +1,38 @@
+title: Liquidity Conversion
+noun: converted level
+aliases: [role reversal, polarity flip]
+domains: [liquidity-engineering, market-structure, trade-execution]
+summary: >-
+  A pool that is broken and accepted converts into a reference for the other side: old resistance becomes support. The
+  far-side retest is where the conversion is defended and the move continues.
+rulebookRefs: [classification.breakout]
+classification:
+  primary: breakout
+  intent: defend
+  intentNote: >-
+    Once the orders at a level are absorbed and price is accepted beyond it, the participants who bought the break defend
+    the level on the retest. The pool has converted from target to support.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Retest closes back through,
+        'A close back inside on the retest means the level never converted; it was a false breakout.',
+      ]
+    - [Multiple retests, 'Each retest uses up the defence; a third visit often fails.']
+    - [Conversion against the draw, 'A level converted against the higher-timeframe draw is defended weakly.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the broken level and the higher-timeframe draw beyond it.
+    M15: >-
+      Read the far-side retest: a wick back to the level, no close through it, and a close away from it.
+relationships:
+  chaining: >-
+    The H1 breakout converts the level; the M5 retest of it is the execution.
+prerequisites: [liquidity-breakouts]
+related: [liquidity-breakouts, engineered-breakers, engineered-inverse-fair-value-gaps, liquidity-delivery]
+difficulty: 3
+minutes: 12

@@ -1,0 +1,46 @@
+title: Propulsion Blocks
+noun: propulsion block
+aliases: [PB, propulsion candle, block within a block]
+domains: [ict-concepts, institutional-delivery-models, smart-money-concepts]
+summary: >-
+  The candle that traded into an order block and propelled price out of it. It becomes a smaller block of its own, and
+  on the next return price should hold it above its midpoint. Classified as the grab the return makes inside it.
+rulebookRefs: [detection.orderBlock, classification.grab]
+classification:
+  primary: grab
+  intent: defend
+  intentNote: >-
+    The participant who defended the order block did it with the propulsion candle. On the next return they defend that
+    candle rather than the whole block, so price holds higher, and the stops of traders expecting a deeper return are
+    grabbed inside it.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.05, 0.3], resolution: [1, 3], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Close through the midpoint,
+        "A body close beyond the propulsion block's midpoint means it is not being defended; the original order block is next.",
+      ]
+    - [
+        No propulsion,
+        'If the tapping candle is not followed by a leg out of the block, it is just a candle inside an order block.',
+      ]
+    - [
+        Order block already failed,
+        'A propulsion block inside an order block that has been closed through means nothing.',
+      ]
+candle: >-
+  A candle trades into a bullish order block and closes up; the next candles leave with displacement. On the return, a
+  candle wicks into the propulsion candle and closes above its midpoint.
+structure: >-
+  The order block holds the first return and the propulsion block the second, at a higher low: a stair-step of
+  defended levels.
+mtf:
+  band: intraday
+  notes:
+    H1: The H1 order block is the zone; the propulsion candle inside it is the refined level.
+    M15: Mark the propulsion candle and its midpoint; the grab inside it is the trigger.
+prerequisites: [engineered-order-blocks, displacement]
+related: [engineered-order-blocks, engineered-breakers, rejection-blocks, consequent-encroachment]
+difficulty: 3
+minutes: 12

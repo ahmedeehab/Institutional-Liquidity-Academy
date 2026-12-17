@@ -1,0 +1,27 @@
+title: Equal lows swept, delivered to equal highs
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: destination,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: external,
+        touches: 3,
+        bars: 36,
+        label: the destination,
+      }
+  - build: { id: source, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 28, label: the source }
+  - take:
+      {
+        id: take,
+        target: source,
+        resolution: sweep,
+        session: london+30,
+        penetration: [0.2, 0.6],
+        label: the source sweep,
+      }
+  - displace: { id: shift, direction: up, strength: 1.8 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: destination, bars: 28 }

@@ -1,0 +1,28 @@
+title: The H1 draw, the M15 structure and the run all point the same way
+orientation: follow-condition
+instrument: fx-major
+htf: with
+structure: true
+events:
+  - build:
+      {
+        id: low,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        label: the low against the aligned draw,
+      }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the run against the draw,
+      }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high, which: strongest, label: the aligned draw }

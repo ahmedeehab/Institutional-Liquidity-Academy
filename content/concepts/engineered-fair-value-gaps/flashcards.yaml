@@ -1,0 +1,4 @@
+- ['Fair value gap?', 'A three-candle gap where candles 1 and 3 do not overlap; at least 0.1 ATR.']
+- ['Engineered FVG?', 'One left by the displacement after a liquidity take.']
+- ['FVG entry reference?', 'The 50 percent level (consequent encroachment).']
+- ['FVG invalidation?', 'A body closing through its far side.']

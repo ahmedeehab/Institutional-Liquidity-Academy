@@ -1,0 +1,16 @@
+title: Price compresses into a tightening wedge, runs its lower line, then expands
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: cp, pattern: wedge, side: sell-side, bars: 40, label: the compression }
+  - take:
+      {
+        id: take,
+        target: cp.lower,
+        resolution: sweep,
+        session: ny-am+30,
+        label: the run of the compression's lower line,
+      }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: cp.upper, label: the compression highs }

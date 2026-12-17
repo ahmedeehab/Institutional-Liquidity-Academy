@@ -1,0 +1,35 @@
+title: Engineered Mitigation Blocks
+noun: mitigation block
+aliases: [failure swing block, mitigation zone]
+domains: [smart-money-concepts, ict-concepts, market-structure]
+summary: >-
+  A failure swing that never takes liquidity: price fails to make a new high, then breaks the last low. The last up-candle
+  of the failed swing becomes a mitigation block, where trapped buyers exit on the return.
+rulebookRefs: [detection.orderBlock, classification.breakout]
+classification:
+  primary: breakout
+  intent: rebalance
+  intentNote: >-
+    Buyers from the failed swing are under water once the low breaks. When price returns to where they bought, they exit
+    at break-even: they mitigate their losses, and that supply caps the retrace.
+  probability: moderate
+  reliability: low
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [The low is not broken with displacement, 'A slow break traps few buyers; the block is weak.']
+    - [Close back through the block, 'A body close through it ends the read.']
+    - [A sweep happened first, 'If the high was swept before the break, it is a breaker; read it as one.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Identify the failure swing: a lower high that did not reach the previous high's liquidity.
+    M15: >-
+      Read the break of the low and the return into the block from below.
+relationships:
+  conflict: >-
+    A mitigation block against the higher-timeframe draw is a pause point only; expect the break to be retraced further.
+prerequisites: [engineered-order-blocks, liquidity-breakouts]
+related: [engineered-breakers, engineered-order-blocks, engineered-reaction-points, liquidity-conversion]
+difficulty: 4
+minutes: 12

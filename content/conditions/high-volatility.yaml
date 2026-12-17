@@ -1,0 +1,21 @@
+id: high-volatility
+title: High volatility
+summary: ATR above its 80th percentile with directional potential; penetrations are deep, resolutions fast and targets far.
+description: |
+  High volatility is an ATR above the 80th percentile of its recent history. Unlike a volatile whipsaw, it can be directional: legs are long, external pools are reached in hours instead of days, and displacement candles leave wide fair value gaps.
+
+  Engineered liquidity behaves the same way, scaled up. Penetrations beyond pools are deeper in price but similar in ATR, the time from take to displacement shrinks, and retracements into arrays are faster and shallower. Slippage and spread widen, so the cost of being wrong grows.
+teachingNotes: |
+  - Keep thinking in ATR: a 0.6 ATR sweep is the same event at any volatility, only larger in price.
+  - Expect retracements to stop at the first array; waiting for a deep fill often means missing the move.
+  - Cut position size so that the wider stop risks the same amount.
+overlay:
+  condition: high-volatility
+  regimeWeights: { trend-up: 1, trend-down: 1 }
+  volatility: { multiplier: 1.7, clustering: 0.7, atrPercentile: [80, 98] }
+  trendEfficiency: [0.3, 0.55]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1.6

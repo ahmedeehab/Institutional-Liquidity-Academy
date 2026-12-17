@@ -1,0 +1,38 @@
+title: Liquidity Generation
+noun: generated pool
+aliases: [pool generation, new liquidity]
+domains: [liquidity-engineering, market-structure, institutional-delivery-models]
+summary: >-
+  Every move generates new liquidity: each pullback leaves a swing, and stops gather behind it. Price later grabs those
+  freshly generated pools to refuel before continuing.
+rulebookRefs: [detection.swings, classification.grab]
+classification:
+  primary: grab
+  intent: induce
+  intentNote: >-
+    Fresh swings invite fresh positions: traders join the move after each pullback and place stops behind the new swing.
+    Those stops are liquidity the move itself created, and a grab of them refuels the next leg.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 2], expansion: [1, 2.5] }
+  failures:
+    - [Generated pool taken by a close, "If the new swing is closed through, the leg's structure is broken."]
+    - [
+        Generation stops,
+        'When pullbacks stop forming new swings, the move is ending; generated pools turn into targets for a reversal.',
+      ]
+    - [Pool too young, 'A swing only a few bars old has collected few stops; its grab gives little fuel.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Count how many new swings the current leg has generated; three or more mature legs often end soon.
+    M15: >-
+      Mark each new pullback low (or high) as it forms; the stops behind the most recent one are the next grab.
+relationships:
+  chaining: >-
+    The pool generated on H1 by a pullback becomes the M15 grab that restarts the H1 leg.
+prerequisites: [engineered-internal-liquidity]
+related: [liquidity-grabs, engineered-internal-liquidity, liquidity-migration, liquidity-manufacturing]
+difficulty: 2
+minutes: 12

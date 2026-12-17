@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What marks algorithmic inducement apart from other inducement?
+  options:
+    - [a, 'It happens inside a macro time window, against the draw']
+    - [b, It is always a large move, The run is small.]
+    - [c, It needs a news release, 'Time, not news.']
+    - [d, It only happens on the daily chart, It is an intraday concept.]
+  answer: a
+  explanation: The clock marks it.
+  level: remember
+- type: single-choice
+  stem: At 09:52 minor equal lows under a rising market are run, and at 10:06 price shifts up. What is it?
+  options:
+    - [a, 'Algorithmic inducement: a timed run against the draw']
+    - [b, The start of a decline, The shift is up.]
+    - [c, A failed silver bullet, Nothing failed.]
+    - [d, Random noise, Timed and against the draw.]
+  answer: a
+  explanation: Run inside the window, shift toward the draw.
+  level: apply
+- type: true-false
+  stem: A run inside a macro window in the direction of the draw is inducement.
+  answer: false
+  explanation: Runs toward the draw are delivery; inducement runs against it.
+  level: understand
+- type: single-choice
+  stem: The run continues well past 10:10 without a shift. What now?
+  options:
+    - [a, 'It was delivery, not inducement: stand aside']
+    - [b, Add to the long, The read failed.]
+    - [c, Wait for the next day, Reassess now.]
+    - [d, Widen the stop, Never widen a stop to rescue a read.]
+  answer: a
+  explanation: No shift after the window invalidates it.
+  level: apply

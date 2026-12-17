@@ -1,0 +1,8 @@
+title: A fair value gap respected at its midpoint
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: leg, direction: up, strength: 2.6, break: external, label: the displacement }
+  - retrace: { id: ce, into: fvg, depth: 0.45, label: the return to the gap's midpoint }
+  - take: { id: grab, target: fresh-low, resolution: grab, label: the grab at consequent encroachment }
+  - deliver: { id: target, target: swing-high }

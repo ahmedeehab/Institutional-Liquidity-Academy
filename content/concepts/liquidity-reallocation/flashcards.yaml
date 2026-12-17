@@ -1,0 +1,4 @@
+- ['Liquidity reallocation?', A failed break is reclaimed and the delivery retargets the opposite pool.]
+- ['Reallocation vs sweep?', A reallocation closes beyond the level first; a sweep never does.]
+- ['Fuel for the new draw?', The stops of the traders trapped by the failed break.]
+- ['Reallocation entry?', The order block or gap of the reclaim leg.]

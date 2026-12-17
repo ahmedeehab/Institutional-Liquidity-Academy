@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: Where is the limit in an order block entry?
+  options:
+    - [a, "At the block's mean threshold, 50% of its body"]
+    - [b, "At the block's high", 'That is the edge.']
+    - [c, 'Below the block', 'That is the stop.']
+    - [d, "At the displacement's high", 'That is the first target area.']
+  answer: a
+  explanation: The mean threshold is the line the block defends.
+  level: remember
+- type: single-choice
+  stem: Which take comes before the displacement in this model?
+  options:
+    - [a, A sweep of a pool]
+    - [b, A breakout, 'The displacement is the break.']
+    - [c, A reclaim, 'The model starts from a sweep.']
+    - [d, A grab, 'A grab is internal.']
+  answer: a
+  explanation: The sweep fills the first orders before the displacement.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: Equal lows just below the order block make it more reliable.
+  answer: false
+  explanation: Liquidity behind a block makes it a likely decoy.
+  level: evaluate
+- type: single-choice
+  stem: A body closes below the block's mean threshold. What do you do?
+  options:
+    - [a, Exit or stand aside; the block's orders are gone]
+    - [b, Add, 'The block failed its test.']
+    - [c, Move the stop wider, 'The premise is broken.']
+    - [d, Nothing, 'The close is the invalidation.']
+  answer: a
+  explanation: Closing below the mean threshold invalidates the block.
+  level: evaluate

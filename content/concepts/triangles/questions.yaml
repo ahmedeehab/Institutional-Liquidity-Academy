@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes an ascending triangle?
+  options:
+    - [a, Equal highs on a flat top with rising lows closing in]
+    - [b, Rising highs and rising lows, 'That is a wedge or a channel.']
+    - [c, Falling highs and rising lows only, 'That is a symmetrical triangle.']
+    - [d, Three equal lows, 'That is a triple bottom.']
+  answer: a
+  explanation: The flat top holds the pool; the rising lows show the buyer.
+  level: remember
+- type: single-choice
+  stem: Where do stops pile up in an ascending triangle?
+  options:
+    - [a, Above the flat top]
+    - [b, At the apex, 'The apex is a point in time.']
+    - [c, Inside the triangle, 'Stops rest beyond the levels.']
+    - [d, Nowhere, 'Each test adds stops above the flat top.']
+  answer: a
+  explanation: Every test of the flat top adds buy stops above it.
+  level: understand
+- type: true-false
+  stem: A wick through the flat side that closes back inside is the breakout.
+  answer: false
+  explanation: A wick that closes back is a sweep; the breakout needs a close and a holding retest.
+  level: understand
+- type: single-choice
+  stem: A candle closes 0.5 ATR above the flat top and the retest holds. How is it classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It stayed beyond.']
+  answer: a
+  explanation: A close beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

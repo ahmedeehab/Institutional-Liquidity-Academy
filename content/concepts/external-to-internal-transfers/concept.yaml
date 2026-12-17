@@ -1,0 +1,43 @@
+title: External-to-Internal Transfers
+noun: external-to-internal leg
+aliases: [ERL to IRL, external to internal range liquidity]
+domains: [institutional-delivery-models, liquidity-engineering, ict-concepts]
+summary: >-
+  After price sweeps external liquidity at the range edge, it returns inside to rebalance internal liquidity: the fair
+  value gaps and minor swings it skipped on the way out. The external sweep is the trigger; the internal pool is the target.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: rebalance
+  intentNote: >-
+    The run to the external pool left imbalances behind. Once the external orders are used, price returns to fill the
+    side that was skipped, rebalancing the leg before the next transfer.
+  probability: moderate
+  reliability: high
+  volatility: { regime: any, penetration: [0.1, 0.8], resolution: [1, 4], expansion: [1, 3] }
+  failures:
+    - [
+        External pool accepted,
+        'Closes beyond the external pool with a holding retest turn the sweep into a breakout; no return inside.',
+      ]
+    - [Nothing left to rebalance, 'If the leg out was overlapping and left no gaps, the return has no internal target.']
+    - [
+        Higher timeframe still drawing out,
+        'If the next timeframe up draws beyond the pool, the return inside is shallow.',
+      ]
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Confirm the external pool is the end of the higher-timeframe leg, not a waypoint.
+    M15: >-
+      List the internal targets the leg out left behind: fair value gaps first, then minor swings.
+relationships:
+  chaining: >-
+    External to internal, then internal to external: the return inside ends at an internal pool, which launches the
+    next transfer.
+prerequisites: [engineered-external-liquidity, engineered-internal-liquidity]
+related:
+  [internal-to-external-transfers, engineered-external-liquidity, delivery-imbalances, engineered-fair-value-gaps]
+difficulty: 3
+minutes: 12

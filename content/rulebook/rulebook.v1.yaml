@@ -1,0 +1,85 @@
+# House definitions (Blueprint §13.3). Every lesson, quiz, detector and the scenario QA read these numbers,
+# so the words a lesson uses and the thresholds the engine applies cannot drift apart.
+version: 1.0.0
+effectiveFrom: 2026-12-15
+notes: >-
+  Sweep, grab, reclaim and breakout are defined by measurable features on the reference timeframe:
+  penetration in ATR, closes beyond the level, bars until a close back inside, and what follows.
+  A label is per timeframe: a 1M breakout can be a 15M sweep.
+detection:
+  atrPeriod: 14
+  swings:
+    MN1: { left: 2, right: 2 }
+    W1: { left: 2, right: 2 }
+    D1: { left: 3, right: 3 }
+    H4: { left: 3, right: 3 }
+    H1: { left: 3, right: 3 }
+    M15: { left: 3, right: 3 }
+    M5: { left: 3, right: 3 }
+    M1: { left: 4, right: 4 }
+  zigzagAtr: { intermediate: 1.5, major: 3 }
+  equalLevels: { toleranceAtr: 0.1, minSeparationBars: 5 }
+  trendline: { minTouches: 3, toleranceAtr: 0.15 }
+  range: { minBars: 20, maxHeightAtr: 5 }
+  displacement: { minBodyAtr: 1.2, closeInOuterFraction: 0.25 }
+  fvg: { minGapAtr: 0.1 }
+  orderBlock: { zoneFrom: body, requireStructureBreak: true }
+  liquidityVoid: { minBars: 3, maxOverlapFraction: 0.15 }
+  roundNumberStep: { fx: 0.005, index-future: 100, metal: 10, crypto: 1000 }
+classification:
+  windowBars: 12
+  mssWindowBars: 10
+  displacementWindowBars: 6
+  sweep:
+    minPenetrationAtr: 0.05
+    maxPenetrationAtr: 1
+    maxBarsToReject: 3
+    requireDisplacementOrMss: true
+    tiers: [external]
+  grab:
+    maxPenetrationAtr: 0.3
+    maxBars: 3
+    tiers: [internal]
+  reclaim:
+    minClosesBeyond: 1
+    maxClosesBeyond: 4
+    maxBarsToReturn: 6
+    requireRetestHold: true
+  breakout:
+    minClosesBeyond: 1
+    requireDisplacement: true
+    noReturnWithinBars: 12
+    farSideRetestCounts: true
+  hybrid: { maxSequenceGapBars: 24 }
+  ambiguityMargin: 0.15
+liquidityScore:
+  touches: 0.25
+  equality: 0.2
+  age: 0.1
+  htfSignificance: 0.2
+  sessionSignificance: 0.1
+  roundNumber: 0.05
+  stacking: 0.1
+conditions:
+  efficiencyLookbackBars: 50
+  trendingMinEfficiency: 0.5
+  sidewaysMaxEfficiency: 0.25
+  volatileMinAtrPercentile: 70
+  volatileMaxEfficiency: 0.3
+  highVolatilityMinAtrPercentile: 80
+  lowVolatilityMaxAtrPercentile: 20
+  atrShortPeriod: 5
+  atrLongPeriod: 50
+  atrPercentileLookbackBars: 250
+  compressionMaxAtrRatio: 0.7
+  compressionMinBars: 12
+  expansionMinAtrRatio: 1.5
+  trendMeanPeriod: 50
+  newsWindowMinutes: 15
+  sessionOpenMinutes: 60
+  crisisMinAtrPercentile: 98
+  divergenceMinCorrelation: 0.7
+instrumentOverrides:
+  index-future:
+    detection:
+      equalLevels: { toleranceAtr: 0.12, minSeparationBars: 5 }

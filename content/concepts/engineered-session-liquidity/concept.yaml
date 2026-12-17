@@ -1,0 +1,40 @@
+title: Engineered Session Liquidity
+noun: session range
+aliases: [Asian range liquidity, session high and low]
+domains: [engineered-liquidity, session-behavior, ict-concepts]
+summary: >-
+  The Asian session builds a quiet range whose high and low collect stops overnight. London or New York often runs
+  one side at the open, the Judas swing, before delivering toward the other.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: >-
+    The Asian range is small and obvious, so overnight traders place stops just outside it. The next session's open
+    takes one side to fill the day's real orders, usually against the day's eventual direction.
+  probability: high
+  reliability: moderate
+  volatility: { regime: low, penetration: [0.1, 0.5], resolution: [1, 4], expansion: [1.5, 3] }
+  failures:
+    - [Both sides taken, 'A run of both Asian extremes in London means the day is ranging; skip the setup.']
+    - [Asian range too wide, 'A range taller than about 1.5 daily ATR leaves no room for delivery.']
+    - [Take against the daily draw, 'If the side taken is the side the daily chart is drawing to, expect continuation.']
+candle: >-
+  The open candle wicks beyond the Asian range and closes back inside; the next candles displace the other way.
+structure: >-
+  The Asian range is internal structure; its run at the open is the session's high or low of day.
+mtf:
+  band: scalp
+  notes:
+    H1: >-
+      Mark the Asian high and low (20:00 to 00:00 New York) and where they sit in the daily range.
+    M5: >-
+      The London open from 02:00 is where the run usually happens; read the wick, the close back inside and the shift.
+relationships:
+  alignment: >-
+    The best days take the Asian side opposite the daily draw in London, then deliver through the other side in New
+    York.
+prerequisites: [engineered-buy-side-liquidity, engineered-sell-side-liquidity]
+related: [stop-hunts, false-breakouts, algorithmic-delivery, engineered-range-liquidity]
+difficulty: 2
+minutes: 12

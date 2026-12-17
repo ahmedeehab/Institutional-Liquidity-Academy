@@ -1,0 +1,55 @@
+title: A+ Breakout and Retest
+noun: A+ breakout retest
+aliases: [A+ break and retest, compression breakout with daily bias, breakout first-gap retest]
+domains: [market-structure, trade-execution, institutional-order-flow]
+summary: >-
+  A breakout with every A+ gate: in a rising daily market a tight compression under the range high breaks with
+  displacement in the London killzone, and the deep retest of the first breakout gap is bought. Classified as a
+  breakout.
+rulebookRefs: [classification.breakout, detection.fvg]
+classification:
+  primary: breakout
+  hybridSequence: null
+  intent: expand
+  intentNote: >-
+    The stops and breakout orders above a tight compression are joined, not faded. With the daily trend behind it, the
+    participant uses them to expand, and the deep retest is where late buyers add.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Close back inside, 'A close back inside the range makes it a false breakout or a reclaim.']
+    - [Shallow retest, 'A retest in the upper half of the breakout leg misses the location gate.']
+    - [Into an opposing array, 'A breakout into a higher-timeframe array often stalls.']
+candle: >-
+  The breakout candle closes well beyond the compression; the retest's wick reaches deep into the first gap without a
+  close back inside.
+structure: >-
+  A tight range, closes beyond its high with displacement, a deep retest that holds above the old high.
+mtf:
+  band: intraday
+  notes:
+    D1: The daily closes must be rising.
+    H4: Confirm the draw lies beyond the range.
+    M15: Read the closes beyond and rest the limit deep in the first breakout gap.
+model:
+  window: The London killzone, 02:00 to 05:00 New York time.
+  timeframes: { bias: D1, setup: H4, entry: M15 }
+  entry: limit
+  checklist:
+    - Daily closes have risen over the last ten days.
+    - A tight compression forms under the range high.
+    - Bodies close beyond it with displacement in the London killzone.
+    - Rest the limit deep in the first breakout gap, above the old high.
+    - The target is the next draw, at least 2 R away.
+  stop: Back inside the compression.
+  target: The next draw above the breakout.
+  rr: [2, 4]
+grading:
+  upgrades: breakout-retest-model
+  requires: []
+  windows: []
+prerequisites: [breakout-retest-model, liquidity-breakouts]
+related: [breakout-retest-model, liquidity-breakouts, false-breakouts, a-plus-reclaim-continuation]
+difficulty: 3
+minutes: 12

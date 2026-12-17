@@ -1,0 +1,40 @@
+title: London displaces with the daily trend, New York runs London's last low into its gap, and the move continues
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build:
+      {
+        id: pullback,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 30,
+        label: the pullback into discount,
+      }
+  - displace: { id: london, direction: up, strength: 2.6, session: london+30, break: internal, label: the London leg }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: fvg,
+        bars: 12,
+        idm: true,
+        label: London's last low,
+      }
+  - take:
+      {
+        id: take,
+        target: idm,
+        resolution: sweep,
+        session: ny-am+60,
+        penetration: [0.2, 0.6],
+        poi: fvg,
+        label: the New York run of London's low,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

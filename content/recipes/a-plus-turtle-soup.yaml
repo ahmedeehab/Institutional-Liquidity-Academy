@@ -1,0 +1,21 @@
+title: An old external low is run by one candle in the London killzone and the daily trend resumes
+orientation: follow-condition
+instrument: fx-major
+htf: with
+events:
+  - build: { id: old, pattern: swing-low, side: sell-side, tier: external, touches: 1, bars: 48, label: the old low }
+  - build: { id: minor, pattern: swing-low, side: sell-side, tier: internal, bars: 12, label: the minor low }
+  - take: { id: grab, target: minor, resolution: grab, label: the minor low taken first }
+  - take:
+      {
+        id: take,
+        target: old,
+        resolution: sweep,
+        session: london+30,
+        penetration: [0.15, 0.5],
+        candle: pin-bar,
+        label: the turtle soup,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

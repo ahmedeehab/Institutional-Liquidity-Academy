@@ -1,0 +1,27 @@
+title: New York runs the London high, the session's manipulation, before the decline
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: ldn,
+        pattern: swing-high,
+        side: buy-side,
+        tier: internal,
+        touches: 1,
+        bars: 24,
+        session: london+30,
+        label: the London high,
+      }
+  - take:
+      {
+        id: take,
+        target: ldn,
+        resolution: sweep,
+        session: ny-am+100,
+        penetration: [0.2, 0.6],
+        label: the session manipulation,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

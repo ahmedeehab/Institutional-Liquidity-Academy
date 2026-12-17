@@ -1,0 +1,42 @@
+title: Dealing Ranges, Premium and Discount
+noun: dealing range
+aliases: [premium and discount, equilibrium, PD range, trading range]
+domains: [market-structure, ict-concepts, institutional-delivery-models]
+summary: >-
+  The range between the swing high and low that price is delivering within. Above its 50% equilibrium is premium, below
+  is discount. A sweep of the edge in the right half is the classic reversal. Classified as a sweep.
+rulebookRefs: [classification.sweep]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: >-
+    Institutions buy cheap and sell expensive relative to the range they are working. A sweep of the range low in
+    discount fills buyers at the best prices of the range; the delivery runs to the premium half, where they sell.
+  probability: moderate
+  reliability: high
+  volatility: { regime: any, penetration: [0.1, 0.8], resolution: [1, 3], expansion: [1.5, 4] }
+  failures:
+    - [
+        Range redrawn,
+        'A close beyond an edge with displacement starts a new dealing range; the old premium and discount no longer apply.',
+      ]
+    - [Buying in premium, 'A long above equilibrium has the poorer reward and sits where the range sellers act.']
+    - [
+        Wrong range,
+        'A lower-timeframe dealing range can sit entirely in the premium of a higher one; the higher range wins.',
+      ]
+candle: >-
+  At the edge in the right half, the sweep candle wicks beyond the range and closes back inside; the next candles
+  displace toward equilibrium.
+structure: >-
+  The range's swing high and swing low are external structure. Equilibrium splits premium from discount, and the move
+  delivers from one edge to the other.
+mtf:
+  band: swing
+  notes:
+    H4: Draw the H4 dealing range from the swing that started the current leg to its extreme, and mark equilibrium.
+    M15: Take only longs in H4 discount and only shorts in H4 premium; the M15 sweep is the trigger.
+prerequisites: [swing-points, internal-external-structure]
+related: [engineered-premium-liquidity, engineered-discount-liquidity, engineered-range-liquidity, retracements-ote]
+difficulty: 2
+minutes: 13

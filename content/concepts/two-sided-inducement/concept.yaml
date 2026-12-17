@@ -1,0 +1,39 @@
+title: Two-Sided Inducement
+noun: two-sided inducement
+aliases: [double inducement, both-sides run, trap then sweep]
+domains: [market-manipulation, engineered-liquidity, smart-money-concepts]
+summary: >-
+  A range traps breakout buyers first: price closes above the high and falls back inside. Then the range low is swept
+  and the real move goes up through both. Each side induced a different crowd. The main take, the sweep of the low, is
+  classified as a sweep.
+rulebookRefs: [classification.sweep, classification.reclaim, detection.range]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    Breakout buyers above the range and breakdown sellers below it are two separate pools. The participant takes the
+    first with a false break up, which also traps those buyers, then sweeps the second to fill its buying at the range
+    low before the real advance.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.2, 0.8], resolution: [1, 4], expansion: [1.6, 3.2] }
+  failures:
+    - [The low is accepted, 'Closes below the range low that hold turn the second take into a breakdown.']
+    - [The first break holds, 'If the close above the high is accepted, there is no trap and no second side.']
+    - [Order reversed, 'Sweep first, false break second is the mirror setup: read it the other way.']
+candle: >-
+  A small close above the range high followed by a large candle back inside; later a long lower wick through the range
+  low that closes back inside.
+structure: >-
+  A range with both edges defined; a false break of the high, then a sweep of the low; the advance breaks the high again
+  with displacement.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 range and the side the higher timeframe draws to.
+    M15: Expect the side against the draw to be swept last, after the other side traps breakout traders.
+prerequisites: [false-breakouts, liquidity-sweeps]
+related: [false-breakouts, engineered-range-liquidity, fake-bos, engineered-inducement]
+difficulty: 4
+minutes: 13

@@ -1,0 +1,23 @@
+title: One market sweeps the inducement and its twin does not, confirming the trap
+orientation: follow-condition
+instrument: fx-major
+correlated: true
+structure: true
+events:
+  - displace: { id: bos, direction: up, strength: 2.6, break: external, label: the break of structure }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 14,
+        idm: true,
+        label: the inducement (IDM),
+      }
+  - take: { id: take, target: idm, resolution: sweep, poi: order-block, label: the IDM sweep the twin refuses }
+  - smt: { id: smt, extreme: low, leader: primary, label: the SMT divergence }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

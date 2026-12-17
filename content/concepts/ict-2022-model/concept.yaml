@@ -1,0 +1,51 @@
+title: ICT 2022 Model
+noun: 2022 model
+aliases: [ICT mentorship model, 2022 mentorship model, sweep-MSS-FVG model]
+domains: [ict-concepts, trade-execution, institutional-delivery-models]
+summary: >-
+  The core ICT entry model: a liquidity pool is swept, price shifts structure with displacement, and the entry is a limit
+  in the fair value gap the displacement left, aiming for the opposing liquidity. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.displacement, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: accumulate
+  intentNote: >-
+    The sweep fills the participant's buying against the sell stops; the displacement shows that buying is in control
+    and leaves an imbalance it will defend. The return into the gap is where the remaining orders are placed.
+  probability: moderate
+  reliability: high
+  volatility: { regime: normal, penetration: [0.15, 0.6], resolution: [1, 3], expansion: [2, 3.5] }
+  failures:
+    - [No displacement, 'A slow, overlapping turn after the sweep leaves no gap worth trading.']
+    - [The gap is closed through, 'A candle body closing beyond the far edge of the gap ends the model.']
+    - [Against the draw, 'A sweep that runs against the higher-timeframe draw is usually continuation.']
+candle: >-
+  A sweep candle with a long wick, then two or three large-bodied candles that leave a gap between the first and the
+  third candle.
+structure: >-
+  The sweep makes the low, the displacement closes above the last lower high: a market structure shift. The gap sits
+  inside the shift leg.
+mtf:
+  band: intraday
+  notes:
+    H4: Read the draw on liquidity and whether the sweep runs against it.
+    M15: Mark the pool, the sweep and the shift; the gap is the entry zone.
+    M5: Refine the entry inside the M15 gap if it is wide.
+model:
+  window: The London or New York AM killzone, when the sweep and the shift are most likely.
+  timeframes: { bias: H4, setup: M15, entry: M5 }
+  entry: limit
+  checklist:
+    - The higher-timeframe draw on liquidity points away from the pool to be swept.
+    - A visible pool (equal lows or a swing low) is swept and the candle closes back inside.
+    - Displacement closes above the last lower high and leaves a fair value gap.
+    - A limit order sits at the gap's consequent encroachment, the stop below the sweep.
+    - The target is the opposing pool; the trade needs at least 2 R to it.
+  stop: Below the sweep's low.
+  target: The opposing liquidity pool, usually the swing high the shift points to.
+  rr: [2, 5]
+prerequisites: [liquidity-sweeps, market-structure-shift, engineered-fair-value-gaps]
+related: [silver-bullet, unicorn-model, refined-entry-model, fvg-ce-entry]
+difficulty: 3
+minutes: 15

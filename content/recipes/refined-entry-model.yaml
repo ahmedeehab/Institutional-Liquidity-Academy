@@ -1,0 +1,28 @@
+title: The H1 order block is reached, M5 shifts, and the entry is the M5 gap
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace:
+      { id: htf, direction: up, strength: 2.6, tf: H1, break: external, label: the H1 leg that leaves the order block }
+  - build:
+      {
+        id: idm,
+        pattern: swing-low,
+        side: sell-side,
+        tier: internal,
+        front: order-block,
+        bars: 14,
+        label: the last low above the zone,
+      }
+  - take:
+      {
+        id: take,
+        target: idm,
+        resolution: sweep,
+        session: london+30,
+        poi: order-block,
+        label: the run into the H1 order block,
+      }
+  - displace: { id: ltf, direction: up, strength: 1.8, tf: M5, break: internal, label: the M5 shift }
+  - retrace: { id: entry, into: fvg, tf: M5, depth: 0.55, entry: ce, label: the M5 gap entry }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,9 @@
+title: A mother bar, inside bars and the close above the mother bar
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: mother, pattern: inside-bar, side: buy-side, touches: 2, label: the inside bar }
+  - take: { id: break, target: mother.high, resolution: breakout, label: the break of the mother bar }
+  - displace: { id: expansion, direction: up, strength: 2.0, break: none }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

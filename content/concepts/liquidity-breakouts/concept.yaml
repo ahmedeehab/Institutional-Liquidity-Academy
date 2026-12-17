@@ -1,0 +1,35 @@
+title: Liquidity Breakouts
+noun: breakout
+aliases: [breakout, accepted break]
+domains: [market-manipulation, institutional-order-flow, trade-execution]
+summary: >-
+  The reference breakout: closes beyond a level with displacement, no return inside within the window, and a far-side
+  retest that holds. The pool is taken and accepted, and its orders start the next leg.
+rulebookRefs: [classification.breakout]
+classification:
+  primary: breakout
+  intent: expand
+  intentNote: >-
+    The orders beyond the level are joined, not faded. Stops and breakout entries fill in the direction of the move, and
+    the participant behind it uses them to expand toward the next pool.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.5], resolution: [1, 3], expansion: [2, 4] }
+  failures:
+    - [Return inside within the window, 'A close back inside within W bars makes it a reclaim or a false breakout.']
+    - [Break without displacement, 'Overlapping candles through the level usually come back.']
+    - [Break into a higher-timeframe array, 'A breakout into an opposing H4 or daily array often stalls and reverses.']
+mtf:
+  band: intraday
+  notes:
+    H4: >-
+      Confirm that the higher timeframe draws beyond the level; breakouts against the draw are the ones that fail.
+    M15: >-
+      Read the closes beyond, the size of the bodies and the far-side retest.
+relationships:
+  alignment: >-
+    A breakout is reliable when the H4 draw lies beyond the level; the M15 retest is the entry for the H4 continuation.
+prerequisites: [liquidity-sweeps]
+related: [false-breakouts, engineered-consolidation-liquidity, liquidity-delivery, liquidity-cascades]
+difficulty: 2
+minutes: 12

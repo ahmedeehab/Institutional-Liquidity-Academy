@@ -1,0 +1,10 @@
+title: A candle inside an order block propels the next leg
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: leg1, direction: up, strength: 2.4, break: external, label: the first leg }
+  - retrace: { id: tap, into: order-block, depth: 0.5, propulsion: true, label: the tap of the order block }
+  - displace: { id: leg2, direction: up, strength: 2.0, break: none, label: the propulsion }
+  - retrace: { id: entry, into: propulsion-block, depth: 0.5, label: the return to the propulsion block }
+  - take: { id: grab, target: fresh-low, resolution: grab, label: the grab inside the block }
+  - deliver: { id: target, target: swing-high }

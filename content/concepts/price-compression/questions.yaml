@@ -1,0 +1,34 @@
+- type: single-choice
+  stem: What defines compression?
+  options:
+    - [a, 'Shrinking swings: lower highs and higher lows, smaller candles']
+    - [b, A strong trend, Compression is a pause.]
+    - [c, A single doji, Compression is a sequence.]
+    - [d, Gaps between candles, That is expansion.]
+  answer: a
+  explanation: Converging swings and shrinking candles.
+  level: remember
+- type: single-choice
+  stem: What usually starts the expansion out of compression?
+  options:
+    - [a, A run of one side of the coil]
+    - [b, A close in the middle, The middle decides nothing.]
+    - [c, An inside bar, Inside bars are part of the coil.]
+    - [d, 'Nothing: it expands randomly', The run is the trigger.]
+  answer: a
+  explanation: One side is run, then price expands the other way.
+  level: understand
+- type: true-false
+  stem: The first breakout of a compression is the most reliable entry.
+  answer: false
+  explanation: The first break is often the trap; wait for the run and the shift.
+  level: apply
+- type: multi-select
+  stem: Where does liquidity sit in a compression?
+  options:
+    - [a, Above the lower highs]
+    - [b, Below the higher lows]
+    - [c, At the midpoint only, The pools are beyond the lines.]
+  answer: [a, b]
+  explanation: Both sides gather stops.
+  level: understand

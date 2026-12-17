@@ -1,0 +1,10 @@
+title: A staircase of minor lows, each grabbed, leads price down to the point of interest
+orientation: follow-condition
+instrument: fx-major
+events:
+  - displace: { id: bos, direction: up, strength: 2.8, break: external, label: the leg that leaves the POI }
+  - induce: { id: ladder, count: 3, side: sell-side, label: the inducement ladder }
+  - take: { id: take, target: fresh-low, resolution: sweep, poi: any, label: the last step swept into the POI }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,4 @@
+- ['Premium is...', 'The upper half of the dealing range, above equilibrium.']
+- ['Premium liquidity is...', 'Buy-side pools resting above equilibrium.']
+- ['First target after a premium sweep sell?', 'Equilibrium, then the sell-side pools in discount.']
+- ['What cancels the premium read?', 'A close above the dealing range high, which redraws the range.']

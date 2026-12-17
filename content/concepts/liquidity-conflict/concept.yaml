@@ -1,0 +1,36 @@
+title: Liquidity Conflict
+noun: liquidity conflict
+aliases: [timeframe conflict, counter-draw setup, mixed timeframes]
+domains: [multi-timeframe-analysis, risk-management, trade-execution]
+summary: The lower-timeframe setup points against the higher-timeframe draw. The conflict usually resolves in favour of the higher timeframe, so a conflicting setup is traded smaller and only to the nearest pool, or skipped. Classified as a sweep.
+rulebookRefs: [classification.sweep, liquidityScore]
+classification:
+  primary: sweep
+  intent: defend
+  intentNote: The lower-timeframe move against the draw is usually the higher-timeframe pullback, used to gather liquidity for the next leg. It can be traded, but only until it reaches the pool where the higher timeframe resumes.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Treated as aligned, Holding a conflicting trade for a large target ignores the higher timeframe.]
+    - [
+        The higher timeframe changes,
+        'If the higher-timeframe structure breaks, the conflict becomes alignment the other way.',
+      ]
+    - [No nearby pool, 'Without a near target, a conflicting setup has no reward.']
+candle: Counter-move candles are smaller; the higher-timeframe direction resumes with larger bodies.
+structure: Lower-timeframe break against the higher-timeframe trend; the higher-timeframe structure stays intact.
+mtf:
+  band: intraday
+  notes:
+    H4: 'Note the draw: the conflict is with it.'
+    H1: Check that the higher-timeframe structure is intact.
+    M15: Trade the counter setup only to the nearest pool, at reduced size.
+prerequisites: [liquidity-alignment, draw-on-liquidity]
+related: [liquidity-alignment, counter-trend-inducement, liquidity-nesting, retracements-ote]
+difficulty: 3
+minutes: 12

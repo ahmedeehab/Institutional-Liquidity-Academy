@@ -1,0 +1,4 @@
+- ['Inside bar?', "A candle whose high and low stay inside the previous candle's range (the mother bar)."]
+- ['What builds during inside bars?', 'Orders at both edges of the mother bar.']
+- ['What decides an inside bar?', "A close beyond the mother bar's high or low."]
+- ['Inside-bar target?', "A measured move equal to the mother bar's range, then the next pool."]

@@ -1,0 +1,20 @@
+title: Asian high broken in London and reclaimed
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: asia, pattern: session-extreme, side: buy-side, touches: 1, bars: 16, label: the Asian range }
+  - take:
+      {
+        id: take,
+        target: asia.high,
+        resolution: hybrid,
+        hybrid: [breakout, reclaim],
+        session: london+20,
+        penetration: [0.4, 0.9],
+        closes: [1, 2],
+        within: 6,
+        label: the false breakout,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4 }
+  - retrace: { id: entry, into: breaker, depth: 0.5 }
+  - deliver: { id: target, target: asia.low }

@@ -1,0 +1,17 @@
+title: On a bullish day London runs a low below the midnight open, then price reclaims it
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, label: the low below the midnight open }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: london+10,
+        candle: power-of-three,
+        label: the run below the open,
+      }
+  - displace: { id: shift, direction: up, strength: 2.4, break: internal, label: the reclaim of the open }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

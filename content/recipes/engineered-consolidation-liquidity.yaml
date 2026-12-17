@@ -1,0 +1,17 @@
+title: Tight consolidation broken with displacement
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: box, pattern: consolidation, side: buy-side, touches: 2, bars: 32, label: the consolidation }
+  - take:
+      {
+        id: take,
+        target: box.high,
+        resolution: breakout,
+        session: ny-am+20,
+        penetration: [0.6, 1.2],
+        closes: [2, 4],
+        within: 12,
+        label: the breakout,
+      }
+  - deliver: { id: target, target: swing-high }

@@ -1,0 +1,7 @@
+- ['Rejection block?', "The wick of a candle that swept a swing, from the body's edge to the wick's extreme."]
+- ['Rejection-block entry?', "The body's edge on the first return."]
+- ['Rejection-block stop?', "Beyond the wick's extreme."]
+- [
+    'Rejection block vs order block?',
+    'RB: the wick of the sweep candle. OB: the last opposing candle before displacement.',
+  ]

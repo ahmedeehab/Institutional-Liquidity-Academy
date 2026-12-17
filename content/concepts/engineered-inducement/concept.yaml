@@ -1,0 +1,47 @@
+title: Engineered Inducement
+noun: inducement
+aliases: [IDM, inducement pool]
+domains: [market-manipulation, smart-money-concepts, engineered-liquidity]
+summary: >-
+  A minor pool placed just before a real level so early traders enter or set stops there. It is grabbed first, then
+  the real level is swept: the hybrid grab then sweep. Its orders become fuel for the real move.
+rulebookRefs: [classification.hybrid, classification.grab, classification.sweep]
+classification:
+  primary: hybrid
+  hybridSequence: [grab, sweep]
+  intent: induce
+  intentNote: >-
+    Traders who see a level coming tend to act early, at the first minor swing before it. Taking that inducement first
+    collects their orders, and the real level is then swept with the early traders already trapped.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.6], resolution: [1, 6], expansion: [1.5, 3.5] }
+  failures:
+    - [
+        Only the inducement is taken,
+        'If price reverses after the grab without reaching the real level, the setup has not completed.',
+      ]
+    - [The real level breaks, 'Closes beyond the real level after the inducement turn the sequence into continuation.']
+    - [
+        Inducement too far away,
+        'A minor pool more than about 1 ATR from the real level does not trap the same traders.',
+      ]
+candle: >-
+  A short wick grabs the minor pool and closes back inside; a longer wick then sweeps the real level and the next candle displaces away.
+structure: >-
+  Internal structure: the minor pool is an internal swing in front of the external level; the sweep of the external level is the turn.
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Find the real level, the external pool the higher timeframe cares about.
+    M15: >-
+      Find the inducement: the first minor swing or equal level in front of the real one. Watch it get grabbed first.
+relationships:
+  nesting: >-
+    The inducement is often a lower-timeframe pool in front of a higher-timeframe level. On M5 the inducement looks like
+    a sweep; on H1 it is a grab on the way to the real sweep.
+prerequisites: [liquidity-grabs, liquidity-sweeps]
+related: [liquidity-grabs, liquidity-sweeps, liquidity-manufacturing, engineered-equal-highs]
+difficulty: 4
+minutes: 16

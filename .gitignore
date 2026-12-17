@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# Next.js (out/ also holds the built service worker)
+.next/
+out/
+next-env.d.ts
+.env
+# build output generated from content/
+public/generated/*
+!public/generated/.gitkeep
+src/generated/*
+!src/generated/.gitkeep
+
+# TypeScript
+*.tsbuildinfo
+
+# tests
+coverage/
+playwright-report/
+test-results/
+
+# environment and OS
+.env*
+.env.local
+.env.*.local
+!.env.example
+.DS_Store
+*.log

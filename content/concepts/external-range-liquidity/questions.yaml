@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is external range liquidity?
+  options:
+    - [a, The stops beyond a dealing range's external high and low]
+    - [b, The gaps inside the range, That is internal range liquidity.]
+    - [c, Liquidity on a higher timeframe, External refers to the range edges.]
+    - [d, Orders from outside the market, 'It is a location, not a source.']
+  answer: a
+  explanation: ERL sits at and beyond the range edges.
+  level: remember
+- type: single-choice
+  stem: After an internal low is run and price shifts higher, what is the target?
+  options:
+    - [a, The external high of the range]
+    - [b, The internal low again, That pool was just used.]
+    - [c, The midpoint of the range only, Equilibrium is a waypoint.]
+    - [d, The next lower low, The delivery is up.]
+  answer: a
+  explanation: From internal liquidity, price delivers to external liquidity.
+  level: apply
+- type: true-false
+  stem: Reaching external range liquidity always reverses price.
+  answer: false
+  explanation: An external run can start an expansion through the edge as easily as a reversal.
+  level: understand
+- type: multi-select
+  stem: Which are external range liquidity in a dealing range?
+  options:
+    - [a, The stops above the range high]
+    - [b, The stops below the range low]
+    - [c, A fair value gap at equilibrium, That is internal.]
+    - [d, An internal swing low, That is internal liquidity.]
+  answer: [a, b]
+  explanation: Only the edges and what lies beyond them are external.
+  level: understand

@@ -1,0 +1,18 @@
+title: Range high swept, delivered to the low, turning again
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: range, pattern: range, side: buy-side, touches: 3, bars: 56, label: the range }
+  - take:
+      {
+        id: take,
+        target: range.high,
+        resolution: sweep,
+        session: london+20,
+        penetration: [0.2, 0.6],
+        label: the first turn,
+      }
+  - displace: { id: shift, direction: down, strength: 2.2 }
+  - deliver: { id: leg1, target: range.low, bars: 20, label: the first leg }
+  - displace: { id: turn, direction: up, strength: 2.0 }
+  - deliver: { id: leg2, target: swing-high, bars: 20, label: the next leg }

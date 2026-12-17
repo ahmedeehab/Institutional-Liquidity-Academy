@@ -1,0 +1,4 @@
+- ['Liquidity void?', 'Three or more one-directional candles with under about 15 percent overlap.']
+- ['Void vs gap?', 'A void spans several candles and is filled more deeply.']
+- ['Void invalidation?', 'A close through the whole void.']
+- ['Best condition for voids?', 'High volatility and news.']

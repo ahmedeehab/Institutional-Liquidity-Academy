@@ -1,0 +1,32 @@
+title: SMT Divergence
+noun: SMT divergence
+aliases: [SMT, smart money technique, smart money tool divergence]
+domains: [ict-concepts, smart-money-concepts, institutional-order-flow]
+summary: 'Two correlated markets disagree at an extreme: one makes a lower low (or higher high) and the other does not. The one that fails shows that the run was not supported, and the reversal is likely. Classified as a sweep.'
+rulebookRefs: [detection.smt, classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: accumulate
+  intentNote: When the participant who is accumulating runs the stops in one market but defends the other, the correlated pair stops moving together at the extreme. That crack in correlation is the footprint of the accumulation.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [Correlation broken, 'If the two markets have decoupled for days, their divergence means little.']
+    - [No pool run, 'SMT counts at a run of liquidity, not in the middle of a range.']
+    - [Continuation of the divergence, 'If the failing market then makes the extreme too, the SMT is cancelled.']
+candle: One chart prints a wick beyond the low; the other prints a higher low and a strong close.
+structure: One market makes a lower low, its twin a higher low; both then shift higher.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Pick the pair: EURUSD and GBPUSD, ES and NQ, or a market and the dollar index (inverse).'
+    M15: At the run of a pool, compare the two extremes; trade the shift after the divergence.
+prerequisites: [liquidity-sweeps, swing-points]
+related: [smt-reversal-model, smt-continuation, correlated-pair-analysis, smt-inducement]
+difficulty: 3
+minutes: 12

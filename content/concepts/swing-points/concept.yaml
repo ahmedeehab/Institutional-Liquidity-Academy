@@ -1,0 +1,46 @@
+title: Swing Highs and Lows
+noun: swing high
+aliases: [swing point, fractal, pivot high, pivot low, short-term high]
+domains: [market-structure, smart-money-concepts, ict-concepts]
+summary: >-
+  A swing high is a high with lower highs on both sides that price then leaves by 1.5 ATR; a swing low is the mirror.
+  Stops rest just beyond every swing, so swings are where liquidity sits. Classified as the sweep their run produces.
+rulebookRefs: [detection.zigzagAtr, classification.sweep]
+classification:
+  primary: sweep
+  intent: transfer
+  intentNote: >-
+    Every swing marks where one side stopped winning. Traders anchor their stops just beyond it, so the swing becomes
+    a pool. A participant who wants the other side runs that pool to fill size, and the run itself often prints the
+    next swing.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.8], resolution: [1, 3], expansion: [1.2, 3] }
+  failures:
+    - [
+        Swing broken by a close,
+        "A close beyond the swing turns the run into a breakout: the swing's stops fuelled continuation, not a reversal.",
+      ]
+    - [
+        Swing too small,
+        'A pivot that never clears the 1.5 ATR zigzag rule is noise on that timeframe; few stops rest beyond it.',
+      ]
+    - [
+        Wrong timeframe,
+        'An M5 swing inside an H1 leg is internal; running it rarely reverses the higher-timeframe move.',
+      ]
+candle: >-
+  A swing high is three candles: the middle one has the highest high and the two around it have lower highs. When it is
+  run, the run is a wick above it that closes back below.
+structure: >-
+  Swings are the units of structure. Higher highs and higher lows define an uptrend, and the close beyond a swing is
+  how structure changes.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the swings that clear 1.5 ATR on H1. These intermediate swings are the ones structure is read from.
+    M15: Count the swings inside the H1 leg. Most are internal and are grabbed on the way.
+prerequisites: []
+related: [trend-structure, internal-external-structure, liquidity-sweeps, break-of-structure]
+difficulty: 1
+minutes: 10

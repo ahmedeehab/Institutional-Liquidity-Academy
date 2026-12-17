@@ -1,0 +1,4 @@
+- ['Internal-to-external transfer?', "A leg from internal liquidity (gap or minor swing) to the range's external pool."]
+- ['Entry and target?', 'Entry at the internal pool after the grab; target the external pool.']
+- ['What alternates with it?', 'External-to-internal transfers.']
+- ['What voids the launch?', 'A close through the gap or beyond the internal swing.']

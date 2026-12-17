@@ -1,0 +1,39 @@
+title: Failure Auctions
+noun: failed auction
+aliases: [failed auction, excess, poor auction]
+domains: [market-manipulation, institutional-order-flow, market-structure]
+summary: >-
+  Price auctions beyond a level, closes there briefly and finds no one willing to trade further. The failed auction
+  returns inside and rebalances toward value on the other side of the range.
+rulebookRefs: [classification.reclaim]
+classification:
+  primary: reclaim
+  intent: rebalance
+  intentNote: >-
+    An auction beyond a level looks for new participants. When none arrive, the probe has found its limit; price returns
+    to where two-sided trade happens and rebalances the move.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.9], resolution: [1, 4], expansion: [1.5, 3] }
+  failures:
+    - [
+        Follow-through appears,
+        'If the probe beyond attracts displacement in its direction, the auction succeeded; it is a breakout.',
+      ]
+    - [No return within the window, 'A probe that holds outside for the whole window has found acceptance.']
+    - [Return without displacement, 'A drift back inside often stalls at the level instead of rebalancing to value.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Mark the value area of the range, where most of the trade happened; a failed auction returns toward it.
+    M15: >-
+      Read the probe: the closes beyond, the shrinking candle size outside and the speed of the return.
+relationships:
+  confluence: >-
+    A failed auction at a higher-timeframe external pool, during a killzone, is the strongest version: liquidity, location
+    and time agree.
+prerequisites: [liquidity-reclaims]
+related: [liquidity-reclaims, false-breakouts, external-to-internal-transfers, liquidity-cycling]
+difficulty: 4
+minutes: 14

@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes SMT a gate in this model rather than an extra?
+  options:
+    - [a, The model is defined by the divergence at the external low]
+    - [b, SMT is always a gate, 'In the house rubric SMT is an extra.']
+    - [c, It replaces the killzone, 'The killzone is still a gate.']
+    - [d, It replaces the shift, 'The shift is still a gate.']
+  answer: a
+  explanation: The model names SMT as its own gate on top of the house gates.
+  level: understand
+- type: single-choice
+  stem: The external low is wicked and the candle closes back above it while the twin holds. Classify the take.
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'No close below.']
+    - [c, A reclaim, 'Nothing closed below first.']
+    - [d, A grab, 'The external low is the main pool.']
+  answer: a
+  explanation: Through the low and closed back above is a sweep.
+  level: apply
+  classification: sweep
+- type: true-false
+  stem: If the twin also sweeps its low, the setup keeps its A+ grade.
+  answer: false
+  explanation: Without the divergence the SMT gate is missed, which caps the grade at B.
+  level: evaluate
+- type: single-choice
+  stem: The entry gap sits 30% back into the shift's leg. Which gate fails?
+  options:
+    - [a, The location gate]
+    - [b, The reward gate, 'Reward is measured to the target.']
+    - [c, The time gate, 'Time is about the take.']
+    - [d, None, 'Less than 50% back is premium of the leg.']
+  answer: a
+  explanation: The entry must be at least 50% back into the leg to be in discount.
+  level: analyze

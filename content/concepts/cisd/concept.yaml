@@ -1,0 +1,49 @@
+title: Change in State of Delivery (CISD)
+noun: change in state of delivery
+aliases: [CISD, state of delivery change, delivery flip]
+domains: [ict-concepts, institutional-order-flow, trade-execution]
+summary: The first candle body that closes beyond the opening price of the series of candles that delivered the last leg, after a pool is run. It shows the delivery has flipped from one side to the other, earlier than a market structure shift. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.displacement]
+classification:
+  primary: sweep
+  intent: expand
+  intentNote: A leg is delivered by a run of same-coloured candles. When, right after a pool is taken, a body closes back beyond where that run of candles began, the algorithm has stopped delivering that way and started delivering the other.
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [No pool taken first, A CISD that does not follow a run of liquidity is just a pullback.]
+    - [Against the higher timeframe, A CISD against the higher-timeframe draw often fails at the first array.]
+    - [Back beyond the run, A close beyond the run's extreme cancels it.]
+candle: After a run of down-close candles that takes a low, a body closes above the opening price of the first of them.
+structure: 'Comes before a market structure shift: no swing needs to break, only the delivery series.'
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the pools and the draw; a CISD matters only after a pool is run.
+    M15: After the run, find the series of candles that delivered it and its opening price.
+    M5: The first close beyond that price is the CISD; enter on the retrace.
+model:
+  window: Any killzone, right after a pool is run.
+  timeframes:
+    bias: H1
+    setup: M15
+    entry: M5
+  entry: confirmation
+  checklist:
+    - A pool is run in the direction of the last leg.
+    - Mark the opening price of the series of candles that delivered that leg.
+    - 'A body closes beyond that opening price: the change in state of delivery.'
+    - Enter on the retrace into the gap or the CISD candle, with the stop beyond the run.
+    - Target the next pool in the new direction.
+  stop: Beyond the extreme of the run.
+  target: The next pool in the direction of the CISD.
+  rr: [2, 4]
+prerequisites: [market-structure-shift, liquidity-sweeps]
+related: [market-structure-shift, change-of-character, displacement, venom-model]
+difficulty: 3
+minutes: 12

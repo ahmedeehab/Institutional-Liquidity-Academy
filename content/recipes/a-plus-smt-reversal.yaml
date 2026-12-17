@@ -1,0 +1,23 @@
+title: The external low is swept in one market only in the New York AM killzone, after a minor low, with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+correlated: true
+events:
+  - build:
+      { id: low, pattern: swing-low, side: sell-side, tier: external, touches: 1, bars: 40, label: the external low }
+  - build: { id: minor, pattern: swing-low, side: sell-side, tier: internal, bars: 12, label: the minor low }
+  - take: { id: grab, target: minor, resolution: grab, label: the minor low taken first }
+  - take:
+      {
+        id: take,
+        target: low,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.6],
+        label: the sweep the twin refuses,
+      }
+  - smt: { id: smt, extreme: low, leader: primary, label: the SMT divergence }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-high }

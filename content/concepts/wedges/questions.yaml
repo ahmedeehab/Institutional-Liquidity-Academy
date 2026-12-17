@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What makes a rising wedge?
+  options:
+    - [a, Two lines sloping up and closing in]
+    - [b, Two parallel rising lines, 'That is a channel.']
+    - [c, A flat top and rising lows, 'That is an ascending triangle.']
+    - [d, Three equal highs, 'That is a triple top.']
+  answer: a
+  explanation: Both lines slope the same way and converge.
+  level: remember
+- type: single-choice
+  stem: What is the throw-over of a rising wedge?
+  options:
+    - [a, A run above the upper line that falls back inside]
+    - [b, A break of the lower line, 'That comes after.']
+    - [c, A close above the upper line that holds, 'That is a breakout.']
+    - [d, The first push, 'The throw-over comes at the end.']
+  answer: a
+  explanation: The throw-over sweeps the stops above the upper line.
+  level: understand
+- type: true-false
+  stem: Rising wedges are bullish because the highs keep rising.
+  answer: false
+  explanation: The pushes are weakening, and the throw-over is a sweep that starts the reversal.
+  level: understand
+- type: single-choice
+  stem: The throw-over wicks 0.3 ATR above the upper line and closes back inside. How is it classified?
+  options:
+    - [a, A sweep]
+    - [b, A breakout, 'There was no close above.']
+    - [c, A grab, 'The line is external and the move reverses.']
+    - [d, A reclaim, 'There was no close above first.']
+  answer: a
+  explanation: External, wick only, back inside and reversing is the sweep profile.
+  level: apply
+  classification: sweep

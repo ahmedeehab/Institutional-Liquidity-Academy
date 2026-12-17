@@ -1,0 +1,38 @@
+title: Fair Value Gap Inducement
+noun: gap inducement
+aliases: [FVG trap, decoy FVG, first-gap trap]
+domains: [smart-money-concepts, market-manipulation, institutional-delivery-models]
+summary: >-
+  The first fair value gap of a leg is the obvious entry, so buyers fill it and rest stops below. Price fills it, closes
+  through it, runs those stops and taps the order block beneath, which holds. The gap was the bait. Classified as a
+  sweep.
+rulebookRefs: [classification.sweep, detection.fvg, detection.orderBlock]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Gap traders buy the first touch of a fresh gap and rest stops just under it. Closing through the gap turns them
+    into sellers, and their stops fill a buyer at the order block below, where the leg actually began.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.15, 1.2], resolution: [1, 3], expansion: [1.6, 3.2] }
+  failures:
+    - [The gap holds, 'A displacement from the gap itself makes it the entry; the block below is not reached.']
+    - [The block breaks, 'Closes below the order block after the gap fails end the leg.']
+    - [Gap and block overlap, 'If the gap sits inside the block, there is no decoy to fail.']
+candle: >-
+  A small reaction at the gap, then a full-bodied candle that closes below it; the run into the block leaves a long
+  lower wick.
+structure: >-
+  A displacement leg leaves a gap and, below it, the order block at its origin. The pullback fails the gap, sweeps the
+  short-term low it made, and finds its real low in the block.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the H1 order block at the origin of the leg.
+    M15: Mark the M15 gap above it; expect the first fill to fail.
+prerequisites: [engineered-fair-value-gaps, engineered-order-blocks]
+related: [engineered-fair-value-gaps, extreme-poi, order-block-inducement, consequent-encroachment]
+difficulty: 3
+minutes: 12

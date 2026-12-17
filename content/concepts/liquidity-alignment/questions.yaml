@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is liquidity alignment?
+  options:
+    - [a, 'The higher-timeframe draw, intermediate structure and lower-timeframe setup point the same way']
+    - [b, Two markets moving together, That is correlation.]
+    - [c, Pools at the same price, That is stacking.]
+    - [d, A pool inside an array, That is nesting.]
+  answer: a
+  explanation: Every timeframe agrees.
+  level: remember
+- type: single-choice
+  stem: In what order do you check alignment?
+  options:
+    - [a, 'Draw, then structure, then setup (top-down)']
+    - [b, Setup first, Top-down avoids bias.]
+    - [c, Any order, Top-down.]
+    - [d, Only the setup, Alignment needs all three.]
+  answer: a
+  explanation: Top-down.
+  level: apply
+- type: true-false
+  stem: With alignment, an entry needs no run or shift.
+  answer: false
+  explanation: The entry rules still apply.
+  level: understand
+- type: single-choice
+  stem: When does alignment end?
+  options:
+    - [a, When the higher-timeframe draw is reached]
+    - [b, At the session close, Time does not end it.]
+    - [c, After one trade, It lasts until the draw.]
+    - [d, Never, It ends at the draw.]
+  answer: a
+  explanation: At the draw.
+  level: understand

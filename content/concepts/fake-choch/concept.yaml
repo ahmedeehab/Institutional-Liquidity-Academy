@@ -1,0 +1,38 @@
+title: False Change of Character
+noun: false change of character
+aliases: [fake CHoCH, CHoCH trap, early CHoCH]
+domains: [market-structure, market-manipulation, smart-money-concepts]
+summary: >-
+  In a decline, price closes above the last lower high: the signal reversal traders wait for. It then closes back below
+  and the decline resumes. The early CHoCH was inducement, and its buyers fuel the next lower low. Classified as a
+  reclaim.
+rulebookRefs: [classification.reclaim, detection.swings, classification.mssWindowBars]
+classification:
+  primary: reclaim
+  hybridSequence: null
+  intent: induce
+  intentNote: >-
+    Reversal traders buy the first close above a lower high and rest stops under the reaction low. The seller who is
+    still distributing lets that buying lift price, sells into it, then resumes the decline through their stops.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.8], resolution: [1, 4], expansion: [1.5, 3] }
+  failures:
+    - [Displacement through the high, 'A CHoCH made with displacement and a fair value gap is usually real.']
+    - [Higher low holds, 'If the pullback after the CHoCH holds above the reaction low, the reversal is real.']
+    - [Higher-timeframe draw is up, 'Against an upward draw, the early CHoCH is the start of the reversal.']
+candle: >-
+  The CHoCH candle closes just above the lower high without displacement, often a small body after a slow grind; the
+  candle that closes back below is larger.
+structure: >-
+  In a downtrend, a close above the last lower high prints a CHoCH; the close back below turns it into a deviation, and
+  the next lower low resumes the bearish structure.
+mtf:
+  band: intraday
+  notes:
+    H1: Confirm the H1 trend is still bearish and where it draws.
+    M15: Judge the M15 CHoCH by displacement; a slow close above the lower high is the suspect one.
+prerequisites: [change-of-character, liquidity-reclaims]
+related: [change-of-character, fake-bos, confirmation-trap, market-structure-shift]
+difficulty: 4
+minutes: 13

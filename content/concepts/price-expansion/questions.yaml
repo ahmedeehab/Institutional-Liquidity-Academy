@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What usually precedes expansion?
+  options:
+    - [a, Consolidation and a run of one side of it]
+    - [b, A long trend, Expansion starts from a range.]
+    - [c, A doji, Not required.]
+    - [d, A gap at the open, Not required.]
+  answer: a
+  explanation: Consolidation, manipulation, then expansion.
+  level: remember
+- type: single-choice
+  stem: Where is the best entry into an expansion?
+  options:
+    - [a, In the first gap the expansion leg leaves]
+    - [b, At the high of the largest candle, Chasing gives the worst price.]
+    - [c, In the middle of the range, The range is the invalidation zone.]
+    - [d, After a deep pullback only, Expansion pullbacks are shallow.]
+  answer: a
+  explanation: The first gap is the house entry.
+  level: apply
+- type: true-false
+  stem: Expansion pullbacks are usually deep.
+  answer: false
+  explanation: 'They are shallow: the delivery is efficient.'
+  level: understand
+- type: single-choice
+  stem: The expansion leg closes back inside the consolidation. What now?
+  options:
+    - [a, The expansion read is invalid]
+    - [b, Add to the trade, The invalidation printed.]
+    - [c, Move the target, The setup failed.]
+    - [d, Nothing changed, A close back inside ends it.]
+  answer: a
+  explanation: Back inside the range ends the expansion.
+  level: apply

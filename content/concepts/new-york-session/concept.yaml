@@ -1,0 +1,32 @@
+title: New York Session
+noun: New York session
+aliases: [NY session, New York open, New York AM killzone]
+domains: [session-behavior, ict-concepts, institutional-delivery-models]
+summary: The New York session, with its AM killzone from 07:00 to 10:00 New York time. New York either continues the London move after running London's pullback pool or reverses it at the daily draw; the 08:30 releases and the 09:30 equities open drive it. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.swings]
+classification:
+  primary: sweep
+  intent: expand
+  intentNote: New York brings the largest volume of the day. It either continues the delivery London started, after running a pool London left, or reverses it when the day's draw has been reached.
+  probability: high
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [London already reached the draw, 'If the draw is taken, New York is more likely to reverse than continue.']
+    - [Run accepted, "If New York's run holds beyond London's extreme, the day has changed direction."]
+    - [Release chaos, 'An 08:30 release that runs both sides leaves no clean read.']
+candle: Runs around 08:30 and 09:30 with wicks; continuation legs with large bodies.
+structure: Continuation of London's structure after a run of its pullback low, or a reversal at the draw.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark London's high and low and the daily draw.
+    M15: In the killzone, wait for London's pool to be run and a shift.
+prerequisites: [london-session, killzones]
+related: [ny-open-model, ny-pm-continuation, silver-bullet, venom-model]
+difficulty: 2
+minutes: 12

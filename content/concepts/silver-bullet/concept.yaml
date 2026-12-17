@@ -1,0 +1,49 @@
+title: Silver Bullet
+noun: silver bullet
+aliases: [ICT silver bullet, 10 to 11 model, AM silver bullet]
+domains: [ict-concepts, session-behavior, trade-execution]
+summary: >-
+  A time-based model: between 10:00 and 11:00 New York time, price sweeps a nearby pool and leaves a fair value gap.
+  The first gap of that hour is the entry, aimed at the next pool. Classified as a sweep.
+rulebookRefs: [classification.sweep, detection.fvg]
+classification:
+  primary: sweep
+  hybridSequence: null
+  intent: expand
+  intentNote: >-
+    After the opening hour the algorithm seeks the next pool of liquidity. A sweep inside the window and the gap it
+    leaves show which pool it is heading for; the gap is where the delivery is joined.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.1, 0.5], resolution: [1, 3], expansion: [1.5, 3] }
+  failures:
+    - [Outside the window, 'A gap formed after 11:00 is not a silver bullet; reliability drops.']
+    - [No pool to reach, 'Without a pool within the session range, the gap has no target.']
+    - [The gap is closed through, 'A body beyond the gap ends the setup.']
+candle: >-
+  A sweep wick inside the hour, then a fast candle that leaves a gap; the entry candle returns to the gap's edge.
+structure: >-
+  Often a small shift on M5 or M1 inside the larger morning trend; the gap points toward the next pool.
+mtf:
+  band: scalp
+  notes:
+    M15: Mark the pools left by the morning session and the draw.
+    M5: Wait for 10:00; trade the first gap that forms after a sweep inside the hour.
+    M1: Refine the entry at the gap's edge.
+model:
+  window: The AM silver bullet, 10:00 to 11:00 New York time (also 03:00 to 04:00 and 14:00 to 15:00).
+  timeframes: { bias: M15, setup: M5, entry: M1 }
+  entry: limit
+  checklist:
+    - The morning session has left a clear draw and a pool within reach.
+    - Between 10:00 and 11:00, a nearby pool is swept.
+    - The move away from the sweep leaves a fair value gap.
+    - A limit at the gap's edge, the stop below the sweep.
+    - The target is the next pool; the window ends at 11:00.
+  stop: Below the sweep's low inside the window.
+  target: The next pool in the direction of the gap, often the morning high or low.
+  rr: [2, 4]
+prerequisites: [engineered-fair-value-gaps, engineered-session-liquidity]
+related: [ict-2022-model, ny-open-model, fvg-ce-entry, london-close-reversal]
+difficulty: 3
+minutes: 12

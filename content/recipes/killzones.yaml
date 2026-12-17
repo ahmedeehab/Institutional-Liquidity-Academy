@@ -1,0 +1,19 @@
+title: The New York killzone runs the overnight lows, and the delivery follows
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: equal-lows,
+        side: sell-side,
+        tier: internal,
+        touches: 2,
+        bars: 30,
+        label: the overnight lows,
+      }
+  - take:
+      { id: take, target: pool, resolution: sweep, session: ny-am+15, penetration: [0.2, 0.6], label: the killzone run }
+  - displace: { id: shift, direction: up, strength: 2.5, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

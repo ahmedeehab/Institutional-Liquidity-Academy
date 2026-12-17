@@ -1,0 +1,9 @@
+title: The order block that launched the displacement, entered at its mean threshold
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: low, pattern: swing-low, side: sell-side, tier: internal, touches: 1, bars: 30, label: the low }
+  - take: { id: take, target: low, resolution: sweep, session: ny-am+20, penetration: [0.2, 0.5], label: the sweep }
+  - displace: { id: shift, direction: up, strength: 2.6, break: internal, label: the displacement from the order block }
+  - retrace: { id: entry, into: order-block, depth: 0.6, entry: ce, label: the mean threshold entry }
+  - deliver: { id: target, target: swing-high }

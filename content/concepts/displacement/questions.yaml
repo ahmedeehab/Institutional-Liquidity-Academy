@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What does rulebook detection.displacement require?
+  options:
+    - [a, Large bodies (1.2 ATR across the leg) closing in the outer quarter]
+    - [b, Any candle larger than the previous one, 'Size relative to ATR matters.']
+    - [c, A gap at the open, 'That is an opening gap.']
+    - [d, Three candles of any size, 'Size and closes matter.']
+  answer: a
+  explanation: Body size in ATR and closes near the extremes separate displacement from ordinary movement.
+  level: remember
+- type: true-false
+  stem: Displacement usually leaves fair value gaps behind it.
+  answer: true
+  explanation: Moving fast in one direction leaves prices that traded one way only; those are the gaps.
+  level: understand
+- type: single-choice
+  stem: Where is the entry after a bullish displacement?
+  options:
+    - [a, On the retrace into its nearest fair value gap or order block]
+    - [b, At the close of its largest candle, 'That is chasing.']
+    - [c, Above the displacement's high, 'That is the worst price.']
+    - [d, At the next round number, 'Use the arrays it left behind.']
+  answer: a
+  explanation: The gaps and the origin are the defined places to join the move.
+  level: apply
+- type: single-choice
+  stem: A displacement closes through a consolidation high and the retest holds. How is the event at the high classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It did not close back inside.']
+  answer: a
+  explanation: Closes beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

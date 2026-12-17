@@ -1,0 +1,33 @@
+title: Structural Inducement
+noun: structural inducement
+aliases: [structure inducement, minor-swing inducement, internal structure inducement]
+domains: [smart-money-concepts, market-manipulation, market-structure]
+summary: 'Inducement made by structure itself: the minor swings, small breaks and early shifts that invite traders in before the real point of interest. Their stops are run on the way to the zone where the move actually starts. Classified as a sweep.'
+rulebookRefs: [detection.swings, classification.sweep]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: Every minor swing that looks like a valid entry draws early traders. Their stops become the liquidity the move needs to reach the real point of interest, where the participant who is positioned fills.
+  probability: high
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [No point of interest behind it, 'Without a zone beyond the swing, its run is just a pullback.']
+    - [The POI fails too, 'If price runs the inducement and closes through the POI, the structure changed.']
+    - ['External, not internal', 'An external swing is structure to respect, not inducement.']
+candle: A small swing that looks like support; the run is a wick through it into the zone, then a strong close back.
+structure: Internal swings inside a pullback, in front of an order block or gap; the external structure stays intact.
+mtf:
+  band: intraday
+  notes:
+    H1: Mark the external structure and the point of interest of the pullback.
+    M15: Every internal swing in front of the POI is inducement; wait for it to be run.
+    M5: Enter after the run into the POI and the shift away.
+prerequisites: [internal-bos, inducement-idm]
+related: [inducement-idm, fake-bos, fake-choch, valid-pullback, strong-highs-lows]
+difficulty: 3
+minutes: 14

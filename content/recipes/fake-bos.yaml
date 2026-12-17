@@ -1,0 +1,20 @@
+title: A close above the swing high that fails, so the break was the inducement
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - displace: { id: trend, direction: up, strength: 2.2, break: none, label: the rally }
+  - build: { id: high, pattern: swing-high, side: buy-side, tier: external, label: the swing high }
+  - take:
+      {
+        id: take,
+        target: high,
+        resolution: reclaim,
+        penetration: [0.3, 0.7],
+        closes: [1, 2],
+        within: 6,
+        label: the false break of structure,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4, break: internal }
+  - retrace: { id: entry, into: breaker, depth: 0.5 }
+  - deliver: { id: target, target: swing-low }

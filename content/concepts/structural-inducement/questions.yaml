@@ -1,0 +1,35 @@
+- type: single-choice
+  stem: What is structural inducement?
+  options:
+    - [a, Minor structure that invites early entries in front of the real point of interest]
+    - [b, An external break of structure, External breaks define the trend.]
+    - [c, A news spike, That is news inducement.]
+    - [d, A pattern on a higher timeframe, 'It is about role, not timeframe.']
+  answer: a
+  explanation: Structure used as bait.
+  level: remember
+- type: single-choice
+  stem: In a pullback, a minor low forms just above an order block. What do you expect?
+  options:
+    - [a, The minor low is run into the order block before the move]
+    - [b, The minor low holds and is the entry, Entering there puts your stop in the pool.]
+    - [c, The order block fails, The run usually taps the block.]
+    - [d, Nothing, This is the classic inducement setup.]
+  answer: a
+  explanation: The low in front of the zone is the inducement.
+  level: apply
+- type: true-false
+  stem: An external swing is the most common structural inducement.
+  answer: false
+  explanation: Internal swings in front of zones are inducement; external swings are structure.
+  level: understand
+- type: multi-select
+  stem: Which are forms of structural inducement?
+  options:
+    - [a, The first pullback low after a break (IDM)]
+    - [b, A fake break of structure]
+    - [c, A fake change of character]
+    - [d, The external high of the leg, 'That is structure, not inducement.']
+  answer: [a, b, c]
+  explanation: Minor structure in front of zones.
+  level: understand

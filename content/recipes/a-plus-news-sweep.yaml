@@ -1,0 +1,31 @@
+title: Equal highs are built into premium before CPI, the release sweeps them, and the first gap is sold once the candle closes, with the daily trend
+orientation: follow-condition
+instrument: fx-major
+htf: with
+news: { clock: '08:30', title: US CPI, jump: 1.8 }
+events:
+  - build:
+      {
+        id: rally,
+        pattern: swing-high,
+        side: buy-side,
+        tier: internal,
+        offset: [5, 8],
+        bars: 24,
+        label: the rally into premium,
+      }
+  - build:
+      {
+        id: pre,
+        pattern: equal-highs,
+        side: buy-side,
+        tier: internal,
+        touches: 2,
+        bars: 24,
+        label: the pre-release highs,
+      }
+  - take:
+      { id: take, target: pre, resolution: sweep, clock: '08:30', penetration: [0.3, 0.8], label: the release spike }
+  - displace: { id: shift, direction: down, strength: 2.6, break: internal }
+  - retrace: { id: entry, into: fvg, depth: 0.85, entry: deep, pick: first }
+  - deliver: { id: target, target: swing-low }

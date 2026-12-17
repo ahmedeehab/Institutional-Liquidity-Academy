@@ -1,0 +1,35 @@
+- type: multi-select
+  stem: Which are killzones (New York time)?
+  options:
+    - [a, 'London 02:00 to 05:00']
+    - [b, 'New York AM 07:00 to 10:00']
+    - [c, 'London close 10:00 to 12:00']
+    - [d, '16:00 to 18:00', That is the dead zone before the reopen.]
+  answer: [a, b, c]
+  explanation: The three active windows.
+  level: remember
+- type: single-choice
+  stem: A perfect sweep and shift form at 13:00 New York time. How do you treat it?
+  options:
+    - [a, 'With caution: it is outside the killzones']
+    - [b, As an A+ setup, Time is part of the grade.]
+    - [c, As a killzone setup, '13:00 is not a killzone.']
+    - [d, As a news trade, Not related.]
+  answer: a
+  explanation: Outside the windows, follow-through is weaker.
+  level: apply
+- type: true-false
+  stem: Inside a killzone, any candle pattern is a valid entry.
+  answer: false
+  explanation: A pool still has to be run and price shift; the window qualifies the setup.
+  level: understand
+- type: single-choice
+  stem: What is the killzones' role in a setup?
+  options:
+    - [a, A filter that qualifies a run and shift]
+    - [b, A signal on its own, Time alone is not a signal.]
+    - [c, A replacement for the stop, Stops are always needed.]
+    - [d, A target, Targets are pools.]
+  answer: a
+  explanation: Time qualifies; liquidity triggers.
+  level: understand

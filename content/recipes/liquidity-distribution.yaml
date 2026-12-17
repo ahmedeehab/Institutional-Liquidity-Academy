@@ -1,0 +1,19 @@
+title: Matured high swept after four tests
+orientation: fixed
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: equal-highs,
+        side: buy-side,
+        zone: premium,
+        touches: 4,
+        tolerance: 0.08,
+        bars: 60,
+        label: the distributed highs,
+      }
+  - take: { id: take, target: pool, resolution: sweep, session: ny-am+30, penetration: [0.2, 0.6], label: the sweep }
+  - displace: { id: shift, direction: down, strength: 2.6 }
+  - retrace: { id: entry, into: ote, depth: 0.7 }
+  - deliver: { id: target, target: swing-low }

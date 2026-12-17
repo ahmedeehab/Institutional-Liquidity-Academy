@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What is external structure?
+  options:
+    - [a, The swing high and low that bound the dealing range]
+    - [b, Any swing older than a day, 'Age does not define it.']
+    - [c, Swings on higher timeframes only, 'It depends on the timeframe you read, not on a fixed one.']
+    - [d, Round numbers, 'Those are separate pools.']
+  answer: a
+  explanation: The dealing range's extremes are external; every swing inside is internal.
+  level: remember
+- type: single-choice
+  stem: Price wicks 0.15 ATR below an internal swing low in an uptrend and continues higher. How is it classified?
+  options:
+    - [a, A grab]
+    - [b, A sweep, 'Sweeps take external pools and reverse.']
+    - [c, A change of character, 'There was no close below.']
+    - [d, A breakout, 'Nothing was accepted beyond.']
+  answer: a
+  explanation: Shallow, internal and continuing is the grab profile.
+  level: apply
+  classification: grab
+- type: true-false
+  stem: An internal swing on M15 can be external structure on M5.
+  answer: true
+  explanation: Internal and external depend on the timeframe; each lower timeframe has its own dealing range.
+  level: understand
+- type: single-choice
+  stem: Where does a move that grabs internal liquidity usually go next?
+  options:
+    - [a, To the external pool of the dealing range]
+    - [b, Back to the grabbed swing, 'It was already taken.']
+    - [c, Sideways, 'The grab refuels the move.']
+    - [d, Nowhere predictable, 'The external pool is the draw.']
+  answer: a
+  explanation: Internal liquidity is fuel; external liquidity is the objective.
+  level: understand

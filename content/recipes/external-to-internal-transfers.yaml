@@ -1,0 +1,27 @@
+title: External high swept, return to the internal gap
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      {
+        id: pool,
+        pattern: swing-high,
+        side: buy-side,
+        tier: external,
+        zone: premium,
+        touches: 1,
+        bars: 40,
+        label: the external high,
+      }
+  - take:
+      {
+        id: take,
+        target: pool,
+        resolution: sweep,
+        session: ny-am+30,
+        penetration: [0.2, 0.7],
+        label: the external sweep,
+      }
+  - displace: { id: shift, direction: down, strength: 2.4 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-low, which: nearest, label: the internal target }

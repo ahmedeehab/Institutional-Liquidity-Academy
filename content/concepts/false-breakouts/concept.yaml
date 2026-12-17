@@ -1,0 +1,41 @@
+title: False Breakouts
+noun: false breakout
+aliases: [failed breakout, fakeout]
+domains: [market-manipulation, pattern-recognition, session-behavior]
+summary: >-
+  A breakout that is reclaimed: closes beyond a level, then back inside within the window. Classified as the hybrid
+  breakout then reclaim; the trapped breakout traders fuel a move to the opposite side.
+rulebookRefs: [classification.hybrid, classification.reclaim]
+classification:
+  primary: hybrid
+  hybridSequence: [breakout, reclaim]
+  intent: induce
+  intentNote: >-
+    The break is real enough to recruit breakout traders: closes beyond and some follow-through. Once they are in, price
+    returns inside and their stops, now on the far side of the range, become the target.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.4, 1.0], resolution: [2, 6], expansion: [1.5, 3.5] }
+  failures:
+    - [Price stays out, 'If no close back inside comes within the window, the breakout was genuine.']
+    - [Reclaim without displacement, 'A drift back inside rarely reaches the opposite side of the range.']
+    - [Second break, 'A new close beyond after the return means the level is being accepted after all.']
+candle: >-
+  One or two closes beyond the level with small bodies, then a larger candle back inside.
+structure: >-
+  A close beyond the level reads as a break, then the close back inside turns it into a deviation.
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Check whether the higher timeframe draws beyond the level; false breakouts happen against the draw.
+    M15: >-
+      Count the closes beyond and the bars until the close back inside; the window is the rulebook's W bars.
+relationships:
+  conflict: >-
+    A false breakout on M15 against an H4 draw that points the same way as the break is usually a pause, not a
+    reversal. Trade it only when the draw is on the other side.
+prerequisites: [liquidity-breakouts, liquidity-reclaims]
+related: [liquidity-reclaims, liquidity-breakouts, engineered-session-liquidity, failure-auctions]
+difficulty: 3
+minutes: 14

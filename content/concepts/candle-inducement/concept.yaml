@@ -1,0 +1,32 @@
+title: Candle Inducement
+noun: candle inducement
+aliases: [candle high/low inducement, previous candle inducement, mother bar inducement]
+domains: [smart-money-concepts, market-manipulation, pattern-recognition]
+summary: 'Inducement made by a single candle: the high or low of an obvious candle (a mother bar, the previous candle, a large range candle) where traders park stops. Its extreme is run before the move, often within a few candles. Classified as a sweep.'
+rulebookRefs: [detection.swings, classification.sweep]
+classification:
+  primary: sweep
+  intent: induce
+  intentNote: 'Stops cluster at the extremes of obvious candles because they are easy to see. Running one candle extreme is the cheapest liquidity there is: a small move collects the stops and starts the delivery the other way.'
+  probability: moderate
+  reliability: moderate
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.5]
+    resolution: [1, 2]
+    expansion: [1.5, 3]
+  failures:
+    - [Close beyond the candle, A body closing beyond the extreme and holding is a breakout of the candle.]
+    - [No context, A candle extreme with no pool or array behind it is noise.]
+    - [Slow run, A grind through the extreme without a quick rejection is not inducement.]
+candle: A mother bar or large candle, followed by smaller candles; the run pierces its extreme by a little and closes back inside.
+structure: Usually inside a pullback; the candle extreme sits just in front of a zone or a pool.
+mtf:
+  band: intraday
+  notes:
+    H1: 'Mark the obvious candles: the mother bar, the large range candle, the previous candle at the level.'
+    M15: Wait for the run of the candle extreme and the close back inside.
+prerequisites: [inside-bars, candle-anatomy]
+related: [candle-range-theory, inside-bars, structural-inducement, rejection-wicks]
+difficulty: 2
+minutes: 10

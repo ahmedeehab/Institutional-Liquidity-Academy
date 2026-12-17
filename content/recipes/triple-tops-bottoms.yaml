@@ -1,0 +1,10 @@
+title: Two equal tops, and a third that sweeps them
+orientation: follow-condition
+instrument: fx-major
+structure: true
+events:
+  - build: { id: tops, pattern: triple-top, side: buy-side, bars: 48, label: the first two tops }
+  - take: { id: third, target: tops, resolution: sweep, label: the third top }
+  - displace: { id: shift, direction: down, strength: 2.4 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: tops.neckline, label: the neckline }

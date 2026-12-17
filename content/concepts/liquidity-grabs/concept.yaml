@@ -1,0 +1,38 @@
+title: Liquidity Grabs
+noun: grab
+aliases: [grab, internal grab]
+domains: [market-manipulation, smart-money-concepts, trade-execution]
+summary: >-
+  The reference grab: a shallow wick, at most about 0.3 ATR, into an internal pool with no close beyond, after which
+  price continues in the prevailing direction. Fuel taken on the way, not a turn.
+rulebookRefs: [classification.grab]
+classification:
+  primary: grab
+  intent: expand
+  intentNote: >-
+    The prevailing flow needs opposing orders to keep moving. A brief dip into a nearby internal pool collects them, and
+    the move expands again toward the external target.
+  probability: high
+  reliability: moderate
+  volatility: { regime: any, penetration: [0.05, 0.3], resolution: [1, 2], expansion: [1, 2.5] }
+  failures:
+    - [
+        Deeper than 0.3 ATR,
+        'Beyond about 0.3 ATR the take behaves more like a sweep; check whether the pool was really internal.',
+      ]
+    - [Close beyond the pool, 'A close beyond turns the pullback into a structure break against the trend.']
+    - [No prevailing flow, 'In a range there is nothing to continue; the take is a rotation, not a grab.']
+mtf:
+  band: intraday
+  notes:
+    H1: >-
+      Confirm the prevailing flow: the H1 trend and the external pool it is drawing to.
+    M5: >-
+      Grabs are small; see them on M5 or M15 as one wick into the minor swing and a close back in the trend's favour.
+relationships:
+  nesting: >-
+    An M5 grab inside an H1 pullback is how the H1 trend resumes; trade the M5 grab only in the H1 direction.
+prerequisites: [engineered-internal-liquidity]
+related: [liquidity-sweeps, engineered-internal-liquidity, liquidity-generation, engineered-reaction-points]
+difficulty: 2
+minutes: 12

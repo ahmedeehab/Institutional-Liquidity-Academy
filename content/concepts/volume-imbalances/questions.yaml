@@ -1,0 +1,36 @@
+- type: single-choice
+  stem: What defines a volume imbalance?
+  options:
+    - [a, Bodies of consecutive candles do not touch while their wicks overlap]
+    - [b, The wicks do not overlap, 'That is a fair value gap.']
+    - [c, A candle with no wicks, 'That is a marubozu.']
+    - [d, Volume is unusually low, 'It is about price, not volume figures.']
+  answer: a
+  explanation: The gap is between the bodies; the wicks still overlap.
+  level: remember
+- type: single-choice
+  stem: Where are volume imbalances most common?
+  options:
+    - [a, In index futures during displacement]
+    - [b, In quiet Asian ranges, 'Thin hours print artefacts.']
+    - [c, Only on daily charts, 'They appear on intraday charts.']
+    - [d, Only after weekends, 'That is an opening gap.']
+  answer: a
+  explanation: Fast order arrival in futures opens candles away from the last close.
+  level: understand
+- type: true-false
+  stem: A candle body that closes through the whole imbalance against the leg invalidates it.
+  answer: true
+  explanation: Once a body has rebalanced it, the imbalance no longer supports the leg.
+  level: understand
+- type: single-choice
+  stem: A displacement candle closes 0.6 ATR above a swing high and the retest holds. How is the event at the high classified?
+  options:
+    - [a, A breakout]
+    - [b, A sweep, 'It closed beyond.']
+    - [c, A grab, 'It closed beyond and held.']
+    - [d, A reclaim, 'It stayed beyond.']
+  answer: a
+  explanation: A close beyond with a retest that holds is acceptance.
+  level: apply
+  classification: breakout

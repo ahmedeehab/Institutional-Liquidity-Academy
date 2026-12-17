@@ -1,0 +1,21 @@
+id: volatile
+title: Volatile market (two-sided)
+summary: High ATR with low efficiency — whipsaws through both sides; wicks are long and many sweeps are only noise.
+description: |
+  A volatile market combines an ATR percentile above 70 with an efficiency ratio below 0.3. Price swings hard in both directions and goes nowhere, so wicks are long and stop runs happen on both sides of the same range within hours.
+
+  This is where most false classifications happen. A wick through equal highs looks like a sweep, but in a whipsaw the opposite side is swept next and neither produces displacement. The signal that matters is the displacement and structure shift after the take, not the take itself.
+teachingNotes: |
+  - Widen equal-level tolerance and expect deeper penetrations; both are measured in ATR, so they scale automatically.
+  - Demand displacement plus a market structure shift before treating a sweep as a reversal.
+  - Reduce size: the distance to a logical stop beyond the sweep extreme is larger than usual.
+overlay:
+  condition: volatile
+  regimeWeights: { range: 1 }
+  volatility: { multiplier: 1.45, clustering: 0.75, atrPercentile: [70, 95] }
+  trendEfficiency: [0.05, 0.28]
+  news: []
+  sessionEmphasis: []
+  correlation: null
+  gapsPerDay: 0
+  spreadMultiplier: 1.5

@@ -1,0 +1,4 @@
+- ['Liquidity harvesting?', 'One run taking several stacked pools on the same side.']
+- ['Fade which pool of a stack?', 'The last, deepest one, never the first.']
+- ['Stack distance?', 'Pools within about 2 ATR on the same side.']
+- ['Best conditions for harvests?', 'High volatility, news and session opens.']

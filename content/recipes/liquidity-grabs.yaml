@@ -1,0 +1,10 @@
+title: Internal equal lows grabbed in an uptrend
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build:
+      { id: pool, pattern: equal-lows, side: sell-side, tier: internal, touches: 2, bars: 28, label: the internal lows }
+  - take: { id: take, target: pool, resolution: grab, penetration: [0.05, 0.25], within: 2, label: the grab }
+  - displace: { id: resume, direction: up, strength: 2.0, candles: 2 }
+  - retrace: { id: entry, into: fvg, depth: 0.5 }
+  - deliver: { id: target, target: swing-high }

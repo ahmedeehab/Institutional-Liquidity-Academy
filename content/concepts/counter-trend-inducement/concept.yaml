@@ -1,0 +1,38 @@
+title: Counter-Trend Inducement
+noun: counter-trend inducement
+aliases: [counter-trend trap, bottom-picker trap, support trap]
+domains: [market-manipulation, trade-execution, market-structure]
+summary: >-
+  In a decline, a double bottom looks like the turn. Counter-trend buyers enter and rest stops under it. Price closes
+  through the base and keeps going: their stops become the fuel for the next leg down. Classified as a breakout.
+rulebookRefs: [classification.breakout, detection.equalLevels, detection.swings]
+classification:
+  primary: breakout
+  hybridSequence: null
+  intent: distribute
+  intentNote: >-
+    A seller still distributing needs buyers, and a base in a falling market produces them. The participant sells
+    into the counter-trend buying on the way up from the base, then lets price fall through it; the buyers' stops turn
+    into market sells that carry the next leg.
+  probability: high
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.5, 1.2], resolution: [1, 4], expansion: [1.8, 3.4] }
+  failures:
+    - [Close back above the base, 'A close back above the base after the break turns it into a reclaim and a reversal.']
+    - [Higher-timeframe zone below, 'A base on top of a strong demand zone often holds; the break may be a sweep.']
+    - [No retest, 'A break that never retests the base from below is weaker evidence of acceptance.']
+candle: >-
+  The base forms with matching lows and small reactions; the break is a displacement candle that closes through it and
+  the retest from below leaves upper wicks.
+structure: >-
+  Lower highs and lower lows, then a pause that prints equal lows. The close through them is a continuation break, and
+  the retest of the base from below makes the next lower high.
+mtf:
+  band: intraday
+  notes:
+    H1: Confirm the H1 trend is down and no demand zone sits under the base.
+    M15: Watch the M15 base form; the close through it is the trade, not the bounce.
+prerequisites: [break-of-structure, engineered-double-bottoms]
+related: [engineered-double-bottoms, break-of-structure, liquidity-breakouts, fake-choch]
+difficulty: 3
+minutes: 11

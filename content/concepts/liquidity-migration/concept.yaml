@@ -1,0 +1,36 @@
+title: Liquidity Migration
+noun: migrated pool
+aliases: [trailing stop liquidity, migrating stops]
+domains: [liquidity-engineering, market-structure, risk-management]
+summary: >-
+  As a trend advances, traders trail their stops behind each new swing, so the pool migrates with the trend. A brief
+  close through the latest migrated pool, then a reclaim, defends the trend and restarts it.
+rulebookRefs: [classification.reclaim, detection.swings]
+classification:
+  primary: reclaim
+  intent: defend
+  intentNote: >-
+    Trend followers move their stops up behind each higher low. The participant defending the trend lets price close
+    through the newest stop cluster, collects those orders, and reclaims the level to keep the trend intact.
+  probability: moderate
+  reliability: moderate
+  volatility: { regime: normal, penetration: [0.3, 0.8], resolution: [2, 6], expansion: [1.5, 3] }
+  failures:
+    - [The reclaim does not come, 'If price stays below the migrated pool through the window, the trend has changed.']
+    - [Older pools also break, 'A close through the previous migrated pool as well means the defence failed.']
+    - [Migration stops, 'When new swings stop forming, there is nothing left to defend.']
+mtf:
+  band: swing
+  notes:
+    D1: >-
+      Track the daily higher lows (or lower highs) and where the trailing stops would sit behind each.
+    H1: >-
+      Read the close through the latest migrated pool, the reclaim and the inside retest.
+relationships:
+  nesting: >-
+    Stops migrate on every timeframe; the H1 migrated pool sits inside the daily one. A reclaim of the H1 pool keeps the
+    daily trend intact only if the daily pool is not touched.
+prerequisites: [liquidity-generation, liquidity-reclaims]
+related: [liquidity-generation, liquidity-reclaims, engineered-trendline-liquidity, engineered-internal-liquidity]
+difficulty: 4
+minutes: 14

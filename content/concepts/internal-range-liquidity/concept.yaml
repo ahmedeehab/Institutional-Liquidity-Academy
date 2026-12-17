@@ -1,0 +1,33 @@
+title: Internal Range Liquidity (IRL)
+noun: internal range liquidity
+aliases: [IRL, internal liquidity, gaps inside the range]
+domains: [ict-concepts, liquidity-engineering, institutional-order-flow]
+summary: 'The liquidity inside a dealing range: its fair value gaps, imbalances and internal swings. After price runs external liquidity, it seeks internal range liquidity, and from there the opposite external pool. Classified as a sweep.'
+rulebookRefs: [detection.range, detection.fvg, classification.sweep]
+classification:
+  primary: sweep
+  intent: rebalance
+  intentNote: After running the stops beyond the range, the algorithm returns to the inefficiencies inside it to rebalance price and fill the orders left there. Those gaps are where the next leg is joined.
+  probability: moderate
+  reliability: high
+  volatility:
+    regime: normal
+    penetration: [0.1, 0.6]
+    resolution: [1, 3]
+    expansion: [1.5, 3]
+  failures:
+    - [The gap is closed through, A body through the whole gap means the rebalance turned into a reversal.]
+    - [No external run first, 'Without a run of the range edge, a gap inside the range has no direction.']
+    - [Gap too far, A gap beyond equilibrium on the wrong side is a weak place to join.]
+candle: The return into the gap prints small overlapping candles; the reaction leaves the gap with a strong body.
+structure: 'Inside the dealing range: the internal swings and gaps between the external high and low.'
+mtf:
+  band: intraday
+  notes:
+    H1: 'Define the dealing range and mark its gaps: those are the internal range liquidity.'
+    M15: After the external run and shift, wait for price to return into the gap the shift left.
+prerequisites: [dealing-ranges, engineered-fair-value-gaps]
+related:
+  [external-range-liquidity, internal-to-external-transfers, external-to-internal-transfers, consequent-encroachment]
+difficulty: 2
+minutes: 12

@@ -1,0 +1,19 @@
+title: Violent break leaving a void that is revisited
+orientation: follow-condition
+instrument: fx-major
+events:
+  - build: { id: box, pattern: consolidation, side: buy-side, touches: 2, bars: 28, label: the base }
+  - take:
+      {
+        id: take,
+        target: box.high,
+        resolution: breakout,
+        session: ny-am+20,
+        penetration: [0.8, 1.4],
+        closes: [2, 4],
+        within: 12,
+        label: the violent break,
+      }
+  - displace: { id: leg, direction: up, strength: 3.4, candles: 4, label: the void }
+  - retrace: { id: entry, into: fvg, depth: 0.8, label: the revisit }
+  - deliver: { id: target, target: swing-high }
